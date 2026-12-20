@@ -1,0 +1,41 @@
+rank	verb	verb_en	tense	tense_label	yo	vos	tú	él, ella, usted	nosotros	ustedes, ellos	example_es	example_en	sense_the_example_shows	senses_with_no_example
+20	hablar	to speak	pres	present	hablo	hablás	hablas	habla	hablamos	hablan	Hablo muy poco español todavía.	I speak very little Spanish still.	to speak	
+20	hablar	to speak	pret	preterite	hablé	hablaste	hablaste	habló	hablamos	hablaron	Ayer hablé con el dueño.	Yesterday I spoke with the owner.	to speak	
+20	hablar	to speak	imperf	imperfect	hablaba	hablabas	hablabas	hablaba	hablábamos	hablaban	De chico hablaba guaraní en casa.	As a kid I spoke Guaraní at home.	to speak	
+20	hablar	to speak	fut	future	hablaré	hablarás	hablarás	hablará	hablaremos	hablarán	Mañana hablaré con el jefe.	Tomorrow I'll speak with the boss.	to speak	
+20	hablar	to speak	subj	subjunctive	hable	hables	hables	hable	hablemos	hablen	Quiere que hablemos en español.	He wants us to speak in Spanish.	to speak	
+32	vivir	to live	pres	present	vivo	vivís	vives	vive	vivimos	viven	Vivo cerca del centro.	I live near the centre.	to live	
+32	vivir	to live	pret	preterite	viví	viviste	viviste	vivió	vivimos	vivieron	Viví dos años en Encarnación.	I lived two years in Encarnación.	to live	
+32	vivir	to live	imperf	imperfect	vivía	vivías	vivías	vivía	vivíamos	vivían	Antes vivíamos en el campo.	We used to live in the countryside.	to live	
+32	vivir	to live	fut	future	viviré	vivirás	vivirás	vivirá	viviremos	vivirán	El año que viene viviré solo.	Next year I'll live on my own.	to live	
+32	vivir	to live	subj	subjunctive	viva	vivas	vivas	viva	vivamos	vivan	Ojalá vivas muchos años.	I hope you live many years.	to live	
+106	comer	to eat	pres	present	como	comés	comes	come	comemos	comen	Comemos a las doce.	We eat at twelve.	to eat	
+106	comer	to eat	pret	preterite	comí	comiste	comiste	comió	comimos	comieron	¿Ya comiste?	Have you eaten yet?	to eat	
+106	comer	to eat	imperf	imperfect	comía	comías	comías	comía	comíamos	comían	De chica comía mucha fruta.	As a girl she ate a lot of fruit.	to eat	
+106	comer	to eat	fut	future	comeré	comerás	comerás	comerá	comeremos	comerán	Comeremos en casa de mi hermana.	We'll eat at my sister's.	to eat	
+106	comer	to eat	subj	subjunctive	coma	comas	comas	coma	comamos	coman	No creo que coman carne.	I don't think they eat meat.	to eat	
+31	conocer	to know (people, places) / to meet	pres	present	conozco	conocés	conoces	conoce	conocemos	conocen	¿Conocés un buen lugar para comer?	Do you know a good place to eat?	to know (people, places)	to meet
+31	conocer	to know (people, places) / to meet	pret	preterite	conocí	conociste	conociste	conoció	conocimos	conocieron	Ayer conocí a tu hermano.	I met your brother yesterday.	to meet	to know (people, places)
+31	conocer	to know (people, places) / to meet	imperf	imperfect	conocía	conocías	conocías	conocía	conocíamos	conocían	Ya conocía ese camino.	I already knew that road.	to know (people, places)	to meet
+31	conocer	to know (people, places) / to meet	fut	future	conoceré	conocerás	conocerás	conocerá	conoceremos	conocerán	La conocerás en la fiesta.	You'll meet her at the party.	to meet	to know (people, places)
+31	conocer	to know (people, places) / to meet	subj	subjunctive	conozca	conozcas	conozcas	conozca	conozcamos	conozcan	Quiero que conozcas a mi familia.	I want you to meet my family.	to meet	to know (people, places)
+17	parecer	to seem / to look like	pres	present	parezco	parecés	pareces	parece	parecemos	parecen	Me parece una buena idea.	That seems like a good idea to me.	to seem	to look like
+17	parecer	to seem / to look like	pret	preterite	parecí	pareciste	pareciste	pareció	parecimos	parecieron	Me pareció raro.	It seemed odd to me.	to seem	to look like
+17	parecer	to seem / to look like	imperf	imperfect	parecía	parecías	parecías	parecía	parecíamos	parecían	Parecías cansado ayer.	You looked tired yesterday.	to look like	to seem
+17	parecer	to seem / to look like	fut	future	pareceré	parecerás	parecerás	parecerá	pareceremos	parecerán	Te parecerá caro al principio.	It'll seem expensive to you at first.	to seem	to look like
+17	parecer	to seem / to look like	subj	subjunctive	parezca	parezcas	parezcas	parezca	parezcamos	parezcan	Aunque parezca mentira, llegó temprano.	Hard as it is to believe, he arrived early.	to look like	to seem
+21	llevar	to carry / to take / to wear	pres	present	llevo	llevás	llevas	lleva	llevamos	llevan	¿Me llevás hasta la esquina?	Can you take me to the corner?	to carry, to take	to wear
+21	llevar	to carry / to take / to wear	pret	preterite	llevé	llevaste	llevaste	llevó	llevamos	llevaron	Llevé las sillas al patio.	I took the chairs out to the patio.	to carry, to take	to wear
+21	llevar	to carry / to take / to wear	imperf	imperfect	llevaba	llevabas	llevabas	llevaba	llevábamos	llevaban	Siempre llevaba sombrero.	He always wore a hat.	to wear	to carry, to take
+21	llevar	to carry / to take / to wear	fut	future	llevaré	llevarás	llevarás	llevará	llevaremos	llevarán	Te llevaré al aeropuerto.	I'll take you to the airport.	to carry, to take	to wear
+21	llevar	to carry / to take / to wear	subj	subjunctive	lleve	lleves	lleves	lleve	llevemos	lleven	Quiere que llevemos el tereré.	She wants us to bring the tereré.	to carry, to take	to wear
+18	quedar	to stay / to suit / to have left	pres	present	quedo	quedás	quedas	queda	quedamos	quedan	Te queda bien ese color.	That colour suits you.	to suit, to fit	to stay, to be left; to have left
+18	quedar	to stay / to suit / to have left	pret	preterite	quedé	quedaste	quedaste	quedó	quedamos	quedaron	La casa quedó vacía.	The house was left empty.	to stay, to be left	to suit, to fit; to have left
+18	quedar	to stay / to suit / to have left	imperf	imperfect	quedaba	quedabas	quedabas	quedaba	quedábamos	quedaban	Nos quedaba poca plata.	We had little money left.	to have left	to stay, to be left; to suit, to fit
+18	quedar	to stay / to suit / to have left	fut	future	quedaré	quedarás	quedarás	quedará	quedaremos	quedarán	Quedará todo listo para el lunes.	It'll all be ready by Monday.	to stay, to be left	to suit, to fit; to have left
+18	quedar	to stay / to suit / to have left	subj	subjunctive	quede	quedes	quedes	quede	quedemos	queden	No creo que te quede bien.	I don't think it suits you.	to suit, to fit	to stay, to be left; to have left
+15	deber	must / to owe / to be due	pres	present	debo	debés	debes	debe	debemos	deben	Debo ir al banco mañana.	I have to go to the bank tomorrow.	must, to have to	to owe; to be indebted to; to be due
+15	deber	must / to owe / to be due	pret	preterite	debí	debiste	debiste	debió	debimos	debieron	Debí salir más temprano.	I should have left earlier.	must, to have to	to owe; to be indebted to; to be due
+15	deber	must / to owe / to be due	imperf	imperfect	debía	debías	debías	debía	debíamos	debían	Debía trabajar los sábados.	I had to work on Saturdays.	must, to have to	to owe; to be indebted to; to be due
+15	deber	must / to owe / to be due	fut	future	deberé	deberás	deberás	deberá	deberemos	deberán	Deberás presentar el documento.	You'll have to present the document.	must, to have to	to owe; to be indebted to; to be due
+15	deber	must / to owe / to be due	subj	subjunctive	deba	debas	debas	deba	debamos	deban	No creo que deba pagar hoy.	I don't think he has to pay today.	must, to have to	to owe; to be indebted to; to be due

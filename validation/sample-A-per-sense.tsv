@@ -1,0 +1,81 @@
+rank	verb	sense_id	sense_en	tense	tense_label	yo	vos	tú	él, ella, usted	nosotros	ustedes, ellos	example_es	example_en
+20	hablar	1	to speak	pres	present	hablo	hablás	hablas	habla	hablamos	hablan	Hablo muy poco español todavía.	I speak very little Spanish still.
+20	hablar	1	to speak	pret	preterite	hablé	hablaste	hablaste	habló	hablamos	hablaron	Ayer hablé con el dueño.	Yesterday I spoke with the owner.
+20	hablar	1	to speak	imperf	imperfect	hablaba	hablabas	hablabas	hablaba	hablábamos	hablaban	De chico hablaba guaraní en casa.	As a kid I spoke Guaraní at home.
+20	hablar	1	to speak	fut	future	hablaré	hablarás	hablarás	hablará	hablaremos	hablarán	Mañana hablaré con el jefe.	Tomorrow I'll speak with the boss.
+20	hablar	1	to speak	subj	subjunctive	hable	hables	hables	hable	hablemos	hablen	Quiere que hablemos en español.	He wants us to speak in Spanish.
+32	vivir	1	to live	pres	present	vivo	vivís	vives	vive	vivimos	viven	Vivo cerca del centro.	I live near the centre.
+32	vivir	1	to live	pret	preterite	viví	viviste	viviste	vivió	vivimos	vivieron	Viví dos años en Encarnación.	I lived two years in Encarnación.
+32	vivir	1	to live	imperf	imperfect	vivía	vivías	vivías	vivía	vivíamos	vivían	Antes vivíamos en el campo.	We used to live in the countryside.
+32	vivir	1	to live	fut	future	viviré	vivirás	vivirás	vivirá	viviremos	vivirán	El año que viene viviré solo.	Next year I'll live on my own.
+32	vivir	1	to live	subj	subjunctive	viva	vivas	vivas	viva	vivamos	vivan	Ojalá vivas muchos años.	I hope you live many years.
+106	comer	1	to eat	pres	present	como	comés	comes	come	comemos	comen	Comemos a las doce.	We eat at twelve.
+106	comer	1	to eat	pret	preterite	comí	comiste	comiste	comió	comimos	comieron	¿Ya comiste?	Have you eaten yet?
+106	comer	1	to eat	imperf	imperfect	comía	comías	comías	comía	comíamos	comían	De chica comía mucha fruta.	As a girl she ate a lot of fruit.
+106	comer	1	to eat	fut	future	comeré	comerás	comerás	comerá	comeremos	comerán	Comeremos en casa de mi hermana.	We'll eat at my sister's.
+106	comer	1	to eat	subj	subjunctive	coma	comas	comas	coma	comamos	coman	No creo que coman carne.	I don't think they eat meat.
+31	conocer	1	to know (people, places)	pres	present	conozco	conocés	conoces	conoce	conocemos	conocen	¿Conocés un buen lugar para comer?	Do you know a good place to eat?
+31	conocer	1	to know (people, places)	pret	preterite	conocí	conociste	conociste	conoció	conocimos	conocieron	Conocí la casa de sus padres el sábado.	I saw their parents' house for the first time on Saturday.
+31	conocer	1	to know (people, places)	imperf	imperfect	conocía	conocías	conocías	conocía	conocíamos	conocían	Ya conocía ese camino.	I already knew that road.
+31	conocer	1	to know (people, places)	fut	future	conoceré	conocerás	conocerás	conocerá	conoceremos	conocerán	Pronto conocerás el país entero.	Soon you'll know the whole country.
+31	conocer	1	to know (people, places)	subj	subjunctive	conozca	conozcas	conozcas	conozca	conozcamos	conozcan	No creo que conozca el lugar.	I don't think he knows the place.
+31	conocer	2	to meet	pres	present	conozco	conocés	conoces	conoce	conocemos	conocen	Hoy conozco a sus padres.	Today I meet their parents.
+31	conocer	2	to meet	pret	preterite	conocí	conociste	conociste	conoció	conocimos	conocieron	Ayer conocí a tu hermano.	I met your brother yesterday.
+31	conocer	2	to meet	imperf	imperfect	conocía	conocías	conocías	conocía	conocíamos	conocían	En esa época conocía gente nueva cada semana.	Back then I met new people every week.
+31	conocer	2	to meet	fut	future	conoceré	conocerás	conocerás	conocerá	conoceremos	conocerán	La conocerás en la fiesta.	You'll meet her at the party.
+31	conocer	2	to meet	subj	subjunctive	conozca	conozcas	conozcas	conozca	conozcamos	conozcan	Quiero que conozcas a mi familia.	I want you to meet my family.
+17	parecer	1	to seem	pres	present	parezco	parecés	pareces	parece	parecemos	parecen	Me parece una buena idea.	That seems like a good idea to me.
+17	parecer	1	to seem	pret	preterite	parecí	pareciste	pareciste	pareció	parecimos	parecieron	Me pareció raro.	It seemed odd to me.
+17	parecer	1	to seem	imperf	imperfect	parecía	parecías	parecías	parecía	parecíamos	parecían	Parecía más joven.	She seemed younger.
+17	parecer	1	to seem	fut	future	pareceré	parecerás	parecerás	parecerá	pareceremos	parecerán	Te parecerá caro al principio.	It'll seem expensive to you at first.
+17	parecer	1	to seem	subj	subjunctive	parezca	parezcas	parezcas	parezca	parezcamos	parezcan	No creo que parezca difícil.	I don't think it seems hard.
+17	parecer	2	to look like	pres	present	parezco	parecés	pareces	parece	parecemos	parecen	Parece que va a llover.	It looks like it's going to rain.
+17	parecer	2	to look like	pret	preterite	parecí	pareciste	pareciste	pareció	parecimos	parecieron	Pareció que nos iban a atender.	It looked like they were going to serve us.
+17	parecer	2	to look like	imperf	imperfect	parecía	parecías	parecías	parecía	parecíamos	parecían	Parecías cansado ayer.	You looked tired yesterday.
+17	parecer	2	to look like	fut	future	pareceré	parecerás	parecerás	parecerá	pareceremos	parecerán	Parecerá otra casa con pintura nueva.	It'll look like a different house with new paint.
+17	parecer	2	to look like	subj	subjunctive	parezca	parezcas	parezcas	parezca	parezcamos	parezcan	Aunque parezca mentira, llegó temprano.	Hard as it is to believe, he arrived early.
+21	llevar	1	to carry, to take	pres	present	llevo	llevás	llevas	lleva	llevamos	llevan	¿Me llevás hasta la esquina?	Can you take me to the corner?
+21	llevar	1	to carry, to take	pret	preterite	llevé	llevaste	llevaste	llevó	llevamos	llevaron	Llevé las sillas al patio.	I took the chairs out to the patio.
+21	llevar	1	to carry, to take	imperf	imperfect	llevaba	llevabas	llevabas	llevaba	llevábamos	llevaban	Siempre llevaba el termo consigo.	He always carried his thermos with him.
+21	llevar	1	to carry, to take	fut	future	llevaré	llevarás	llevarás	llevará	llevaremos	llevarán	Te llevaré al aeropuerto.	I'll take you to the airport.
+21	llevar	1	to carry, to take	subj	subjunctive	lleve	lleves	lleves	lleve	llevemos	lleven	Quiere que llevemos el tereré.	She wants us to bring the tereré.
+21	llevar	2	to wear	pres	present	llevo	llevás	llevas	lleva	llevamos	llevan	Lleva una camisa blanca.	He's wearing a white shirt.
+21	llevar	2	to wear	pret	preterite	llevé	llevaste	llevaste	llevó	llevamos	llevaron	Llevé el vestido rojo a la fiesta.	I wore the red dress to the party.
+21	llevar	2	to wear	imperf	imperfect	llevaba	llevabas	llevabas	llevaba	llevábamos	llevaban	Siempre llevaba sombrero.	He always wore a hat.
+21	llevar	2	to wear	fut	future	llevaré	llevarás	llevarás	llevará	llevaremos	llevarán	Llevaré algo más fresco.	I'll wear something cooler.
+21	llevar	2	to wear	subj	subjunctive	lleve	lleves	lleves	lleve	llevemos	lleven	No creo que lleve corbata.	I don't think he'll wear a tie.
+18	quedar	1	to stay, to be left	pres	present	quedo	quedás	quedas	queda	quedamos	quedan	Todo queda como estaba.	Everything stays as it was.
+18	quedar	1	to stay, to be left	pret	preterite	quedé	quedaste	quedaste	quedó	quedamos	quedaron	La casa quedó vacía.	The house was left empty.
+18	quedar	1	to stay, to be left	imperf	imperfect	quedaba	quedabas	quedabas	quedaba	quedábamos	quedaban	El pueblo quedaba lejos de todo.	The town was far from everything.
+18	quedar	1	to stay, to be left	fut	future	quedaré	quedarás	quedarás	quedará	quedaremos	quedarán	Quedará todo listo para el lunes.	It'll all be ready by Monday.
+18	quedar	1	to stay, to be left	subj	subjunctive	quede	quedes	quedes	quede	quedemos	queden	Espero que quede todo en orden.	I hope everything stays in order.
+18	quedar	2	to suit, to fit	pres	present	quedo	quedás	quedas	queda	quedamos	quedan	Te queda bien ese color.	That colour suits you.
+18	quedar	2	to suit, to fit	pret	preterite	quedé	quedaste	quedaste	quedó	quedamos	quedaron	El pantalón me quedó chico.	The trousers were too small for me.
+18	quedar	2	to suit, to fit	imperf	imperfect	quedaba	quedabas	quedabas	quedaba	quedábamos	quedaban	Ese saco le quedaba grande.	That jacket was too big on him.
+18	quedar	2	to suit, to fit	fut	future	quedaré	quedarás	quedarás	quedará	quedaremos	quedarán	Te quedará mejor con zapatos negros.	It'll look better on you with black shoes.
+18	quedar	2	to suit, to fit	subj	subjunctive	quede	quedes	quedes	quede	quedemos	queden	No creo que te quede bien.	I don't think it suits you.
+18	quedar	3	to have left	pres	present	quedo	quedás	quedas	queda	quedamos	quedan	Me quedan dos días.	I have two days left.
+18	quedar	3	to have left	pret	preterite	quedé	quedaste	quedaste	quedó	quedamos	quedaron	No me quedó nada.	I had nothing left.
+18	quedar	3	to have left	imperf	imperfect	quedaba	quedabas	quedabas	quedaba	quedábamos	quedaban	Nos quedaba poca plata.	We had little money left.
+18	quedar	3	to have left	fut	future	quedaré	quedarás	quedarás	quedará	quedaremos	quedarán	Te quedarán unas monedas.	You'll have a few coins left.
+18	quedar	3	to have left	subj	subjunctive	quede	quedes	quedes	quede	quedemos	queden	Ojalá nos queden entradas.	I hope we have tickets left.
+15	deber	1	must, to have to	pres	present	debo	debés	debes	debe	debemos	deben	Debo ir al banco mañana.	I have to go to the bank tomorrow.
+15	deber	1	must, to have to	pret	preterite	debí	debiste	debiste	debió	debimos	debieron	Debí salir más temprano.	I should have left earlier.
+15	deber	1	must, to have to	imperf	imperfect	debía	debías	debías	debía	debíamos	debían	Debía trabajar los sábados.	I had to work on Saturdays.
+15	deber	1	must, to have to	fut	future	deberé	deberás	deberás	deberá	deberemos	deberán	Deberás presentar el documento.	You'll have to present the document.
+15	deber	1	must, to have to	subj	subjunctive	deba	debas	debas	deba	debamos	deban	No creo que deba pagar hoy.	I don't think he has to pay today.
+15	deber	2	to owe	pres	present	debo	debés	debes	debe	debemos	deben	Te debo un favor.	I owe you a favour.
+15	deber	2	to owe	pret	preterite	debí	debiste	debiste	debió	debimos	debieron	Le debí plata un tiempo.	I owed him money for a while.
+15	deber	2	to owe	imperf	imperfect	debía	debías	debías	debía	debíamos	debían	Me debían el sueldo de un mes.	They owed me a month's pay.
+15	deber	2	to owe	fut	future	deberé	deberás	deberás	deberá	deberemos	deberán	Le deberé el almuerzo.	I'll owe him lunch.
+15	deber	2	to owe	subj	subjunctive	deba	debas	debas	deba	debamos	deban	No quiero que me debas nada.	I don't want you to owe me anything.
+15	deber	3	to be indebted to	pres	present	debo	debés	debes	debe	debemos	deben	Le debo mucho a esa gente.	I owe those people a lot.
+15	deber	3	to be indebted to	pret	preterite	debí	debiste	debiste	debió	debimos	debieron	Le debí mi primer trabajo.	I owed him my first job.
+15	deber	3	to be indebted to	imperf	imperfect	debía	debías	debías	debía	debíamos	debían	Le debía todo a su abuela.	She owed everything to her grandmother.
+15	deber	3	to be indebted to	fut	future	deberé	deberás	deberás	deberá	deberemos	deberán	Le deberemos el favor para siempre.	We'll be indebted to him forever.
+15	deber	3	to be indebted to	subj	subjunctive	deba	debas	debas	deba	debamos	deban	No creo que le deba nada.	I don't think he's indebted to her.
+15	deber	4	to be due	pres	present	debo	debés	debes	debe	debemos	deben	Debe llegar a las ocho.	It's due to arrive at eight.
+15	deber	4	to be due	pret	preterite	debí	debiste	debiste	debió	debimos	debieron	Debió llegar ayer.	It was due to arrive yesterday.
+15	deber	4	to be due	imperf	imperfect	debía	debías	debías	debía	debíamos	debían	El pago debía salir el viernes.	The payment was due to go out on Friday.
+15	deber	4	to be due	fut	future	deberé	deberás	deberás	deberá	deberemos	deberán	El tren deberá salir a horario.	The train is due to leave on time.
+15	deber	4	to be due	subj	subjunctive	deba	debas	debas	deba	debamos	deban	No creo que deba llegar hoy.	I don't think it's due to arrive today.
