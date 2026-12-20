@@ -58,8 +58,16 @@ def load(root=ROOT):
     xpath = os.path.join(root, 'data', 'sentences_extra.tsv')
     extra = 0
     if os.path.exists(xpath):
+        # A verb's base sense is its LOWEST-RANKED one, which is the commonest
+        # and the one a reader meets first. This used to be whichever sense
+        # the eleven corpus files happened to yield first, and sorted() put
+        # verbs_1001-1200 ahead of verbs_101-250, so importar, desatar,
+        # juntar, rezar and reconciliarse each hung off a rare high-ranked
+        # sense instead. An extra sentence inherits its base's rank and gloss
+        # and is KEYED on that rank, so the first of those five to gain one
+        # would have been filed under the wrong sense, silently.
         base = {}
-        for r in rows:
+        for r in sorted(rows, key=lambda x: x['r']):
             base.setdefault(r['v'], r)
         seq = {}
         with open(xpath, encoding='utf-8') as fh:
