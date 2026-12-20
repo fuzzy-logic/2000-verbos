@@ -185,11 +185,7 @@ const V = {
     fut:['tendr\u00e9','tendr\u00e1s','tendr\u00e1','tendremos','tendr\u00e1n'],
     cond:['tendr\u00eda','tendr\u00edas','tendr\u00eda','tendr\u00edamos','tendr\u00edan'],
     subj:['tenga','tengas','tenga','tengamos','tengan']},
-   ex:{pres:['Tengo que irme, ya es tarde.',"I have to go, it's late."],
-       pret:['Ayer tuve un problema con la moto.','Yesterday I had trouble with the moto.'],
-       imp:['Antes ten\u00eda otro tel\u00e9fono.','I used to have another phone.'],
-       perf:['Nunca he tenido dengue, por suerte.',"I've never had dengue, luckily."],
-       imper:['Ten\u00e9 cuidado con el perro.','Be careful with the dog.']}},
+   ex:{"cond": ["Tendría que avisarte antes.", "I ought to tell you first."], "fut": ["Tendré que pedir permiso.", "I'll have to ask for time off."], "ger": ["Teniendo tiempo, te ayudo.", "If I've got time, I'll help you."], "going": ["Vas a tener que esperar un rato.", "You're going to have to wait a while."], "imp": ["Antes tenía otro teléfono.", "I used to have another phone."], "imper": ["Tené cuidado con el perro.", "Be careful of the dog."], "perf": ["Nunca he tenido dengue, por suerte.", "I've never had dengue, luckily."], "pres": ["¿Tenés cambio de cincuenta mil?", "Do you have change for fifty thousand?"], "pret": ["Ayer tuve un problema con la moto.", "Yesterday I had a problem with the moto."], "subj": ["Espero que tengas suerte.", "I hope you get lucky."]}},
   ir:{gloss:'to go',rank:8,forms:{
     pres:['voy','vas','va','vamos','van'],
     imper:['\u2014','and\u00e1|ve','vaya','vamos','vayan'],
@@ -200,10 +196,7 @@ const V = {
     fut:['ir\u00e9','ir\u00e1s','ir\u00e1','iremos','ir\u00e1n'],
     cond:['ir\u00eda','ir\u00edas','ir\u00eda','ir\u00edamos','ir\u00edan'],
     subj:['vaya','vayas','vaya','vayamos','vayan']},
-   ex:{pres:['Ma\u00f1ana voy al centro.',"Tomorrow I'm going into town."],
-       pret:['Fui al mercado temprano.','I went to the market early.'],
-       imp:['Iba todos los d\u00edas a la misma panader\u00eda.','I used to go to the same bakery every day.'],
-       imper:['And\u00e1 tranquilo, yo cierro.',"Off you go, I'll lock up."]}},
+   ex:{"cond": ["Iría si no lloviera.", "I'd go if it weren't raining."], "fut": ["Iré apenas pueda.", "I'll go as soon as I can."], "ger": ["Yendo despacio llegás igual.", "Going slowly you still get there."], "going": ["Voy a ir el sábado.", "I'm going to go on Saturday."], "imp": ["Iba todos los días a la misma panadería.", "I used to go to the same bakery every day."], "imper": ["Andá tranquilo, yo cierro.", "Go ahead, I'll lock up."], "perf": ["Todavía no he ido a Ciudad del Este.", "I still haven't been to Ciudad del Este."], "pres": ["Mañana voy al centro.", "Tomorrow I'm going downtown."], "pret": ["Fui al mercado temprano.", "I went to the market early."], "subj": ["Quiere que vayamos juntos.", "He wants us to go together."]}},
   poder:{gloss:'to be able / can',rank:6,forms:{
     pres:['puedo','pod\u00e9s|puedes','puede','podemos','pueden'],
     imper:['\u2014','pod\u00e9|puede','pueda','podamos','puedan'],
@@ -214,9 +207,7 @@ const V = {
     fut:['podr\u00e9','podr\u00e1s','podr\u00e1','podremos','podr\u00e1n'],
     cond:['podr\u00eda','podr\u00edas','podr\u00eda','podr\u00edamos','podr\u00edan'],
     subj:['pueda','puedas','pueda','podamos','puedan']},
-   ex:{pres:['\u00bfPod\u00e9s ayudarme un momento?','Can you help me a moment?'],
-       pret:['No pude venir, perdoname.',"I couldn't come, sorry."],
-       imp:['No pod\u00eda dormir con ese calor.',"I couldn't sleep in that heat."]}},
+   ex:{"cond": ["¿Podrías ayudarme un segundo?", "Could you give me a hand a second?"], "fut": ["Podré ir recién el viernes.", "I won't be able to go until Friday."], "ger": ["Pudiendo elegir, me quedo acá.", "Given the choice, I'd stay here."], "going": ["Vas a poder hacerlo solo.", "You'll be able to do it on your own."], "imp": ["No podía dormir con ese calor.", "I couldn't sleep in that heat."], "perf": ["No he podido encontrar la dirección.", "I haven't been able to find the address."], "pres": ["¿Podés ayudarme un momento?", "Can you help me for a moment?"], "pret": ["No pude venir, perdoname.", "I couldn't come, forgive me."], "subj": ["Ojalá puedas venir.", "Hopefully you can come."]}},
   hablar:{gloss:'to speak',rank:20,forms:{
     pres:['hablo','habl\u00e1s|hablas','habla','hablamos','hablan'],
     imper:['\u2014','habl\u00e1|habla','hable','hablemos','hablen'],
@@ -227,7 +218,7 @@ const V = {
     fut:['hablar\u00e9','hablar\u00e1s','hablar\u00e1','hablaremos','hablar\u00e1n'],
     cond:['hablar\u00eda','hablar\u00edas','hablar\u00eda','hablar\u00edamos','hablar\u00edan'],
     subj:['hable','hables','hable','hablemos','hablen']},
-   ex:{pres:['Hablo muy poco espa\u00f1ol todav\u00eda.','I still speak very little Spanish.']}}
+   ex:{"imper": ["Hablá más despacio, por favor.", "Speak more slowly, please."], "perf": ["He hablado con todo el mundo acá.", "I've spoken to everybody here."], "pres": ["Hablo muy poco español todavía.", "I speak very little Spanish still."], "pret": ["Hablé con el dueño ayer.", "I spoke to the owner yesterday."]}}
 };
 
 let taps = 0, vos = true, levels = new Set(['A1','A2']), cur = 'tener', layout = 'A';
