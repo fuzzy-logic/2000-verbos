@@ -1,5 +1,25 @@
 # Notes for Claude
 
+## The design cycle — do not skip a stage
+
+Any UX or feature work follows these four stages **in order**, and each one is
+**gated by the user's explicit approval** before the next begins. Do not run
+ahead, do not combine stages, and do not start the next one "to save time".
+
+1. **Validate the goal.** Agree what the user is trying to achieve, in a
+   formal written document. Nothing else happens until that document is
+   approved.
+2. **Static wireframes.** Produce **3–4 different low-fidelity static**
+   wireframes exploring genuinely different approaches. The user picks one.
+   Only an approved pick moves on.
+3. **Interactive wireframes.** Evolve the chosen direction into interactive
+   wireframes, iterating until the user approves.
+4. **Code.** Only once interactive wireframes are fully approved. Verify
+   locally, and only then deploy to production.
+
+Writing production data (corpus rows, examples, classification) counts as
+stage 4, not research. It waits for the gate like everything else.
+
 ## Asking the user things
 
 Always ask as **multiple choice, one question at a time**. Never stack several
