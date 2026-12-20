@@ -408,7 +408,7 @@ dar	cond	1s	Daría cualquier cosa por una siesta.	I'd give anything for a nap.	w
 dar	fut	1s	Te daré el número mañana.	I'll give you the number tomorrow.	written
 dar	ger	-	Dando vueltas no vas a encontrarlo.	Going round in circles you won't find it.	written
 dar	going	1s	Te voy a dar una mano.	I'm going to give you a hand.	written
-dar	imp	1s	Me daba vergüenza hablar.	I used to be embarrassed to speak.	written
+dar	imperf	1s	Me daba vergüenza hablar.	I used to be embarrassed to speak.	written
 dar	imper	2s-vos	Dame una mano con esto.	Give me a hand with this.	corpus:10x4
 dar	perf	1s	Ya he dado todo lo que tenía.	I've already given everything I had.	corpus:10x5
 dar	pres	2s-vos	¿Me das una mano, por favor?	Can you give me a hand, please?	corpus:10
@@ -434,7 +434,7 @@ decir	cond	1s	Yo no diría nada todavía.	I wouldn't say anything yet.	written
 decir	fut	1s	Te diré cuando sepa.	I'll tell you when I know.	written
 decir	ger	-	Diciendo eso no ayudás.	Saying that doesn't help.	written
 decir	going	1s	Voy a decirle la verdad.	I'm going to tell him the truth.	written
-decir	imp	3s	Siempre decía lo mismo.	He always used to say the same thing.	written
+decir	imperf	3s	Siempre decía lo mismo.	He always used to say the same thing.	written
 decir	imper	2s-vos	Decime la verdad, nomás.	Just tell me the truth.	corpus:7x5
 decir	perf	1s	No he dicho nada a nadie.	I haven't said anything to anyone.	corpus:7x6
 decir	pres	3s	Siempre dice la verdad.	He always tells the truth.	corpus:7
@@ -648,7 +648,7 @@ estar	cond	3s	Estaría bueno ir al río.	It'd be nice to go to the river.	writte
 estar	fut	1s	Estaré en casa a las ocho.	I'll be home at eight.	written
 estar	ger	-	Estando acá, aproveché para hacer el trámite.	Being here, I took the chance to do the paperwork.	written
 estar	going	3s	Va a estar cerrado el lunes.	It's going to be closed on Monday.	written
-estar	imp	1s	Estaba cansadísimo después del viaje.	I was shattered after the trip.	written
+estar	imperf	1s	Estaba cansadísimo después del viaje.	I was shattered after the trip.	written
 estar	imper	2s-vos	Está tranquilo, ya va a llegar.	Take it easy, it'll get here.	corpus:3x4
 estar	perf	1s	Nunca he estado en el Chaco.	I've never been to the Chaco.	corpus:3x5
 estar	pres	1s	Estoy cansado, pero estoy bien.	I'm tired, but I'm fine.	corpus:3
@@ -757,7 +757,7 @@ haber	cond	3s	Habría que avisarle antes.	Someone ought to tell him first.	writt
 haber	fut	3s	Habrá que esperar un poco.	We'll have to wait a bit.	written
 haber	ger	-	Habiendo tanto calor, mejor salimos de noche.	With it this hot, we're better off going out at night.	written
 haber	going	3s	Va a haber tormenta esta noche.	There's going to be a storm tonight.	written
-haber	imp	3s	Había mucha gente en la terminal.	There were a lot of people at the terminal.	written
+haber	imperf	3s	Había mucha gente en la terminal.	There were a lot of people at the terminal.	written
 haber	perf	3s	Ha habido varios cortes esta semana.	There have been several cuts this week.	written
 haber	pres	3s	Hay mucha gente en el mercado hoy.	There are a lot of people at the market today.	written
 haber	pret	3s	Hubo un corte de luz toda la tarde.	There was a power cut all afternoon.	written
@@ -771,7 +771,7 @@ hacer	cond	1s	Yo haría lo mismo.	I'd do the same.	written
 hacer	fut	3s	Hará calor toda la semana.	It'll be hot all week.	written
 hacer	ger	-	Haciendo un poco de fuerza, entró.	With a bit of a shove, it went in.	written
 hacer	going	1s	Voy a hacer el trámite mañana.	I'm going to do the paperwork tomorrow.	written
-hacer	imp	3s	Hacía frío cuando llegué.	It was cold when I arrived.	written
+hacer	imperf	3s	Hacía frío cuando llegué.	It was cold when I arrived.	written
 hacer	imper	2s-vos	Hacé de cuenta que no pasó nada.	Pretend nothing happened.	corpus:5x5
 hacer	perf	1s	He hecho todo lo que me pediste.	I've done everything you asked me.	corpus:5x6
 hacer	pres	3s	Hace mucho calor en Asunción.	It's very hot in Asunción.	corpus:5
@@ -822,7 +822,7 @@ ir	cond	1s	Iría si no lloviera.	I'd go if it weren't raining.	written
 ir	fut	1s	Iré apenas pueda.	I'll go as soon as I can.	written
 ir	ger	-	Yendo despacio llegás igual.	Going slowly you still get there.	written
 ir	going	1s	Voy a ir el sábado.	I'm going to go on Saturday.	written
-ir	imp	1s	Iba todos los días a la misma panadería.	I used to go to the same bakery every day.	written
+ir	imperf	1s	Iba todos los días a la misma panadería.	I used to go to the same bakery every day.	written
 ir	imper	2s-vos	Andá tranquilo, yo cierro.	Go ahead, I'll lock up.	corpus:8x4
 ir	perf	1s	Todavía no he ido a Ciudad del Este.	I still haven't been to Ciudad del Este.	corpus:8x5
 ir	pres	1s	Mañana voy al centro.	Tomorrow I'm going downtown.	corpus:8
@@ -1053,7 +1053,7 @@ poder	cond	2s-vos	¿Podrías ayudarme un segundo?	Could you give me a hand a sec
 poder	fut	1s	Podré ir recién el viernes.	I won't be able to go until Friday.	written
 poder	ger	-	Pudiendo elegir, me quedo acá.	Given the choice, I'd stay here.	written
 poder	going	2s-vos	Vas a poder hacerlo solo.	You'll be able to do it on your own.	written
-poder	imp	1s	No podía dormir con ese calor.	I couldn't sleep in that heat.	written
+poder	imperf	1s	No podía dormir con ese calor.	I couldn't sleep in that heat.	written
 poder	perf	1s	No he podido encontrar la dirección.	I haven't been able to find the address.	corpus:6x4
 poder	pres	2s-vos	¿Podés ayudarme un momento?	Can you help me for a moment?	corpus:6
 poder	pret	1s	No pude venir, perdoname.	I couldn't come, forgive me.	corpus:6x2
@@ -1282,7 +1282,7 @@ ser	cond	3s	Sería mejor ir temprano.	It'd be better to go early.	written
 ser	fut	3s	Será más barato en efectivo.	It'll be cheaper in cash.	written
 ser	ger	-	Siendo honesto, no entendí nada.	Being honest, I didn't understand a thing.	written
 ser	going	3s	Va a ser más fácil con el tiempo.	It'll get easier with time.	written
-ser	imp	3s	Antes era más tranquilo acá.	It used to be quieter here.	written
+ser	imperf	3s	Antes era más tranquilo acá.	It used to be quieter here.	written
 ser	imper	2s-vos	Sé paciente, el trámite tarda.	Be patient, the paperwork takes a while.	corpus:1x4
 ser	perf	1s	Siempre he sido así, no cambio más.	I've always been like this, I won't change now.	corpus:1x5
 ser	pres	1s	Soy de Inglaterra pero ahora vivo acá.	I'm from England but now I live here.	corpus:1
@@ -1357,7 +1357,7 @@ tener	cond	1s	Tendría que avisarte antes.	I ought to tell you first.	written
 tener	fut	1s	Tendré que pedir permiso.	I'll have to ask for time off.	written
 tener	ger	-	Teniendo tiempo, te ayudo.	If I've got time, I'll help you.	written
 tener	going	2s-vos	Vas a tener que esperar un rato.	You're going to have to wait a while.	written
-tener	imp	1s	Antes tenía otro teléfono.	I used to have another phone.	written
+tener	imperf	1s	Antes tenía otro teléfono.	I used to have another phone.	written
 tener	imper	2s-vos	Tené cuidado con el perro.	Be careful of the dog.	corpus:4x4
 tener	perf	1s	Nunca he tenido dengue, por suerte.	I've never had dengue, luckily.	corpus:4x5
 tener	pres	2s-vos	¿Tenés cambio de cincuenta mil?	Do you have change for fifty thousand?	corpus:4
@@ -1445,7 +1445,7 @@ ver	cond	1s	Vería la película de nuevo.	I'd watch the film again.	written
 ver	fut	1s	Ya veré cómo lo hago.	I'll work out how to do it.	written
 ver	ger	-	Viendo los precios, mejor cocino.	Looking at the prices, I'd better cook.	written
 ver	going	2s-vos	Vas a ver que sale bien.	You'll see it turns out fine.	written
-ver	imp	1s	Antes veía más televisión.	I used to watch more TV.	written
+ver	imperf	1s	Antes veía más televisión.	I used to watch more TV.	written
 ver	imper	2s-vos	Ve vos si está abierto.	You go and see if it's open.	written
 ver	perf	1s	Nunca he visto llover así.	I've never seen it rain like that.	corpus:9x4
 ver	pres	1s	No veo nada sin mis lentes.	I can't see anything without my glasses.	corpus:9

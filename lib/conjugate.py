@@ -271,8 +271,26 @@ class Verb:
             return self.stem[:i] + 'u' + self.stem[i + 1:]
         return self.stem
 
+    def _ar_before_e(self, s):
+        """The -ar orthographic shifts before an e ending: saque, pague, cruce."""
+        if s.endswith('c'):
+            return s[:-1] + 'qu'
+        if s.endswith('g'):
+            return s + 'u'
+        if s.endswith('z'):
+            return s[:-1] + 'c'
+        return s
+
     def spell(self, s, before_e=False):
-        """Spelling shifts a stem needs before the ending that follows it."""
+        """Spelling shifts a stem needs before the ending that follows it.
+
+        The -ger/-gir/-cer/-cir rules below key off the INFINITIVE, so they
+        rewrite whatever stem they are handed. That is right for a stem this
+        class derived (conocer -> conozc) and wrong for one supplied by the
+        irregular table: hacer's yo stem is hag, and running it through here
+        turned it into hazc, which shipped as "hazca" for a year. A caller
+        holding a known-good irregular stem must not come through here.
+        """
         inf = self.inf
         if inf.endswith(('ger', 'gir')):
             return s[:-1] + 'j'
@@ -379,8 +397,20 @@ class Verb:
             return self.irr['subj_stem'] + ('e' if self.ar else 'a')
         yo = self.irr.get('yo')
         if yo and yo.endswith('o'):
-            return self.spell(yo[:-1], self.ar) + ('e' if self.ar else 'a')
+            # the irregular yo stem is already spelled correctly (hag-, dig-,
+            # teng-); only the -ar shift before an e ending still applies
+            stem = yo[:-1]
+            return (self._ar_before_e(stem) if self.ar else stem) + \
+                   ('e' if self.ar else 'a')
         return self.subj_stem(True) + ('e' if self.ar else 'a')
+
+    def subj_is_irregular(self):
+        """True when the subjunctive stem comes from the irregular table
+        rather than from the stem-change rules, which decides whether the
+        nosotros form weakens: tengamos keeps the stem, but durmamos and
+        pensemos do not."""
+        return bool(self.irr.get('subj') or self.irr.get('subj_stem')
+                    or (self.irr.get('yo') or '').endswith('o'))
 
     def command_vos(self):
         if 'cmd' in self.irr:
@@ -548,9 +578,12 @@ class _Para:
             return list(irr['subj'])
         one = v.subjunctive_1s()
         base = one[:-1]
-        weak = v.subj_stem(False)
         e = 'e' if v.ar else 'a'
-        # the stem change survives where the stem is stressed, and 1p is not
+        # The stem change survives where the stem is stressed, and nosotros is
+        # not: pensemos, volvamos, durmamos. But a stem from the irregular
+        # table is not a stem change and must not be weakened away -
+        # tengamos, hagamos, vayamos, salgamos.
+        weak = base if v.subj_is_irregular() else v.subj_stem(False)
         return [one, base + e + 's', base + e + 's', one,
                 weak + e + 'mos', base + e + 'n']
 

@@ -1,0 +1,1101 @@
+rank	verb	tense	yo	vos	tú	él/ella/ud	nosotros	uds/ellos	example_es	example_en	todo	example_source
+1	ser	present	soy	sos	eres	es	somos	son	Soy de Inglaterra pero ahora vivo acá.	I'm from England but now I live here.		corpus:1
+1	ser	imperative		sé	sé	sea		sean	Sé paciente, el trámite tarda.	Be patient, the paperwork takes a while.		corpus:1x4
+1	ser	voy a + inf	voy a ser	vas a ser	vas a ser	va a ser	vamos a ser	van a ser	Va a ser más fácil con el tiempo.	It'll get easier with time.		written
+1	ser	preterite	fui	fuiste	fuiste	fue	fuimos	fueron	Fui profesor antes de venirme.	I was a teacher before I came over.		corpus:1x2
+1	ser	imperfect	era	eras	eras	era	éramos	eran	Antes era más tranquilo acá.	It used to be quieter here.		written
+1	ser	perfect	he sido	has sido	has sido	ha sido	hemos sido	han sido	Siempre he sido así, no cambio más.	I've always been like this, I won't change now.		corpus:1x5
+1	ser	future	seré	serás	serás	será	seremos	serán	Será más barato en efectivo.	It'll be cheaper in cash.		written
+1	ser	conditional	sería	serías	serías	sería	seríamos	serían	Sería mejor ir temprano.	It'd be better to go early.		written
+1	ser	subjunctive	sea	seas	seas	sea	seamos	sean	Espero que sea pronto.	I hope it's soon.		written
+1	ser	gerund	siendo						Siendo honesto, no entendí nada.	Being honest, I didn't understand a thing.		written
+1	ser	participle	sido								NEEDS EXAMPLE	
+2	haber	present	he	has	has	ha	hemos	han	Hay mucha gente en el mercado hoy.	There are a lot of people at the market today.		written
+2	haber	imperative			ha	haya		hayan			NEEDS EXAMPLE	
+2	haber	voy a + inf	voy a haber	vas a haber	vas a haber	va a haber	vamos a haber	van a haber	Va a haber tormenta esta noche.	There's going to be a storm tonight.		written
+2	haber	preterite	hube	hubiste	hubiste	hubo	hubimos	hubieron	Hubo un corte de luz toda la tarde.	There was a power cut all afternoon.		written
+2	haber	imperfect	había	habías	habías	había	habíamos	habían	Había mucha gente en la terminal.	There were a lot of people at the terminal.		written
+2	haber	perfect	he habido	has habido	has habido	ha habido	hemos habido	han habido	Ha habido varios cortes esta semana.	There have been several cuts this week.		written
+2	haber	future	habré	habrás	habrás	habrá	habremos	habrán	Habrá que esperar un poco.	We'll have to wait a bit.		written
+2	haber	conditional	habría	habrías	habrías	habría	habríamos	habrían	Habría que avisarle antes.	Someone ought to tell him first.		written
+2	haber	subjunctive	haya	hayas	hayas	haya	hayamos	hayan	Ojalá no haya fila.	Hopefully there's no queue.		written
+2	haber	gerund	habiendo						Habiendo tanto calor, mejor salimos de noche.	With it this hot, we're better off going out at night.		written
+2	haber	participle	habido								NEEDS EXAMPLE	
+3	estar	present	estoy	estás	estás	está	estamos	están	Estoy cansado, pero estoy bien.	I'm tired, but I'm fine.		corpus:3
+3	estar	imperative		está	está	esté		estén	Está tranquilo, ya va a llegar.	Take it easy, it'll get here.		corpus:3x4
+3	estar	voy a + inf	voy a estar	vas a estar	vas a estar	va a estar	vamos a estar	van a estar	Va a estar cerrado el lunes.	It's going to be closed on Monday.		written
+3	estar	preterite	estuve	estuviste	estuviste	estuvo	estuvimos	estuvieron	Estuve dos semanas en Encarnación.	I was in Encarnación for two weeks.		corpus:3x2
+3	estar	imperfect	estaba	estabas	estabas	estaba	estábamos	estaban	Estaba cansadísimo después del viaje.	I was shattered after the trip.		written
+3	estar	perfect	he estado	has estado	has estado	ha estado	hemos estado	han estado	Nunca he estado en el Chaco.	I've never been to the Chaco.		corpus:3x5
+3	estar	future	estaré	estarás	estarás	estará	estaremos	estarán	Estaré en casa a las ocho.	I'll be home at eight.		written
+3	estar	conditional	estaría	estarías	estarías	estaría	estaríamos	estarían	Estaría bueno ir al río.	It'd be nice to go to the river.		written
+3	estar	subjunctive	esté	estés	estés	esté	estemos	estén	Avisame cuando estés listo.	Let me know when you're ready.		written
+3	estar	gerund	estando						Estando acá, aproveché para hacer el trámite.	Being here, I took the chance to do the paperwork.		written
+3	estar	participle	estado								NEEDS EXAMPLE	
+4	tener	present	tengo	tenés	tienes	tiene	tenemos	tienen	¿Tenés cambio de cincuenta mil?	Do you have change for fifty thousand?		corpus:4
+4	tener	imperative		tené	ten	tenga		tengan	Tené cuidado con el perro.	Be careful of the dog.		corpus:4x4
+4	tener	voy a + inf	voy a tener	vas a tener	vas a tener	va a tener	vamos a tener	van a tener	Vas a tener que esperar un rato.	You're going to have to wait a while.		written
+4	tener	preterite	tuve	tuviste	tuviste	tuvo	tuvimos	tuvieron	Ayer tuve un problema con la moto.	Yesterday I had a problem with the moto.		corpus:4x2
+4	tener	imperfect	tenía	tenías	tenías	tenía	teníamos	tenían	Antes tenía otro teléfono.	I used to have another phone.		written
+4	tener	perfect	he tenido	has tenido	has tenido	ha tenido	hemos tenido	han tenido	Nunca he tenido dengue, por suerte.	I've never had dengue, luckily.		corpus:4x5
+4	tener	future	tendré	tendrás	tendrás	tendrá	tendremos	tendrán	Tendré que pedir permiso.	I'll have to ask for time off.		written
+4	tener	conditional	tendría	tendrías	tendrías	tendría	tendríamos	tendrían	Tendría que avisarte antes.	I ought to tell you first.		written
+4	tener	subjunctive	tenga	tengas	tengas	tenga	tengamos	tengan	Espero que tengas suerte.	I hope you get lucky.		written
+4	tener	gerund	teniendo						Teniendo tiempo, te ayudo.	If I've got time, I'll help you.		written
+4	tener	participle	tenido								NEEDS EXAMPLE	
+5	hacer	present	hago	hacés	haces	hace	hacemos	hacen	Hace mucho calor en Asunción.	It's very hot in Asunción.		corpus:5
+5	hacer	imperative		hacé	haz	haga		hagan	Hacé de cuenta que no pasó nada.	Pretend nothing happened.		corpus:5x5
+5	hacer	voy a + inf	voy a hacer	vas a hacer	vas a hacer	va a hacer	vamos a hacer	van a hacer	Voy a hacer el trámite mañana.	I'm going to do the paperwork tomorrow.		written
+5	hacer	preterite	hice	hiciste	hiciste	hizo	hicimos	hicieron	Hice el trámite y salió rápido.	I did the paperwork and it came out quickly.		corpus:5x3
+5	hacer	imperfect	hacía	hacías	hacías	hacía	hacíamos	hacían	Hacía frío cuando llegué.	It was cold when I arrived.		written
+5	hacer	perfect	he hecho	has hecho	has hecho	ha hecho	hemos hecho	han hecho	He hecho todo lo que me pediste.	I've done everything you asked me.		corpus:5x6
+5	hacer	future	haré	harás	harás	hará	haremos	harán	Hará calor toda la semana.	It'll be hot all week.		written
+5	hacer	conditional	haría	harías	harías	haría	haríamos	harían	Yo haría lo mismo.	I'd do the same.		written
+5	hacer	subjunctive	haga	hagas	hagas	haga	hagamos	hagan	No creo que haga falta.	I don't think it's needed.		written
+5	hacer	gerund	haciendo						Haciendo un poco de fuerza, entró.	With a bit of a shove, it went in.		written
+5	hacer	participle	hecho								NEEDS EXAMPLE	
+6	poder	present	puedo	podés	puedes	puede	podemos	pueden	¿Podés ayudarme un momento?	Can you help me for a moment?		corpus:6
+6	poder	imperative		podé	puede	pueda		puedan			NEEDS EXAMPLE	
+6	poder	voy a + inf	voy a poder	vas a poder	vas a poder	va a poder	vamos a poder	van a poder	Vas a poder hacerlo solo.	You'll be able to do it on your own.		written
+6	poder	preterite	pude	pudiste	pudiste	pudo	pudimos	pudieron	No pude venir, perdoname.	I couldn't come, forgive me.		corpus:6x2
+6	poder	imperfect	podía	podías	podías	podía	podíamos	podían	No podía dormir con ese calor.	I couldn't sleep in that heat.		written
+6	poder	perfect	he podido	has podido	has podido	ha podido	hemos podido	han podido	No he podido encontrar la dirección.	I haven't been able to find the address.		corpus:6x4
+6	poder	future	podré	podrás	podrás	podrá	podremos	podrán	Podré ir recién el viernes.	I won't be able to go until Friday.		written
+6	poder	conditional	podría	podrías	podrías	podría	podríamos	podrían	¿Podrías ayudarme un segundo?	Could you give me a hand a second?		written
+6	poder	subjunctive	pueda	puedas	puedas	pueda	podamos	puedan	Ojalá puedas venir.	Hopefully you can come.		written
+6	poder	gerund	pudiendo						Pudiendo elegir, me quedo acá.	Given the choice, I'd stay here.		written
+6	poder	participle	podido								NEEDS EXAMPLE	
+7	decir	present	digo	decís	dices	dice	decimos	dicen	Siempre dice la verdad.	He always tells the truth.		corpus:7
+7	decir	imperative		decí	di	diga		digan	Decime la verdad, nomás.	Just tell me the truth.		corpus:7x5
+7	decir	voy a + inf	voy a decir	vas a decir	vas a decir	va a decir	vamos a decir	van a decir	Voy a decirle la verdad.	I'm going to tell him the truth.		written
+7	decir	preterite	dije	dijiste	dijiste	dijo	dijimos	dijeron	Le dije que venía más tarde.	I told them I was coming later.		corpus:7x3
+7	decir	imperfect	decía	decías	decías	decía	decíamos	decían	Siempre decía lo mismo.	He always used to say the same thing.		written
+7	decir	perfect	he dicho	has dicho	has dicho	ha dicho	hemos dicho	han dicho	No he dicho nada a nadie.	I haven't said anything to anyone.		corpus:7x6
+7	decir	future	diré	dirás	dirás	dirá	diremos	dirán	Te diré cuando sepa.	I'll tell you when I know.		written
+7	decir	conditional	diría	dirías	dirías	diría	diríamos	dirían	Yo no diría nada todavía.	I wouldn't say anything yet.		written
+7	decir	subjunctive	diga	digas	digas	diga	digamos	digan	No le digas nada por ahora.	Don't tell him anything for now.		written
+7	decir	gerund	diciendo						Diciendo eso no ayudás.	Saying that doesn't help.		written
+7	decir	participle	dicho								NEEDS EXAMPLE	
+8	ir	present	voy	vas	vas	va	vamos	van	Mañana voy al centro.	Tomorrow I'm going downtown.		corpus:8
+8	ir	imperative		andá	ve	vaya		vayan	Andá tranquilo, yo cierro.	Go ahead, I'll lock up.		corpus:8x4
+8	ir	voy a + inf	voy a ir	vas a ir	vas a ir	va a ir	vamos a ir	van a ir	Voy a ir el sábado.	I'm going to go on Saturday.		written
+8	ir	preterite	fui	fuiste	fuiste	fue	fuimos	fueron	Fui al mercado temprano.	I went to the market early.		corpus:8x2
+8	ir	imperfect	iba	ibas	ibas	iba	íbamos	iban	Iba todos los días a la misma panadería.	I used to go to the same bakery every day.		written
+8	ir	perfect	he ido	has ido	has ido	ha ido	hemos ido	han ido	Todavía no he ido a Ciudad del Este.	I still haven't been to Ciudad del Este.		corpus:8x5
+8	ir	future	iré	irás	irás	irá	iremos	irán	Iré apenas pueda.	I'll go as soon as I can.		written
+8	ir	conditional	iría	irías	irías	iría	iríamos	irían	Iría si no lloviera.	I'd go if it weren't raining.		written
+8	ir	subjunctive	vaya	vayas	vayas	vaya	vayamos	vayan	Quiere que vayamos juntos.	He wants us to go together.		written
+8	ir	gerund	yendo						Yendo despacio llegás igual.	Going slowly you still get there.		written
+8	ir	participle	ido								NEEDS EXAMPLE	
+9	ver	present	veo	ves	ves	ve	vemos	ven	No veo nada sin mis lentes.	I can't see anything without my glasses.		corpus:9
+9	ver	imperative		ve	ve	vea		vean	Ve vos si está abierto.	You go and see if it's open.		written
+9	ver	voy a + inf	voy a ver	vas a ver	vas a ver	va a ver	vamos a ver	van a ver	Vas a ver que sale bien.	You'll see it turns out fine.		written
+9	ver	preterite	vi	viste	viste	vio	vimos	vieron	Vi a tu hermano en la plaza.	I saw your brother in the square.		corpus:9x2
+9	ver	imperfect	veía	veías	veías	veía	veíamos	veían	Antes veía más televisión.	I used to watch more TV.		written
+9	ver	perfect	he visto	has visto	has visto	ha visto	hemos visto	han visto	Nunca he visto llover así.	I've never seen it rain like that.		corpus:9x4
+9	ver	future	veré	verás	verás	verá	veremos	verán	Ya veré cómo lo hago.	I'll work out how to do it.		written
+9	ver	conditional	vería	verías	verías	vería	veríamos	verían	Vería la película de nuevo.	I'd watch the film again.		written
+9	ver	subjunctive	vea	veas	veas	vea	veamos	vean	Quiero que veas esto.	I want you to see this.		written
+9	ver	gerund	viendo						Viendo los precios, mejor cocino.	Looking at the prices, I'd better cook.		written
+9	ver	participle	visto								NEEDS EXAMPLE	
+10	dar	present	doy	das	das	da	damos	dan	¿Me das una mano, por favor?	Can you give me a hand, please?		corpus:10
+10	dar	imperative		da	da	dé		den	Dame una mano con esto.	Give me a hand with this.		corpus:10x4
+10	dar	voy a + inf	voy a dar	vas a dar	vas a dar	va a dar	vamos a dar	van a dar	Te voy a dar una mano.	I'm going to give you a hand.		written
+10	dar	preterite	di	diste	diste	dio	dimos	dieron	Le di la plata al casero.	I gave the money to the landlord.		corpus:10x2
+10	dar	imperfect	daba	dabas	dabas	daba	dábamos	daban	Me daba vergüenza hablar.	I used to be embarrassed to speak.		written
+10	dar	perfect	he dado	has dado	has dado	ha dado	hemos dado	han dado	Ya he dado todo lo que tenía.	I've already given everything I had.		corpus:10x5
+10	dar	future	daré	darás	darás	dará	daremos	darán	Te daré el número mañana.	I'll give you the number tomorrow.		written
+10	dar	conditional	daría	darías	darías	daría	daríamos	darían	Daría cualquier cosa por una siesta.	I'd give anything for a nap.		written
+10	dar	subjunctive	dé	des	des	dé	demos	den	Espero que te dé tiempo.	I hope you have time.		written
+10	dar	gerund	dando						Dando vueltas no vas a encontrarlo.	Going round in circles you won't find it.		written
+10	dar	participle	dado								NEEDS EXAMPLE	
+11	saber	present	sé	sabés	sabes	sabe	sabemos	saben	No sé cómo se dice eso en español.	I don't know how you say that in Spanish.		corpus:11
+11	saber	imperative		sabé	sabe	sepa		sepan	Sabé que acá siempre tenés lugar.	Know that you always have a place here.		corpus:11x4
+11	saber	voy a + inf	voy a saber	vas a saber	vas a saber	va a saber	vamos a saber	van a saber			NEEDS EXAMPLE	
+11	saber	preterite	supe	supiste	supiste	supo	supimos	supieron	Recién supe lo que pasó.	I only just found out what happened.		corpus:11x2
+11	saber	imperfect	sabía	sabías	sabías	sabía	sabíamos	sabían			NEEDS EXAMPLE	
+11	saber	perfect	he sabido	has sabido	has sabido	ha sabido	hemos sabido	han sabido	Nunca he sabido explicarlo bien.	I've never known how to explain it well.		corpus:11x5
+11	saber	future	sabré	sabrás	sabrás	sabrá	sabremos	sabrán			NEEDS EXAMPLE	
+11	saber	conditional	sabría	sabrías	sabrías	sabría	sabríamos	sabrían			NEEDS EXAMPLE	
+11	saber	subjunctive	sepa	sepas	sepas	sepa	sepamos	sepan			NEEDS EXAMPLE	
+11	saber	gerund	sabiendo								NEEDS EXAMPLE	
+11	saber	participle	sabido								NEEDS EXAMPLE	
+12	querer	present	quiero	querés	quieres	quiere	queremos	quieren	Quiero aprender español rápido.	I want to learn Spanish fast.		corpus:12
+12	querer	imperative		queré	quiere	quiera		quieran	Quereme un poco, nomás.	Love me a little, that's all.		corpus:12x4
+12	querer	voy a + inf	voy a querer	vas a querer	vas a querer	va a querer	vamos a querer	van a querer			NEEDS EXAMPLE	
+12	querer	preterite	quise	quisiste	quisiste	quiso	quisimos	quisieron	Quise avisarte pero no había señal.	I tried to let you know but there was no signal.		corpus:12x2
+12	querer	imperfect	quería	querías	querías	quería	queríamos	querían			NEEDS EXAMPLE	
+12	querer	perfect	he querido	has querido	has querido	ha querido	hemos querido	han querido	Siempre he querido aprender guaraní.	I've always wanted to learn Guaraní.		corpus:12x5
+12	querer	future	querré	querrás	querrás	querrá	querremos	querrán			NEEDS EXAMPLE	
+12	querer	conditional	querría	querrías	querrías	querría	querríamos	querrían			NEEDS EXAMPLE	
+12	querer	subjunctive	quiera	quieras	quieras	quiera	queramos	quieran			NEEDS EXAMPLE	
+12	querer	gerund	queriendo								NEEDS EXAMPLE	
+12	querer	participle	querido								NEEDS EXAMPLE	
+13	llegar	present	llego	llegás	llegas	llega	llegamos	llegan	El colectivo llega en diez minutos.	The bus arrives in ten minutes.		corpus:13
+13	llegar	imperative		llegá	llega	llegue		lleguen	Llegá temprano que hay cola.	Get there early, there's a queue.		corpus:13x5
+13	llegar	voy a + inf	voy a llegar	vas a llegar	vas a llegar	va a llegar	vamos a llegar	van a llegar			NEEDS EXAMPLE	
+13	llegar	preterite	llegué	llegaste	llegaste	llegó	llegamos	llegaron	Llegué tarde por el tráfico.	I arrived late because of the traffic.		corpus:13x3
+13	llegar	imperfect	llegaba	llegabas	llegabas	llegaba	llegábamos	llegaban			NEEDS EXAMPLE	
+13	llegar	perfect	he llegado	has llegado	has llegado	ha llegado	hemos llegado	han llegado	He llegado a conocer bien el barrio.	I've come to know the neighbourhood well.		corpus:13x6
+13	llegar	future	llegaré	llegarás	llegarás	llegará	llegaremos	llegarán			NEEDS EXAMPLE	
+13	llegar	conditional	llegaría	llegarías	llegarías	llegaría	llegaríamos	llegarían			NEEDS EXAMPLE	
+13	llegar	subjunctive	llegue	llegues	llegues	llegue	lleguemos	lleguen			NEEDS EXAMPLE	
+13	llegar	gerund	llegando								NEEDS EXAMPLE	
+13	llegar	participle	llegado								NEEDS EXAMPLE	
+14	pasar	present	paso	pasás	pasas	pasa	pasamos	pasan	Paso por tu casa a la tarde.	I'll come by your place in the afternoon.		corpus:14x1
+14	pasar	imperative		pasá	pasa	pase		pasen	Pasá, no te quedes en la puerta.	Come in, don't stand in the doorway.		corpus:14x5
+14	pasar	voy a + inf	voy a pasar	vas a pasar	vas a pasar	va a pasar	vamos a pasar	van a pasar			NEEDS EXAMPLE	
+14	pasar	preterite	pasé	pasaste	pasaste	pasó	pasamos	pasaron	Pasé toda la mañana en la fila.	I spent the whole morning in the queue.		corpus:14x3
+14	pasar	imperfect	pasaba	pasabas	pasabas	pasaba	pasábamos	pasaban			NEEDS EXAMPLE	
+14	pasar	perfect	he pasado	has pasado	has pasado	ha pasado	hemos pasado	han pasado	He pasado por eso también.	I've been through that too.		corpus:14x6
+14	pasar	future	pasaré	pasarás	pasarás	pasará	pasaremos	pasarán			NEEDS EXAMPLE	
+14	pasar	conditional	pasaría	pasarías	pasarías	pasaría	pasaríamos	pasarían			NEEDS EXAMPLE	
+14	pasar	subjunctive	pase	pases	pases	pase	pasemos	pasen			NEEDS EXAMPLE	
+14	pasar	gerund	pasando								NEEDS EXAMPLE	
+14	pasar	participle	pasado								NEEDS EXAMPLE	
+15	deber	present	debo	debés	debes	debe	debemos	deben	Debo ir al banco mañana.	I have to go to the bank tomorrow.		corpus:15
+15	deber	imperative		debé	debe	deba		deban			NEEDS EXAMPLE	
+15	deber	voy a + inf	voy a deber	vas a deber	vas a deber	va a deber	vamos a deber	van a deber			NEEDS EXAMPLE	
+15	deber	preterite	debí	debiste	debiste	debió	debimos	debieron	Debí preguntar antes de firmar.	I should have asked before signing.		corpus:15x2
+15	deber	imperfect	debía	debías	debías	debía	debíamos	debían			NEEDS EXAMPLE	
+15	deber	perfect	he debido	has debido	has debido	ha debido	hemos debido	han debido	He debido aprender a esperar.	I've had to learn to wait.		corpus:15x4
+15	deber	future	deberé	deberás	deberás	deberá	deberemos	deberán			NEEDS EXAMPLE	
+15	deber	conditional	debería	deberías	deberías	debería	deberíamos	deberían	Debería llegar a las ocho.	It should arrive at eight.		corpus:687
+15	deber	subjunctive	deba	debas	debas	deba	debamos	deban			NEEDS EXAMPLE	
+15	deber	gerund	debiendo								NEEDS EXAMPLE	
+15	deber	participle	debido								NEEDS EXAMPLE	
+16	poner	present	pongo	ponés	pones	pone	ponemos	ponen	Pongo la pava y charlamos.	I'll put the kettle on and we'll chat.		corpus:16x1
+16	poner	imperative		poné	pon	ponga		pongan	Poné la plata en la mesa.	Put the money on the table.		corpus:16
+16	poner	voy a + inf	voy a poner	vas a poner	vas a poner	va a poner	vamos a poner	van a poner			NEEDS EXAMPLE	
+16	poner	preterite	puse	pusiste	pusiste	puso	pusimos	pusieron	Puse la plata en la mesa.	I put the money on the table.		corpus:16x3
+16	poner	imperfect	ponía	ponías	ponías	ponía	poníamos	ponían			NEEDS EXAMPLE	
+16	poner	perfect	he puesto	has puesto	has puesto	ha puesto	hemos puesto	han puesto	He puesto todo en una caja.	I've put everything in one box.		corpus:16x5
+16	poner	future	pondré	pondrás	pondrás	pondrá	pondremos	pondrán			NEEDS EXAMPLE	
+16	poner	conditional	pondría	pondrías	pondrías	pondría	pondríamos	pondrían			NEEDS EXAMPLE	
+16	poner	subjunctive	ponga	pongas	pongas	ponga	pongamos	pongan			NEEDS EXAMPLE	
+16	poner	gerund	poniendo								NEEDS EXAMPLE	
+16	poner	participle	puesto								NEEDS EXAMPLE	
+17	parecer	present	parezco	parecés	pareces	parece	parecemos	parecen	Me parece una buena idea.	That seems like a good idea to me.		corpus:17
+17	parecer	imperative		parecé	parece	parezca		parezcan			NEEDS EXAMPLE	
+17	parecer	voy a + inf	voy a parecer	vas a parecer	vas a parecer	va a parecer	vamos a parecer	van a parecer			NEEDS EXAMPLE	
+17	parecer	preterite	parecí	pareciste	pareciste	pareció	parecimos	parecieron	Parecí tranquilo pero estaba nervioso.	I seemed calm but I was nervous.		corpus:17x3
+17	parecer	imperfect	parecía	parecías	parecías	parecía	parecíamos	parecían			NEEDS EXAMPLE	
+17	parecer	perfect	he parecido	has parecido	has parecido	ha parecido	hemos parecido	han parecido	Siempre me ha parecido injusto.	It's always seemed unfair to me.		corpus:17x5
+17	parecer	future	pareceré	parecerás	parecerás	parecerá	pareceremos	parecerán			NEEDS EXAMPLE	
+17	parecer	conditional	parecería	parecerías	parecerías	parecería	pareceríamos	parecerían			NEEDS EXAMPLE	
+17	parecer	subjunctive	parezca	parezcas	parezcas	parezca	parezcamos	parezcan			NEEDS EXAMPLE	
+17	parecer	gerund	pareciendo								NEEDS EXAMPLE	
+17	parecer	participle	parecido								NEEDS EXAMPLE	
+18	quedar	present	quedo	quedás	quedas	queda	quedamos	quedan	Quedamos en vernos a las ocho.	We agreed to meet at eight.		corpus:18
+18	quedar	imperative		quedá	queda	quede		queden	Quedate un rato más.	Stay a bit longer.		corpus:18x5
+18	quedar	voy a + inf	voy a quedar	vas a quedar	vas a quedar	va a quedar	vamos a quedar	van a quedar			NEEDS EXAMPLE	
+18	quedar	preterite	quedé	quedaste	quedaste	quedó	quedamos	quedaron	Quedé en verlo el lunes.	I agreed to see him on Monday.		corpus:18x3
+18	quedar	imperfect	quedaba	quedabas	quedabas	quedaba	quedábamos	quedaban			NEEDS EXAMPLE	
+18	quedar	perfect	he quedado	has quedado	has quedado	ha quedado	hemos quedado	han quedado	Me he quedado sin saldo.	I've run out of credit.		corpus:18x6
+18	quedar	future	quedaré	quedarás	quedarás	quedará	quedaremos	quedarán			NEEDS EXAMPLE	
+18	quedar	conditional	quedaría	quedarías	quedarías	quedaría	quedaríamos	quedarían			NEEDS EXAMPLE	
+18	quedar	subjunctive	quede	quedes	quedes	quede	quedemos	queden			NEEDS EXAMPLE	
+18	quedar	gerund	quedando								NEEDS EXAMPLE	
+18	quedar	participle	quedado								NEEDS EXAMPLE	
+19	creer	present	creo	creés	crees	cree	creemos	creen	Creo que tenés razón.	I think you're right.		corpus:19
+19	creer	imperative		creé	cree	crea		crean	Creeme que no fue a propósito.	Believe me, it wasn't on purpose.		corpus:19x4
+19	creer	voy a + inf	voy a creer	vas a creer	vas a creer	va a creer	vamos a creer	van a creer			NEEDS EXAMPLE	
+19	creer	preterite	creí	creíste	creíste	creyó	creímos	creyeron	Creí que era feriado.	I thought it was a holiday.		corpus:19x2
+19	creer	imperfect	creía	creías	creías	creía	creíamos	creían			NEEDS EXAMPLE	
+19	creer	perfect	he creído	has creído	has creído	ha creído	hemos creído	han creído	Siempre he creído en eso.	I've always believed in that.		corpus:19x5
+19	creer	future	creeré	creerás	creerás	creerá	creeremos	creerán			NEEDS EXAMPLE	
+19	creer	conditional	creería	creerías	creerías	creería	creeríamos	creerían			NEEDS EXAMPLE	
+19	creer	subjunctive	crea	creas	creas	crea	creamos	crean			NEEDS EXAMPLE	
+19	creer	gerund	creyendo								NEEDS EXAMPLE	
+19	creer	participle	creído								NEEDS EXAMPLE	
+20	hablar	present	hablo	hablás	hablas	habla	hablamos	hablan	Hablo muy poco español todavía.	I speak very little Spanish still.		corpus:20
+20	hablar	imperative		hablá	habla	hable		hablen	Hablá más despacio, por favor.	Speak more slowly, please.		corpus:20x4
+20	hablar	voy a + inf	voy a hablar	vas a hablar	vas a hablar	va a hablar	vamos a hablar	van a hablar			NEEDS EXAMPLE	
+20	hablar	preterite	hablé	hablaste	hablaste	habló	hablamos	hablaron	Hablé con el dueño ayer.	I spoke to the owner yesterday.		corpus:20x2
+20	hablar	imperfect	hablaba	hablabas	hablabas	hablaba	hablábamos	hablaban			NEEDS EXAMPLE	
+20	hablar	perfect	he hablado	has hablado	has hablado	ha hablado	hemos hablado	han hablado	He hablado con todo el mundo acá.	I've spoken to everybody here.		corpus:20x5
+20	hablar	future	hablaré	hablarás	hablarás	hablará	hablaremos	hablarán			NEEDS EXAMPLE	
+20	hablar	conditional	hablaría	hablarías	hablarías	hablaría	hablaríamos	hablarían			NEEDS EXAMPLE	
+20	hablar	subjunctive	hable	hables	hables	hable	hablemos	hablen			NEEDS EXAMPLE	
+20	hablar	gerund	hablando								NEEDS EXAMPLE	
+20	hablar	participle	hablado								NEEDS EXAMPLE	
+21	llevar	present	llevo	llevás	llevas	lleva	llevamos	llevan	¿Me llevás hasta la esquina?	Can you take me to the corner?		corpus:21
+21	llevar	imperative		llevá	lleva	lleve		lleven	Llevá esto a la cocina.	Take this to the kitchen.		corpus:21x4
+21	llevar	voy a + inf	voy a llevar	vas a llevar	vas a llevar	va a llevar	vamos a llevar	van a llevar			NEEDS EXAMPLE	
+21	llevar	preterite	llevé	llevaste	llevaste	llevó	llevamos	llevaron	Llevé el auto al taller.	I took the car to the garage.		corpus:21x2
+21	llevar	imperfect	llevaba	llevabas	llevabas	llevaba	llevábamos	llevaban			NEEDS EXAMPLE	
+21	llevar	perfect	he llevado	has llevado	has llevado	ha llevado	hemos llevado	han llevado	He llevado a mis hijos a la escuela.	I've taken my children to school.		corpus:21x5
+21	llevar	future	llevaré	llevarás	llevarás	llevará	llevaremos	llevarán			NEEDS EXAMPLE	
+21	llevar	conditional	llevaría	llevarías	llevarías	llevaría	llevaríamos	llevarían			NEEDS EXAMPLE	
+21	llevar	subjunctive	lleve	lleves	lleves	lleve	llevemos	lleven			NEEDS EXAMPLE	
+21	llevar	gerund	llevando								NEEDS EXAMPLE	
+21	llevar	participle	llevado								NEEDS EXAMPLE	
+22	dejar	present	dejo	dejás	dejas	deja	dejamos	dejan	Dejo las llaves abajo.	I'll leave the keys downstairs.		corpus:22x1
+22	dejar	imperative		dejá	deja	deje		dejen	Dejá tus cosas acá, no pasa nada.	Leave your things here, it's fine.		corpus:22
+22	dejar	voy a + inf	voy a dejar	vas a dejar	vas a dejar	va a dejar	vamos a dejar	van a dejar			NEEDS EXAMPLE	
+22	dejar	preterite	dejé	dejaste	dejaste	dejó	dejamos	dejaron	Dejé de fumar hace un año.	I gave up smoking a year ago.		corpus:22x3
+22	dejar	imperfect	dejaba	dejabas	dejabas	dejaba	dejábamos	dejaban			NEEDS EXAMPLE	
+22	dejar	perfect	he dejado	has dejado	has dejado	ha dejado	hemos dejado	han dejado	He dejado todo listo.	I've left everything ready.		corpus:22x5
+22	dejar	future	dejaré	dejarás	dejarás	dejará	dejaremos	dejarán			NEEDS EXAMPLE	
+22	dejar	conditional	dejaría	dejarías	dejarías	dejaría	dejaríamos	dejarían			NEEDS EXAMPLE	
+22	dejar	subjunctive	deje	dejes	dejes	deje	dejemos	dejen			NEEDS EXAMPLE	
+22	dejar	gerund	dejando								NEEDS EXAMPLE	
+22	dejar	participle	dejado								NEEDS EXAMPLE	
+23	seguir	present	sigo	seguís	sigues	sigue	seguimos	siguen	Sigo estudiando todas las noches.	I keep studying every night.		corpus:23x1
+23	seguir	imperative		seguí	sigue	siga		sigan	Seguí derecho dos cuadras.	Keep going straight for two blocks.		corpus:23
+23	seguir	voy a + inf	voy a seguir	vas a seguir	vas a seguir	va a seguir	vamos a seguir	van a seguir			NEEDS EXAMPLE	
+23	seguir	preterite	seguí	seguiste	seguiste	siguió	seguimos	siguieron	Seguí el consejo y salió bien.	I followed the advice and it worked out.		corpus:23x3
+23	seguir	imperfect	seguía	seguías	seguías	seguía	seguíamos	seguían			NEEDS EXAMPLE	
+23	seguir	perfect	he seguido	has seguido	has seguido	ha seguido	hemos seguido	han seguido	He seguido tu consejo al pie de la letra.	I've followed your advice to the letter.		corpus:23x5
+23	seguir	future	seguiré	seguirás	seguirás	seguirá	seguiremos	seguirán			NEEDS EXAMPLE	
+23	seguir	conditional	seguiría	seguirías	seguirías	seguiría	seguiríamos	seguirían			NEEDS EXAMPLE	
+23	seguir	subjunctive	siga	sigas	sigas	siga	sigamos	sigan			NEEDS EXAMPLE	
+23	seguir	gerund	siguiendo								NEEDS EXAMPLE	
+23	seguir	participle	seguido								NEEDS EXAMPLE	
+24	encontrar	present	encuentro	encontrás	encuentras	encuentra	encontramos	encuentran	No encuentro mis llaves.	I can't find my keys.		corpus:24
+24	encontrar	imperative		encontrá	encuentra	encuentre		encuentren	Encontrame en la esquina.	Meet me on the corner.		corpus:24x4
+24	encontrar	voy a + inf	voy a encontrar	vas a encontrar	vas a encontrar	va a encontrar	vamos a encontrar	van a encontrar			NEEDS EXAMPLE	
+24	encontrar	preterite	encontré	encontraste	encontraste	encontró	encontramos	encontraron	Me encontré con un amigo en el súper.	I ran into a friend at the supermarket.		corpus:248
+24	encontrar	imperfect	encontraba	encontrabas	encontrabas	encontraba	encontrábamos	encontraban			NEEDS EXAMPLE	
+24	encontrar	perfect	he encontrado	has encontrado	has encontrado	ha encontrado	hemos encontrado	han encontrado	He encontrado un lugar bárbaro.	I've found a great place.		corpus:24x5
+24	encontrar	future	encontraré	encontrarás	encontrarás	encontrará	encontraremos	encontrarán			NEEDS EXAMPLE	
+24	encontrar	conditional	encontraría	encontrarías	encontrarías	encontraría	encontraríamos	encontrarían			NEEDS EXAMPLE	
+24	encontrar	subjunctive	encuentre	encuentres	encuentres	encuentre	encontremos	encuentren			NEEDS EXAMPLE	
+24	encontrar	gerund	encontrando								NEEDS EXAMPLE	
+24	encontrar	participle	encontrado								NEEDS EXAMPLE	
+25	llamar	present	llamo	llamás	llamas	llama	llamamos	llaman	Te llamo más tarde.	I'll call you later.		corpus:25
+25	llamar	imperative		llamá	llama	llame		llamen	Llamame cuando llegues.	Call me when you get there.		corpus:25x4
+25	llamar	voy a + inf	voy a llamar	vas a llamar	vas a llamar	va a llamar	vamos a llamar	van a llamar			NEEDS EXAMPLE	
+25	llamar	preterite	llamé	llamaste	llamaste	llamó	llamamos	llamaron	Llamé tres veces y no atendió.	I called three times and he didn't pick up.		corpus:25x2
+25	llamar	imperfect	llamaba	llamabas	llamabas	llamaba	llamábamos	llamaban			NEEDS EXAMPLE	
+25	llamar	perfect	he llamado	has llamado	has llamado	ha llamado	hemos llamado	han llamado	He llamado pero no hay señal.	I've called but there's no signal.		corpus:25x5
+25	llamar	future	llamaré	llamarás	llamarás	llamará	llamaremos	llamarán			NEEDS EXAMPLE	
+25	llamar	conditional	llamaría	llamarías	llamarías	llamaría	llamaríamos	llamarían			NEEDS EXAMPLE	
+25	llamar	subjunctive	llame	llames	llames	llame	llamemos	llamen			NEEDS EXAMPLE	
+25	llamar	gerund	llamando								NEEDS EXAMPLE	
+25	llamar	participle	llamado								NEEDS EXAMPLE	
+26	venir	present	vengo	venís	vienes	viene	venimos	vienen	¿Venís conmigo al mercado?	Are you coming with me to the market?		corpus:26
+26	venir	imperative		vení	ven	venga		vengan	Vení un ratito, te muestro algo.	Come over for a bit, I'll show you something.		corpus:26x4
+26	venir	voy a + inf	voy a venir	vas a venir	vas a venir	va a venir	vamos a venir	van a venir			NEEDS EXAMPLE	
+26	venir	preterite	vine	viniste	viniste	vino	vinimos	vinieron	Vine en colectivo, salió más barato.	I came by bus, it was cheaper.		corpus:26x2
+26	venir	imperfect	venía	venías	venías	venía	veníamos	venían			NEEDS EXAMPLE	
+26	venir	perfect	he venido	has venido	has venido	ha venido	hemos venido	han venido	He venido tres veces y nunca está.	I've come three times and he's never in.		corpus:26x5
+26	venir	future	vendré	vendrás	vendrás	vendrá	vendremos	vendrán			NEEDS EXAMPLE	
+26	venir	conditional	vendría	vendrías	vendrías	vendría	vendríamos	vendrían			NEEDS EXAMPLE	
+26	venir	subjunctive	venga	vengas	vengas	venga	vengamos	vengan			NEEDS EXAMPLE	
+26	venir	gerund	viniendo								NEEDS EXAMPLE	
+26	venir	participle	venido								NEEDS EXAMPLE	
+27	pensar	present	pienso	pensás	piensas	piensa	pensamos	piensan	¿Qué pensás de la idea?	What do you think of the idea?		corpus:27x1
+27	pensar	imperative		pensá	piensa	piense		piensen	Pensá bien antes de firmar.	Think carefully before you sign.		corpus:27x4
+27	pensar	voy a + inf	voy a pensar	vas a pensar	vas a pensar	va a pensar	vamos a pensar	van a pensar			NEEDS EXAMPLE	
+27	pensar	preterite	pensé	pensaste	pensaste	pensó	pensamos	pensaron	Pensé que era más lejos.	I thought it was further.		corpus:27x2
+27	pensar	imperfect	pensaba	pensabas	pensabas	pensaba	pensábamos	pensaban			NEEDS EXAMPLE	
+27	pensar	perfect	he pensado	has pensado	has pensado	ha pensado	hemos pensado	han pensado	He pensado mucho en eso.	I've thought about it a lot.		corpus:27x5
+27	pensar	future	pensaré	pensarás	pensarás	pensará	pensaremos	pensarán			NEEDS EXAMPLE	
+27	pensar	conditional	pensaría	pensarías	pensarías	pensaría	pensaríamos	pensarían			NEEDS EXAMPLE	
+27	pensar	subjunctive	piense	pienses	pienses	piense	pensemos	piensen			NEEDS EXAMPLE	
+27	pensar	gerund	pensando								NEEDS EXAMPLE	
+27	pensar	participle	pensado								NEEDS EXAMPLE	
+28	salir	present	salgo	salís	sales	sale	salimos	salen	Salimos de casa a las siete.	We leave the house at seven.		corpus:28
+28	salir	imperative		salí	sal	salga		salgan	Salí por la otra puerta.	Go out the other door.		corpus:28x5
+28	salir	voy a + inf	voy a salir	vas a salir	vas a salir	va a salir	vamos a salir	van a salir			NEEDS EXAMPLE	
+28	salir	preterite	salí	saliste	saliste	salió	salimos	salieron	Salí temprano para evitar el tráfico.	I left early to avoid the traffic.		corpus:28x3
+28	salir	imperfect	salía	salías	salías	salía	salíamos	salían			NEEDS EXAMPLE	
+28	salir	perfect	he salido	has salido	has salido	ha salido	hemos salido	han salido	He salido poco desde que llegué.	I haven't been out much since I arrived.		corpus:28x6
+28	salir	future	saldré	saldrás	saldrás	saldrá	saldremos	saldrán			NEEDS EXAMPLE	
+28	salir	conditional	saldría	saldrías	saldrías	saldría	saldríamos	saldrían			NEEDS EXAMPLE	
+28	salir	subjunctive	salga	salgas	salgas	salga	salgamos	salgan			NEEDS EXAMPLE	
+28	salir	gerund	salendo								NEEDS EXAMPLE	
+28	salir	participle	salido								NEEDS EXAMPLE	
+29	volver	present	vuelvo	volvés	vuelves	vuelve	volvemos	vuelven	Vuelvo en cinco minutos.	I'll be back in five minutes.		corpus:29
+29	volver	imperative		volvé	vuelve	vuelva		vuelvan	Volvé cuando quieras.	Come back whenever you like.		corpus:29x4
+29	volver	voy a + inf	voy a volver	vas a volver	vas a volver	va a volver	vamos a volver	van a volver			NEEDS EXAMPLE	
+29	volver	preterite	volví	volviste	volviste	volvió	volvimos	volvieron	Volví a las dos de la mañana.	I got back at two in the morning.		corpus:29x2
+29	volver	imperfect	volvía	volvías	volvías	volvía	volvíamos	volvían			NEEDS EXAMPLE	
+29	volver	perfect	he vuelto	has vuelto	has vuelto	ha vuelto	hemos vuelto	han vuelto	He vuelto a empezar de cero.	I've started again from scratch.		corpus:29x5
+29	volver	future	volveré	volverás	volverás	volverá	volveremos	volverán			NEEDS EXAMPLE	
+29	volver	conditional	volvería	volverías	volverías	volvería	volveríamos	volverían			NEEDS EXAMPLE	
+29	volver	subjunctive	vuelva	vuelvas	vuelvas	vuelva	volvamos	vuelvan			NEEDS EXAMPLE	
+29	volver	gerund	volviendo								NEEDS EXAMPLE	
+29	volver	participle	vuelto								NEEDS EXAMPLE	
+30	tomar	present	tomo	tomás	tomas	toma	tomamos	toman	Tomamos tereré todas las tardes.	We drink tereré every afternoon.		corpus:30
+30	tomar	imperative		tomá	toma	tome		tomen	Tomá, es para vos.	Here, it's for you.		corpus:30x5
+30	tomar	voy a + inf	voy a tomar	vas a tomar	vas a tomar	va a tomar	vamos a tomar	van a tomar			NEEDS EXAMPLE	
+30	tomar	preterite	tomé	tomaste	tomaste	tomó	tomamos	tomaron	Tomé el colectivo equivocado.	I took the wrong bus.		corpus:30x3
+30	tomar	imperfect	tomaba	tomabas	tomabas	tomaba	tomábamos	tomaban			NEEDS EXAMPLE	
+30	tomar	perfect	he tomado	has tomado	has tomado	ha tomado	hemos tomado	han tomado	He tomado mucho sol hoy.	I've had too much sun today.		corpus:30x6
+30	tomar	future	tomaré	tomarás	tomarás	tomará	tomaremos	tomarán			NEEDS EXAMPLE	
+30	tomar	conditional	tomaría	tomarías	tomarías	tomaría	tomaríamos	tomarían			NEEDS EXAMPLE	
+30	tomar	subjunctive	tome	tomes	tomes	tome	tomemos	tomen			NEEDS EXAMPLE	
+30	tomar	gerund	tomando								NEEDS EXAMPLE	
+30	tomar	participle	tomado								NEEDS EXAMPLE	
+31	conocer	present	conozco	conocés	conoces	conoce	conocemos	conocen	¿Conocés un buen lugar para comer?	Do you know a good place to eat?		corpus:31
+31	conocer	imperative		conocé	conoce	conozca		conozcan	Conocé el centro antes de opinar.	Get to know the centre before you judge.		corpus:31x3
+31	conocer	voy a + inf	voy a conocer	vas a conocer	vas a conocer	va a conocer	vamos a conocer	van a conocer			NEEDS EXAMPLE	
+31	conocer	preterite	conocí	conociste	conociste	conoció	conocimos	conocieron	Ayer conocí a tu hermano.	I met your brother yesterday.		corpus:210
+31	conocer	imperfect	conocía	conocías	conocías	conocía	conocíamos	conocían			NEEDS EXAMPLE	
+31	conocer	perfect	he conocido	has conocido	has conocido	ha conocido	hemos conocido	han conocido	He conocido gente muy amable acá.	I've met very kind people here.		corpus:31x4
+31	conocer	future	conoceré	conocerás	conocerás	conocerá	conoceremos	conocerán			NEEDS EXAMPLE	
+31	conocer	conditional	conocería	conocerías	conocerías	conocería	conoceríamos	conocerían			NEEDS EXAMPLE	
+31	conocer	subjunctive	conozca	conozcas	conozcas	conozca	conozcamos	conozcan			NEEDS EXAMPLE	
+31	conocer	gerund	conociendo								NEEDS EXAMPLE	
+31	conocer	participle	conocido								NEEDS EXAMPLE	
+32	vivir	present	vivo	vivís	vives	vive	vivimos	viven	Vivo cerca del centro.	I live near the centre.		corpus:32
+32	vivir	imperative		viví	vive	viva		vivan	Viví el momento, nomás.	Just live in the moment.		corpus:32x4
+32	vivir	voy a + inf	voy a vivir	vas a vivir	vas a vivir	va a vivir	vamos a vivir	van a vivir			NEEDS EXAMPLE	
+32	vivir	preterite	viví	viviste	viviste	vivió	vivimos	vivieron	Viví dos años en Inglaterra.	I lived in England for two years.		corpus:32x2
+32	vivir	imperfect	vivía	vivías	vivías	vivía	vivíamos	vivían			NEEDS EXAMPLE	
+32	vivir	perfect	he vivido	has vivido	has vivido	ha vivido	hemos vivido	han vivido	He vivido en tres países.	I've lived in three countries.		corpus:32x5
+32	vivir	future	viviré	vivirás	vivirás	vivirá	viviremos	vivirán			NEEDS EXAMPLE	
+32	vivir	conditional	viviría	vivirías	vivirías	viviría	viviríamos	vivirían			NEEDS EXAMPLE	
+32	vivir	subjunctive	viva	vivas	vivas	viva	vivamos	vivan			NEEDS EXAMPLE	
+32	vivir	gerund	viviendo								NEEDS EXAMPLE	
+32	vivir	participle	vivido								NEEDS EXAMPLE	
+33	sentir	present	siento	sentís	sientes	siente	sentimos	sienten	Me siento mucho mejor hoy.	I feel much better today.		corpus:33
+33	sentir	imperative		sentí	siente	sienta		sientan	Sentate y sentí la diferencia.	Sit down and feel the difference.		corpus:33x4
+33	sentir	voy a + inf	voy a sentir	vas a sentir	vas a sentir	va a sentir	vamos a sentir	van a sentir			NEEDS EXAMPLE	
+33	sentir	preterite	sentí	sentiste	sentiste	sintió	sentimos	sintieron	Sentí un dolor raro en la espalda.	I felt a strange pain in my back.		corpus:33x2
+33	sentir	imperfect	sentía	sentías	sentías	sentía	sentíamos	sentían			NEEDS EXAMPLE	
+33	sentir	perfect	he sentido	has sentido	has sentido	ha sentido	hemos sentido	han sentido	Nunca me he sentido tan bienvenido.	I've never felt so welcome.		corpus:33x5
+33	sentir	future	sentiré	sentirás	sentirás	sentirá	sentiremos	sentirán			NEEDS EXAMPLE	
+33	sentir	conditional	sentiría	sentirías	sentirías	sentiría	sentiríamos	sentirían			NEEDS EXAMPLE	
+33	sentir	subjunctive	sienta	sientas	sientas	sienta	sintamos	sientan			NEEDS EXAMPLE	
+33	sentir	gerund	sintiendo								NEEDS EXAMPLE	
+33	sentir	participle	sentido								NEEDS EXAMPLE	
+34	tratar	present	trato	tratás	tratas	trata	tratamos	tratan	Trato de hablar solo en español.	I try to speak only in Spanish.		corpus:34
+34	tratar	imperative		tratá	trata	trate		traten	Tratá de llegar antes de las ocho.	Try to get there before eight.		corpus:34x4
+34	tratar	voy a + inf	voy a tratar	vas a tratar	vas a tratar	va a tratar	vamos a tratar	van a tratar			NEEDS EXAMPLE	
+34	tratar	preterite	traté	trataste	trataste	trató	tratamos	trataron	Traté de explicarlo pero no me entendió.	I tried to explain it but he didn't understand me.		corpus:34x2
+34	tratar	imperfect	trataba	tratabas	tratabas	trataba	tratábamos	trataban			NEEDS EXAMPLE	
+34	tratar	perfect	he tratado	has tratado	has tratado	ha tratado	hemos tratado	han tratado	He tratado de todo y nada funciona.	I've tried everything and nothing works.		corpus:34x5
+34	tratar	future	trataré	tratarás	tratarás	tratará	trataremos	tratarán			NEEDS EXAMPLE	
+34	tratar	conditional	trataría	tratarías	tratarías	trataría	trataríamos	tratarían			NEEDS EXAMPLE	
+34	tratar	subjunctive	trate	trates	trates	trate	tratemos	traten			NEEDS EXAMPLE	
+34	tratar	gerund	tratando								NEEDS EXAMPLE	
+34	tratar	participle	tratado								NEEDS EXAMPLE	
+35	mirar	present	miro	mirás	miras	mira	miramos	miran	Miro series en español para practicar.	I watch series in Spanish to practise.		corpus:35x1
+35	mirar	imperative		mirá	mira	mire		miren	Mirá eso, qué lindo.	Look at that, how lovely.		corpus:35
+35	mirar	voy a + inf	voy a mirar	vas a mirar	vas a mirar	va a mirar	vamos a mirar	van a mirar			NEEDS EXAMPLE	
+35	mirar	preterite	miré	miraste	miraste	miró	miramos	miraron	Miré el precio y me fui.	I looked at the price and left.		corpus:35x3
+35	mirar	imperfect	miraba	mirabas	mirabas	miraba	mirábamos	miraban			NEEDS EXAMPLE	
+35	mirar	perfect	he mirado	has mirado	has mirado	ha mirado	hemos mirado	han mirado	He mirado en todos lados.	I've looked everywhere.		corpus:35x5
+35	mirar	future	miraré	mirarás	mirarás	mirará	miraremos	mirarán			NEEDS EXAMPLE	
+35	mirar	conditional	miraría	mirarías	mirarías	miraría	miraríamos	mirarían			NEEDS EXAMPLE	
+35	mirar	subjunctive	mire	mires	mires	mire	miremos	miren			NEEDS EXAMPLE	
+35	mirar	gerund	mirando								NEEDS EXAMPLE	
+35	mirar	participle	mirado								NEEDS EXAMPLE	
+36	contar	present	cuento	contás	cuentas	cuenta	contamos	cuentan	Te cuento lo que pasó.	Let me tell you what happened.		corpus:36x1
+36	contar	imperative		contá	cuenta	cuente		cuenten	Contame qué hiciste el finde.	Tell me what you did at the weekend.		corpus:36
+36	contar	voy a + inf	voy a contar	vas a contar	vas a contar	va a contar	vamos a contar	van a contar			NEEDS EXAMPLE	
+36	contar	preterite	conté	contaste	contaste	contó	contamos	contaron	Conté mal la plata.	I counted the money wrong.		corpus:370
+36	contar	imperfect	contaba	contabas	contabas	contaba	contábamos	contaban			NEEDS EXAMPLE	
+36	contar	perfect	he contado	has contado	has contado	ha contado	hemos contado	han contado	Ya te he contado esa historia.	I've already told you that story.		corpus:36x4
+36	contar	future	contaré	contarás	contarás	contará	contaremos	contarán			NEEDS EXAMPLE	
+36	contar	conditional	contaría	contarías	contarías	contaría	contaríamos	contarían			NEEDS EXAMPLE	
+36	contar	subjunctive	cuente	cuentes	cuentes	cuente	contemos	cuenten			NEEDS EXAMPLE	
+36	contar	gerund	contando								NEEDS EXAMPLE	
+36	contar	participle	contado								NEEDS EXAMPLE	
+37	empezar	present	empiezo	empezás	empiezas	empieza	empezamos	empiezan	La clase empieza a las nueve.	The class starts at nine.		corpus:37
+37	empezar	imperative		empezá	empieza	empiece		empiecen	Empezá por lo más fácil.	Start with the easiest thing.		corpus:37x5
+37	empezar	voy a + inf	voy a empezar	vas a empezar	vas a empezar	va a empezar	vamos a empezar	van a empezar			NEEDS EXAMPLE	
+37	empezar	preterite	empecé	empezaste	empezaste	empezó	empezamos	empezaron	Empecé a estudiar en enero.	I started studying in January.		corpus:37x3
+37	empezar	imperfect	empezaba	empezabas	empezabas	empezaba	empezábamos	empezaban			NEEDS EXAMPLE	
+37	empezar	perfect	he empezado	has empezado	has empezado	ha empezado	hemos empezado	han empezado	He empezado de nuevo varias veces.	I've started over several times.		corpus:37x6
+37	empezar	future	empezaré	empezarás	empezarás	empezará	empezaremos	empezarán			NEEDS EXAMPLE	
+37	empezar	conditional	empezaría	empezarías	empezarías	empezaría	empezaríamos	empezarían			NEEDS EXAMPLE	
+37	empezar	subjunctive	empiece	empieces	empieces	empiece	empecemos	empiecen			NEEDS EXAMPLE	
+37	empezar	gerund	empezando								NEEDS EXAMPLE	
+37	empezar	participle	empezado								NEEDS EXAMPLE	
+38	esperar	present	espero	esperás	esperas	espera	esperamos	esperan	¿Esperás a alguien?	Are you waiting for someone?		corpus:38x1
+38	esperar	imperative		esperá	espera	espere		esperen	Esperame un ratito, ya vengo.	Wait for me a moment, I'll be right back.		corpus:38
+38	esperar	voy a + inf	voy a esperar	vas a esperar	vas a esperar	va a esperar	vamos a esperar	van a esperar			NEEDS EXAMPLE	
+38	esperar	preterite	esperé	esperaste	esperaste	esperó	esperamos	esperaron	Esperé media hora y no vino.	I waited half an hour and he didn't come.		corpus:38x2
+38	esperar	imperfect	esperaba	esperabas	esperabas	esperaba	esperábamos	esperaban			NEEDS EXAMPLE	
+38	esperar	perfect	he esperado	has esperado	has esperado	ha esperado	hemos esperado	han esperado	He esperado este momento mucho tiempo.	I've waited a long time for this.		corpus:38x4
+38	esperar	future	esperaré	esperarás	esperarás	esperará	esperaremos	esperarán			NEEDS EXAMPLE	
+38	esperar	conditional	esperaría	esperarías	esperarías	esperaría	esperaríamos	esperarían			NEEDS EXAMPLE	
+38	esperar	subjunctive	espere	esperes	esperes	espere	esperemos	esperen			NEEDS EXAMPLE	
+38	esperar	gerund	esperando								NEEDS EXAMPLE	
+38	esperar	participle	esperado								NEEDS EXAMPLE	
+39	buscar	present	busco	buscás	buscas	busca	buscamos	buscan	Busco un departamento cerca del centro.	I'm looking for a flat near the centre.		corpus:39x1
+39	buscar	imperative		buscá	busca	busque		busquen	Buscá en el cajón de abajo.	Look in the bottom drawer.		corpus:39x5
+39	buscar	voy a + inf	voy a buscar	vas a buscar	vas a buscar	va a buscar	vamos a buscar	van a buscar			NEEDS EXAMPLE	
+39	buscar	preterite	busqué	buscaste	buscaste	buscó	buscamos	buscaron	Busqué por todos lados y nada.	I looked everywhere and nothing.		corpus:39x3
+39	buscar	imperfect	buscaba	buscabas	buscabas	buscaba	buscábamos	buscaban			NEEDS EXAMPLE	
+39	buscar	perfect	he buscado	has buscado	has buscado	ha buscado	hemos buscado	han buscado	He buscado esa palabra tres veces.	I've looked that word up three times.		corpus:39x6
+39	buscar	future	buscaré	buscarás	buscarás	buscará	buscaremos	buscarán			NEEDS EXAMPLE	
+39	buscar	conditional	buscaría	buscarías	buscarías	buscaría	buscaríamos	buscarían			NEEDS EXAMPLE	
+39	buscar	subjunctive	busque	busques	busques	busque	busquemos	busquen			NEEDS EXAMPLE	
+39	buscar	gerund	buscando								NEEDS EXAMPLE	
+39	buscar	participle	buscado								NEEDS EXAMPLE	
+40	existir	present	existo	existís	existes	existe	existimos	existen	No existe otra manera de hacerlo.	There's no other way to do it.		corpus:40
+40	existir	imperative		existí	existe	exista		existan			NEEDS EXAMPLE	
+40	existir	voy a + inf	voy a existir	vas a existir	vas a existir	va a existir	vamos a existir	van a existir			NEEDS EXAMPLE	
+40	existir	preterite	existí	exististe	exististe	existió	existimos	existieron			NEEDS EXAMPLE	
+40	existir	imperfect	existía	existías	existías	existía	existíamos	existían			NEEDS EXAMPLE	
+40	existir	perfect	he existido	has existido	has existido	ha existido	hemos existido	han existido			NEEDS EXAMPLE	
+40	existir	future	existiré	existirás	existirás	existirá	existiremos	existirán			NEEDS EXAMPLE	
+40	existir	conditional	existiría	existirías	existirías	existiría	existiríamos	existirían			NEEDS EXAMPLE	
+40	existir	subjunctive	exista	existas	existas	exista	existamos	existan			NEEDS EXAMPLE	
+40	existir	gerund	existiendo								NEEDS EXAMPLE	
+40	existir	participle	existido								NEEDS EXAMPLE	
+41	entrar	present	entro	entrás	entras	entra	entramos	entran	Entro a las ocho todos los días.	I start at eight every day.		corpus:41x1
+41	entrar	imperative		entrá	entra	entre		entren	Entrá, la puerta está abierta.	Come in, the door is open.		corpus:41
+41	entrar	voy a + inf	voy a entrar	vas a entrar	vas a entrar	va a entrar	vamos a entrar	van a entrar			NEEDS EXAMPLE	
+41	entrar	preterite	entré	entraste	entraste	entró	entramos	entraron	Entré sin tocar, perdón.	I came in without knocking, sorry.		corpus:41x3
+41	entrar	imperfect	entraba	entrabas	entrabas	entraba	entrábamos	entraban			NEEDS EXAMPLE	
+41	entrar	perfect	he entrado	has entrado	has entrado	ha entrado	hemos entrado	han entrado	Nunca he entrado a esa iglesia.	I've never been inside that church.		corpus:41x5
+41	entrar	future	entraré	entrarás	entrarás	entrará	entraremos	entrarán			NEEDS EXAMPLE	
+41	entrar	conditional	entraría	entrarías	entrarías	entraría	entraríamos	entrarían			NEEDS EXAMPLE	
+41	entrar	subjunctive	entre	entres	entres	entre	entremos	entren			NEEDS EXAMPLE	
+41	entrar	gerund	entrando								NEEDS EXAMPLE	
+41	entrar	participle	entrado								NEEDS EXAMPLE	
+42	trabajar	present	trabajo	trabajás	trabajas	trabaja	trabajamos	trabajan	Trabajo desde casa todos los días.	I work from home every day.		corpus:42
+42	trabajar	imperative		trabajá	trabaja	trabaje		trabajen	Trabajá tranquilo, hay tiempo.	Take your time with it, there's no rush.		corpus:42x4
+42	trabajar	voy a + inf	voy a trabajar	vas a trabajar	vas a trabajar	va a trabajar	vamos a trabajar	van a trabajar			NEEDS EXAMPLE	
+42	trabajar	preterite	trabajé	trabajaste	trabajaste	trabajó	trabajamos	trabajaron	Trabajé doce horas ayer.	I worked twelve hours yesterday.		corpus:42x2
+42	trabajar	imperfect	trabajaba	trabajabas	trabajabas	trabajaba	trabajábamos	trabajaban			NEEDS EXAMPLE	
+42	trabajar	perfect	he trabajado	has trabajado	has trabajado	ha trabajado	hemos trabajado	han trabajado	He trabajado en esto toda la semana.	I've worked on this all week.		corpus:42x5
+42	trabajar	future	trabajaré	trabajarás	trabajarás	trabajará	trabajaremos	trabajarán			NEEDS EXAMPLE	
+42	trabajar	conditional	trabajaría	trabajarías	trabajarías	trabajaría	trabajaríamos	trabajarían			NEEDS EXAMPLE	
+42	trabajar	subjunctive	trabaje	trabajes	trabajes	trabaje	trabajemos	trabajen			NEEDS EXAMPLE	
+42	trabajar	gerund	trabajando								NEEDS EXAMPLE	
+42	trabajar	participle	trabajado								NEEDS EXAMPLE	
+43	escribir	present	escribo	escribís	escribes	escribe	escribimos	escriben	Escribo todo en un cuaderno.	I write everything in a notebook.		corpus:43x1
+43	escribir	imperative		escribí	escribe	escriba		escriban	Escribime cuando llegues.	Write to me when you arrive.		corpus:43
+43	escribir	voy a + inf	voy a escribir	vas a escribir	vas a escribir	va a escribir	vamos a escribir	van a escribir			NEEDS EXAMPLE	
+43	escribir	preterite	escribí	escribiste	escribiste	escribió	escribimos	escribieron	Le escribí pero no contestó.	I wrote to him but he didn't reply.		corpus:43x3
+43	escribir	imperfect	escribía	escribías	escribías	escribía	escribíamos	escribían			NEEDS EXAMPLE	
+43	escribir	perfect	he escrito	has escrito	has escrito	ha escrito	hemos escrito	han escrito	He escrito mi nombre mal otra vez.	I've written my name wrong again.		corpus:43x5
+43	escribir	future	escribiré	escribirás	escribirás	escribirá	escribiremos	escribirán			NEEDS EXAMPLE	
+43	escribir	conditional	escribiría	escribirías	escribirías	escribiría	escribiríamos	escribirían			NEEDS EXAMPLE	
+43	escribir	subjunctive	escriba	escribas	escribas	escriba	escribamos	escriban			NEEDS EXAMPLE	
+43	escribir	gerund	escribiendo								NEEDS EXAMPLE	
+43	escribir	participle	escrito								NEEDS EXAMPLE	
+44	perder	present	pierdo	perdés	pierdes	pierde	perdemos	pierden	Pierdo el colectivo todos los lunes.	I miss the bus every Monday.		corpus:44x1
+44	perder	imperative		perdé	pierde	pierda		pierdan	Perdé el miedo y hablá nomás.	Lose your fear and just speak.		corpus:44x4
+44	perder	voy a + inf	voy a perder	vas a perder	vas a perder	va a perder	vamos a perder	van a perder			NEEDS EXAMPLE	
+44	perder	preterite	perdí	perdiste	perdiste	perdió	perdimos	perdieron	Perdí el micro por dos minutos.	I missed the bus by two minutes.		corpus:44
+44	perder	imperfect	perdía	perdías	perdías	perdía	perdíamos	perdían			NEEDS EXAMPLE	
+44	perder	perfect	he perdido	has perdido	has perdido	ha perdido	hemos perdido	han perdido	He perdido el documento otra vez.	I've lost the document again.		corpus:44x5
+44	perder	future	perderé	perderás	perderás	perderá	perderemos	perderán			NEEDS EXAMPLE	
+44	perder	conditional	perdería	perderías	perderías	perdería	perderíamos	perderían			NEEDS EXAMPLE	
+44	perder	subjunctive	pierda	pierdas	pierdas	pierda	perdamos	pierdan			NEEDS EXAMPLE	
+44	perder	gerund	perdiendo								NEEDS EXAMPLE	
+44	perder	participle	perdido								NEEDS EXAMPLE	
+45	producir	present	produzco	producís	produces	produce	producimos	producen	Este país produce mucha soja.	This country produces a lot of soy.		corpus:45
+45	producir	imperative		producí	produce	produzca		produzcan			NEEDS EXAMPLE	
+45	producir	voy a + inf	voy a producir	vas a producir	vas a producir	va a producir	vamos a producir	van a producir			NEEDS EXAMPLE	
+45	producir	preterite	produje	produjiste	produjiste	produjo	produjimos	produjeron			NEEDS EXAMPLE	
+45	producir	imperfect	producía	producías	producías	producía	producíamos	producían			NEEDS EXAMPLE	
+45	producir	perfect	he producido	has producido	has producido	ha producido	hemos producido	han producido			NEEDS EXAMPLE	
+45	producir	future	produciré	producirás	producirás	producirá	produciremos	producirán			NEEDS EXAMPLE	
+45	producir	conditional	produciría	producirías	producirías	produciría	produciríamos	producirían			NEEDS EXAMPLE	
+45	producir	subjunctive	produzca	produzcas	produzcas	produzca	produzcamos	produzcan			NEEDS EXAMPLE	
+45	producir	gerund	produciendo								NEEDS EXAMPLE	
+45	producir	participle	producido								NEEDS EXAMPLE	
+46	ocurrir	present	ocurro	ocurrís	ocurres	ocurre	ocurrimos	ocurren	Eso ocurre bastante seguido acá.	That happens fairly often here.		corpus:46x1
+46	ocurrir	imperative		ocurrí	ocurre	ocurra		ocurran			NEEDS EXAMPLE	
+46	ocurrir	voy a + inf	voy a ocurrir	vas a ocurrir	vas a ocurrir	va a ocurrir	vamos a ocurrir	van a ocurrir			NEEDS EXAMPLE	
+46	ocurrir	preterite	ocurrí	ocurriste	ocurriste	ocurrió	ocurrimos	ocurrieron			NEEDS EXAMPLE	
+46	ocurrir	imperfect	ocurría	ocurrías	ocurrías	ocurría	ocurríamos	ocurrían			NEEDS EXAMPLE	
+46	ocurrir	perfect	he ocurrido	has ocurrido	has ocurrido	ha ocurrido	hemos ocurrido	han ocurrido	Se me ha ocurrido una idea.	I've had an idea.		corpus:46x3
+46	ocurrir	future	ocurriré	ocurrirás	ocurrirás	ocurrirá	ocurriremos	ocurrirán			NEEDS EXAMPLE	
+46	ocurrir	conditional	ocurriría	ocurrirías	ocurrirías	ocurriría	ocurriríamos	ocurrirían			NEEDS EXAMPLE	
+46	ocurrir	subjunctive	ocurra	ocurras	ocurras	ocurra	ocurramos	ocurran			NEEDS EXAMPLE	
+46	ocurrir	gerund	ocurriendo								NEEDS EXAMPLE	
+46	ocurrir	participle	ocurrido								NEEDS EXAMPLE	
+47	entender	present	entiendo	entendés	entiendes	entiende	entendemos	entienden	No entiendo nada cuando hablan rápido.	I don't understand anything when they speak fast.		corpus:47
+47	entender	imperative		entendé	entiende	entienda		entiendan	Entendé que no es personal.	Understand that it isn't personal.		corpus:47x4
+47	entender	voy a + inf	voy a entender	vas a entender	vas a entender	va a entender	vamos a entender	van a entender			NEEDS EXAMPLE	
+47	entender	preterite	entendí	entendiste	entendiste	entendió	entendimos	entendieron	No entendí nada la primera vez.	I didn't understand a thing the first time.		corpus:47x2
+47	entender	imperfect	entendía	entendías	entendías	entendía	entendíamos	entendían			NEEDS EXAMPLE	
+47	entender	perfect	he entendido	has entendido	has entendido	ha entendido	hemos entendido	han entendido	Recién he entendido el chiste.	I've only just got the joke.		corpus:47x5
+47	entender	future	entenderé	entenderás	entenderás	entenderá	entenderemos	entenderán			NEEDS EXAMPLE	
+47	entender	conditional	entendería	entenderías	entenderías	entendería	entenderíamos	entenderían			NEEDS EXAMPLE	
+47	entender	subjunctive	entienda	entiendas	entiendas	entienda	entendamos	entiendan			NEEDS EXAMPLE	
+47	entender	gerund	entendiendo								NEEDS EXAMPLE	
+47	entender	participle	entendido								NEEDS EXAMPLE	
+48	pedir	present	pido	pedís	pides	pide	pedimos	piden	Pido siempre lo mismo.	I always order the same thing.		corpus:48x1
+48	pedir	imperative		pedí	pide	pida		pidan	Pedí dos empanadas, por favor.	Order two empanadas, please.		corpus:48
+48	pedir	voy a + inf	voy a pedir	vas a pedir	vas a pedir	va a pedir	vamos a pedir	van a pedir			NEEDS EXAMPLE	
+48	pedir	preterite	pedí	pediste	pediste	pidió	pedimos	pidieron	Pedí una empanada y me trajeron dos.	I ordered one empanada and they brought two.		corpus:48x3
+48	pedir	imperfect	pedía	pedías	pedías	pedía	pedíamos	pedían			NEEDS EXAMPLE	
+48	pedir	perfect	he pedido	has pedido	has pedido	ha pedido	hemos pedido	han pedido	He pedido el certificado dos veces.	I've asked for the certificate twice.		corpus:48x5
+48	pedir	future	pediré	pedirás	pedirás	pedirá	pediremos	pedirán			NEEDS EXAMPLE	
+48	pedir	conditional	pediría	pedirías	pedirías	pediría	pediríamos	pedirían			NEEDS EXAMPLE	
+48	pedir	subjunctive	pida	pidas	pidas	pida	pidamos	pidan			NEEDS EXAMPLE	
+48	pedir	gerund	pidiendo								NEEDS EXAMPLE	
+48	pedir	participle	pedido								NEEDS EXAMPLE	
+49	recibir	present	recibo	recibís	recibes	recibe	recibimos	reciben	Recibo el sueldo el día cinco.	I get paid on the fifth.		corpus:49x1
+49	recibir	imperative		recibí	recibe	reciba		reciban	Recibí tu mensaje recién.	I just got your message.		corpus:49
+49	recibir	voy a + inf	voy a recibir	vas a recibir	vas a recibir	va a recibir	vamos a recibir	van a recibir			NEEDS EXAMPLE	
+49	recibir	preterite	recibí	recibiste	recibiste	recibió	recibimos	recibieron	Recibí la encomienda ayer.	I got the parcel yesterday.		corpus:49x3
+49	recibir	imperfect	recibía	recibías	recibías	recibía	recibíamos	recibían			NEEDS EXAMPLE	
+49	recibir	perfect	he recibido	has recibido	has recibido	ha recibido	hemos recibido	han recibido	No he recibido nada todavía.	I haven't received anything yet.		corpus:49x5
+49	recibir	future	recibiré	recibirás	recibirás	recibirá	recibiremos	recibirán			NEEDS EXAMPLE	
+49	recibir	conditional	recibiría	recibirías	recibirías	recibiría	recibiríamos	recibirían			NEEDS EXAMPLE	
+49	recibir	subjunctive	reciba	recibas	recibas	reciba	recibamos	reciban			NEEDS EXAMPLE	
+49	recibir	gerund	recibiendo								NEEDS EXAMPLE	
+49	recibir	participle	recibido								NEEDS EXAMPLE	
+50	recordar	present	recuerdo	recordás	recuerdas	recuerda	recordamos	recuerdan	No recuerdo su nombre.	I don't remember his name.		corpus:50
+50	recordar	imperative		recordá	recuerda	recuerde		recuerden	Recordá llevar el documento.	Remember to take your ID.		corpus:50x4
+50	recordar	voy a + inf	voy a recordar	vas a recordar	vas a recordar	va a recordar	vamos a recordar	van a recordar			NEEDS EXAMPLE	
+50	recordar	preterite	recordé	recordaste	recordaste	recordó	recordamos	recordaron	Recordé la contraseña justo a tiempo.	I remembered the password just in time.		corpus:50x2
+50	recordar	imperfect	recordaba	recordabas	recordabas	recordaba	recordábamos	recordaban			NEEDS EXAMPLE	
+50	recordar	perfect	he recordado	has recordado	has recordado	ha recordado	hemos recordado	han recordado	He recordado algo importante.	I've remembered something important.		corpus:50x5
+50	recordar	future	recordaré	recordarás	recordarás	recordará	recordaremos	recordarán			NEEDS EXAMPLE	
+50	recordar	conditional	recordaría	recordarías	recordarías	recordaría	recordaríamos	recordarían			NEEDS EXAMPLE	
+50	recordar	subjunctive	recuerde	recuerdes	recuerdes	recuerde	recordemos	recuerden			NEEDS EXAMPLE	
+50	recordar	gerund	recordando								NEEDS EXAMPLE	
+50	recordar	participle	recordado								NEEDS EXAMPLE	
+51	terminar	present	termino	terminás	terminas	termina	terminamos	terminan	Termino de trabajar a las seis.	I finish work at six.		corpus:51
+51	terminar	imperative		terminá	termina	termine		terminen	Terminá eso y vamos.	Finish that and let's go.		corpus:51x4
+51	terminar	voy a + inf	voy a terminar	vas a terminar	vas a terminar	va a terminar	vamos a terminar	van a terminar			NEEDS EXAMPLE	
+51	terminar	preterite	terminé	terminaste	terminaste	terminó	terminamos	terminaron	Terminé el trámite por fin.	I finally finished the paperwork.		corpus:51x2
+51	terminar	imperfect	terminaba	terminabas	terminabas	terminaba	terminábamos	terminaban			NEEDS EXAMPLE	
+51	terminar	perfect	he terminado	has terminado	has terminado	ha terminado	hemos terminado	han terminado	He terminado por acostumbrarme.	I've ended up getting used to it.		corpus:51x5
+51	terminar	future	terminaré	terminarás	terminarás	terminará	terminaremos	terminarán			NEEDS EXAMPLE	
+51	terminar	conditional	terminaría	terminarías	terminarías	terminaría	terminaríamos	terminarían			NEEDS EXAMPLE	
+51	terminar	subjunctive	termine	termines	termines	termine	terminemos	terminen			NEEDS EXAMPLE	
+51	terminar	gerund	terminando								NEEDS EXAMPLE	
+51	terminar	participle	terminado								NEEDS EXAMPLE	
+52	permitir	present	permito	permitís	permites	permite	permitimos	permiten	No me permiten entrar sin documento.	They don't let me in without ID.		corpus:52
+52	permitir	imperative		permití	permite	permita		permitan			NEEDS EXAMPLE	
+52	permitir	voy a + inf	voy a permitir	vas a permitir	vas a permitir	va a permitir	vamos a permitir	van a permitir			NEEDS EXAMPLE	
+52	permitir	preterite	permití	permitiste	permitiste	permitió	permitimos	permitieron	No me permití bajar el ritmo.	I didn't let myself slow down.		corpus:52x3
+52	permitir	imperfect	permitía	permitías	permitías	permitía	permitíamos	permitían			NEEDS EXAMPLE	
+52	permitir	perfect	he permitido	has permitido	has permitido	ha permitido	hemos permitido	han permitido	Me he permitido un descanso.	I've allowed myself a break.		corpus:52x5
+52	permitir	future	permitiré	permitirás	permitirás	permitirá	permitiremos	permitirán			NEEDS EXAMPLE	
+52	permitir	conditional	permitiría	permitirías	permitirías	permitiría	permitiríamos	permitirían			NEEDS EXAMPLE	
+52	permitir	subjunctive	permita	permitas	permitas	permita	permitamos	permitan			NEEDS EXAMPLE	
+52	permitir	gerund	permitiendo								NEEDS EXAMPLE	
+52	permitir	participle	permitido								NEEDS EXAMPLE	
+53	aparecer	present	aparezco	aparecés	apareces	aparece	aparecemos	aparecen	Aparezco por ahí a la tarde.	I'll turn up there in the afternoon.		corpus:53x1
+53	aparecer	imperative		aparecé	aparece	aparezca		aparezcan	Aparecé temprano si podés.	Turn up early if you can.		corpus:53x4
+53	aparecer	voy a + inf	voy a aparecer	vas a aparecer	vas a aparecer	va a aparecer	vamos a aparecer	van a aparecer			NEEDS EXAMPLE	
+53	aparecer	preterite	aparecí	apareciste	apareciste	apareció	aparecimos	aparecieron			NEEDS EXAMPLE	
+53	aparecer	imperfect	aparecía	aparecías	aparecías	aparecía	aparecíamos	aparecían			NEEDS EXAMPLE	
+53	aparecer	perfect	he aparecido	has aparecido	has aparecido	ha aparecido	hemos aparecido	han aparecido	He aparecido en una foto del diario.	I've turned up in a newspaper photo.		corpus:53x5
+53	aparecer	future	apareceré	aparecerás	aparecerás	aparecerá	apareceremos	aparecerán			NEEDS EXAMPLE	
+53	aparecer	conditional	aparecería	aparecerías	aparecerías	aparecería	apareceríamos	aparecerían			NEEDS EXAMPLE	
+53	aparecer	subjunctive	aparezca	aparezcas	aparezcas	aparezca	aparezcamos	aparezcan			NEEDS EXAMPLE	
+53	aparecer	gerund	apareciendo								NEEDS EXAMPLE	
+53	aparecer	participle	aparecido								NEEDS EXAMPLE	
+54	conseguir	present	consigo	conseguís	consigues	consigue	conseguimos	consiguen	¿Dónde consigo una tarjeta SIM?	Where do I get a SIM card?		corpus:54
+54	conseguir	imperative		conseguí	consigue	consiga		consigan	Conseguí el formulario primero.	Get the form first.		corpus:54x4
+54	conseguir	voy a + inf	voy a conseguir	vas a conseguir	vas a conseguir	va a conseguir	vamos a conseguir	van a conseguir			NEEDS EXAMPLE	
+54	conseguir	preterite	conseguí	conseguiste	conseguiste	consiguió	conseguimos	consiguieron	Conseguí turno para el lunes.	I got an appointment for Monday.		corpus:54x2
+54	conseguir	imperfect	conseguía	conseguías	conseguías	conseguía	conseguíamos	conseguían			NEEDS EXAMPLE	
+54	conseguir	perfect	he conseguido	has conseguido	has conseguido	ha conseguido	hemos conseguido	han conseguido	He conseguido todo lo que necesitaba.	I've got everything I needed.		corpus:54x5
+54	conseguir	future	conseguiré	conseguirás	conseguirás	conseguirá	conseguiremos	conseguirán			NEEDS EXAMPLE	
+54	conseguir	conditional	conseguiría	conseguirías	conseguirías	conseguiría	conseguiríamos	conseguirían			NEEDS EXAMPLE	
+54	conseguir	subjunctive	consiga	consigas	consigas	consiga	consigamos	consigan			NEEDS EXAMPLE	
+54	conseguir	gerund	consiguiendo								NEEDS EXAMPLE	
+54	conseguir	participle	conseguido								NEEDS EXAMPLE	
+55	comenzar	present	comienzo	comenzás	comienzas	comienza	comenzamos	comienzan	Comenzamos el lunes que viene.	We start next Monday.		corpus:55
+55	comenzar	imperative		comenzá	comienza	comience		comiencen			NEEDS EXAMPLE	
+55	comenzar	voy a + inf	voy a comenzar	vas a comenzar	vas a comenzar	va a comenzar	vamos a comenzar	van a comenzar			NEEDS EXAMPLE	
+55	comenzar	preterite	comencé	comenzaste	comenzaste	comenzó	comenzamos	comenzaron	Comencé con lo más difícil.	I started with the hardest part.		corpus:55x3
+55	comenzar	imperfect	comenzaba	comenzabas	comenzabas	comenzaba	comenzábamos	comenzaban			NEEDS EXAMPLE	
+55	comenzar	perfect	he comenzado	has comenzado	has comenzado	ha comenzado	hemos comenzado	han comenzado	He comenzado a entender mejor.	I've begun to understand better.		corpus:55x5
+55	comenzar	future	comenzaré	comenzarás	comenzarás	comenzará	comenzaremos	comenzarán			NEEDS EXAMPLE	
+55	comenzar	conditional	comenzaría	comenzarías	comenzarías	comenzaría	comenzaríamos	comenzarían			NEEDS EXAMPLE	
+55	comenzar	subjunctive	comience	comiences	comiences	comience	comencemos	comiencen			NEEDS EXAMPLE	
+55	comenzar	gerund	comenzando								NEEDS EXAMPLE	
+55	comenzar	participle	comenzado								NEEDS EXAMPLE	
+56	servir	present	sirvo	servís	sirves	sirve	servimos	sirven	Esto no me sirve para nada.	This is no use to me at all.		corpus:56
+56	servir	imperative		serví	sirve	sirva		sirvan	Servite vos primero.	Help yourself first.		corpus:56x5
+56	servir	voy a + inf	voy a servir	vas a servir	vas a servir	va a servir	vamos a servir	van a servir			NEEDS EXAMPLE	
+56	servir	preterite	serví	serviste	serviste	sirvió	servimos	sirvieron	Serví el almuerzo a la una.	I served lunch at one.		corpus:56x3
+56	servir	imperfect	servía	servías	servías	servía	servíamos	servían			NEEDS EXAMPLE	
+56	servir	perfect	he servido	has servido	has servido	ha servido	hemos servido	han servido	Me ha servido muchísimo ese consejo.	That advice has been really useful to me.		corpus:56x6
+56	servir	future	serviré	servirás	servirás	servirá	serviremos	servirán			NEEDS EXAMPLE	
+56	servir	conditional	serviría	servirías	servirías	serviría	serviríamos	servirían			NEEDS EXAMPLE	
+56	servir	subjunctive	sirva	sirvas	sirvas	sirva	sirvamos	sirvan			NEEDS EXAMPLE	
+56	servir	gerund	sirviendo								NEEDS EXAMPLE	
+56	servir	participle	servido								NEEDS EXAMPLE	
+57	sacar	present	saco	sacás	sacas	saca	sacamos	sacan	Saco plata del cajero de la esquina.	I take money out of the cashpoint on the corner.		corpus:57x1
+57	sacar	imperative		sacá	saca	saque		saquen	Sacá plata del cajero antes.	Take money out of the ATM first.		corpus:57
+57	sacar	voy a + inf	voy a sacar	vas a sacar	vas a sacar	va a sacar	vamos a sacar	van a sacar			NEEDS EXAMPLE	
+57	sacar	preterite	saqué	sacaste	sacaste	sacó	sacamos	sacaron	Saqué una foto del recibo.	I took a photo of the receipt.		corpus:57x3
+57	sacar	imperfect	sacaba	sacabas	sacabas	sacaba	sacábamos	sacaban			NEEDS EXAMPLE	
+57	sacar	perfect	he sacado	has sacado	has sacado	ha sacado	hemos sacado	han sacado	He sacado el pasaje para el viernes.	I've bought the ticket for Friday.		corpus:57x5
+57	sacar	future	sacaré	sacarás	sacarás	sacará	sacaremos	sacarán			NEEDS EXAMPLE	
+57	sacar	conditional	sacaría	sacarías	sacarías	sacaría	sacaríamos	sacarían			NEEDS EXAMPLE	
+57	sacar	subjunctive	saque	saques	saques	saque	saquemos	saquen			NEEDS EXAMPLE	
+57	sacar	gerund	sacando								NEEDS EXAMPLE	
+57	sacar	participle	sacado								NEEDS EXAMPLE	
+58	necesitar	present	necesito	necesitás	necesitas	necesita	necesitamos	necesitan	Necesito ayuda con esto.	I need help with this.		corpus:58
+58	necesitar	imperative		necesitá	necesita	necesite		necesiten	Necesitá menos y vas a estar mejor.	Need less and you'll be better off.		corpus:58x3
+58	necesitar	voy a + inf	voy a necesitar	vas a necesitar	vas a necesitar	va a necesitar	vamos a necesitar	van a necesitar			NEEDS EXAMPLE	
+58	necesitar	preterite	necesité	necesitaste	necesitaste	necesitó	necesitamos	necesitaron	Necesité ayuda con el formulario.	I needed help with the form.		corpus:58x1
+58	necesitar	imperfect	necesitaba	necesitabas	necesitabas	necesitaba	necesitábamos	necesitaban			NEEDS EXAMPLE	
+58	necesitar	perfect	he necesitado	has necesitado	has necesitado	ha necesitado	hemos necesitado	han necesitado	He necesitado paciencia más que nada.	What I've needed most is patience.		corpus:58x4
+58	necesitar	future	necesitaré	necesitarás	necesitarás	necesitará	necesitaremos	necesitarán			NEEDS EXAMPLE	
+58	necesitar	conditional	necesitaría	necesitarías	necesitarías	necesitaría	necesitaríamos	necesitarían			NEEDS EXAMPLE	
+58	necesitar	subjunctive	necesite	necesites	necesites	necesite	necesitemos	necesiten			NEEDS EXAMPLE	
+58	necesitar	gerund	necesitando								NEEDS EXAMPLE	
+58	necesitar	participle	necesitado								NEEDS EXAMPLE	
+59	mantener	present	mantengo	mantenés	mantienes	mantiene	mantenemos	mantienen	Mantengo la casa con lo que gano.	I keep the house going on what I earn.		corpus:59x1
+59	mantener	imperative		mantené	mantiene	mantenga		mantengan			NEEDS EXAMPLE	
+59	mantener	voy a + inf	voy a mantener	vas a mantener	vas a mantener	va a mantener	vamos a mantener	van a mantener			NEEDS EXAMPLE	
+59	mantener	preterite	mantuve	mantuviste	mantuviste	mantuvo	mantuvimos	mantuvieron	Mantuve la calma como pude.	I kept calm as best I could.		corpus:59x3
+59	mantener	imperfect	mantenía	mantenías	mantenías	mantenía	manteníamos	mantenían			NEEDS EXAMPLE	
+59	mantener	perfect	he mantenido	has mantenido	has mantenido	ha mantenido	hemos mantenido	han mantenido	He mantenido la costumbre del tereré.	I've kept up the tereré habit.		corpus:59x5
+59	mantener	future	mantendré	mantendrás	mantendrás	mantendrá	mantendremos	mantendrán			NEEDS EXAMPLE	
+59	mantener	conditional	mantendría	mantendrías	mantendrías	mantendría	mantendríamos	mantendrían			NEEDS EXAMPLE	
+59	mantener	subjunctive	mantenga	mantengas	mantengas	mantenga	mantengamos	mantengan			NEEDS EXAMPLE	
+59	mantener	gerund	manteniendo								NEEDS EXAMPLE	
+59	mantener	participle	mantenido								NEEDS EXAMPLE	
+60	resultar	present	resulto	resultás	resultas	resulta	resultamos	resultan	Resulta que estaba cerrado.	It turns out it was closed.		corpus:60x1
+60	resultar	imperative		resultá	resulta	resulte		resulten			NEEDS EXAMPLE	
+60	resultar	voy a + inf	voy a resultar	vas a resultar	vas a resultar	va a resultar	vamos a resultar	van a resultar			NEEDS EXAMPLE	
+60	resultar	preterite	resulté	resultaste	resultaste	resultó	resultamos	resultaron			NEEDS EXAMPLE	
+60	resultar	imperfect	resultaba	resultabas	resultabas	resultaba	resultábamos	resultaban			NEEDS EXAMPLE	
+60	resultar	perfect	he resultado	has resultado	has resultado	ha resultado	hemos resultado	han resultado			NEEDS EXAMPLE	
+60	resultar	future	resultaré	resultarás	resultarás	resultará	resultaremos	resultarán			NEEDS EXAMPLE	
+60	resultar	conditional	resultaría	resultarías	resultarías	resultaría	resultaríamos	resultarían			NEEDS EXAMPLE	
+60	resultar	subjunctive	resulte	resultes	resultes	resulte	resultemos	resulten			NEEDS EXAMPLE	
+60	resultar	gerund	resultando								NEEDS EXAMPLE	
+60	resultar	participle	resultado								NEEDS EXAMPLE	
+61	leer	present	leo	leés	lees	lee	leemos	leen	Leo el diario todas las mañanas.	I read the newspaper every morning.		corpus:61
+61	leer	imperative		leé	lee	lea		lean	Leé la letra chica antes de firmar.	Read the small print before you sign.		corpus:61x4
+61	leer	voy a + inf	voy a leer	vas a leer	vas a leer	va a leer	vamos a leer	van a leer			NEEDS EXAMPLE	
+61	leer	preterite	leí	leíste	leíste	leyó	leímos	leyeron	Leí el contrato dos veces.	I read the contract twice.		corpus:61x2
+61	leer	imperfect	leía	leías	leías	leía	leíamos	leían			NEEDS EXAMPLE	
+61	leer	perfect	he leído	has leído	has leído	ha leído	hemos leído	han leído	He leído sólo la mitad.	I've only read half of it.		corpus:61x5
+61	leer	future	leeré	leerás	leerás	leerá	leeremos	leerán			NEEDS EXAMPLE	
+61	leer	conditional	leería	leerías	leerías	leería	leeríamos	leerían			NEEDS EXAMPLE	
+61	leer	subjunctive	lea	leas	leas	lea	leamos	lean			NEEDS EXAMPLE	
+61	leer	gerund	leyendo								NEEDS EXAMPLE	
+61	leer	participle	leído								NEEDS EXAMPLE	
+62	caer	present	caigo	caés	caes	cae	caemos	caen	Me caigo mal con ese calor.	That heat knocks me out.		corpus:62x1
+62	caer	imperative		caé	cae	caiga		caigan			NEEDS EXAMPLE	
+62	caer	voy a + inf	voy a caer	vas a caer	vas a caer	va a caer	vamos a caer	van a caer			NEEDS EXAMPLE	
+62	caer	preterite	caí	caíste	caíste	cayó	caímos	cayeron	Me caí en la vereda mojada.	I fell over on the wet pavement.		corpus:62x3
+62	caer	imperfect	caía	caías	caías	caía	caíamos	caían			NEEDS EXAMPLE	
+62	caer	perfect	he caído	has caído	has caído	ha caído	hemos caído	han caído	Recién he caído en la cuenta.	I've only just realised.		corpus:62x5
+62	caer	future	caeré	caerás	caerás	caerá	caeremos	caerán			NEEDS EXAMPLE	
+62	caer	conditional	caería	caerías	caerías	caería	caeríamos	caerían			NEEDS EXAMPLE	
+62	caer	subjunctive	caiga	caigas	caigas	caiga	caigamos	caigan			NEEDS EXAMPLE	
+62	caer	gerund	cayendo								NEEDS EXAMPLE	
+62	caer	participle	caído								NEEDS EXAMPLE	
+63	cambiar	present	cambio	cambiás	cambias	cambia	cambiamos	cambian	Cambio plata en la casa de cambio.	I change money at the bureau de change.		corpus:63x1
+63	cambiar	imperative		cambiá	cambia	cambie		cambien	Cambiá de tema, por favor.	Change the subject, please.		corpus:63x5
+63	cambiar	voy a + inf	voy a cambiar	vas a cambiar	vas a cambiar	va a cambiar	vamos a cambiar	van a cambiar			NEEDS EXAMPLE	
+63	cambiar	preterite	cambié	cambiaste	cambiaste	cambió	cambiamos	cambiaron	Cambié de barrio el mes pasado.	I moved neighbourhood last month.		corpus:63x3
+63	cambiar	imperfect	cambiaba	cambiabas	cambiabas	cambiaba	cambiábamos	cambiaban			NEEDS EXAMPLE	
+63	cambiar	perfect	he cambiado	has cambiado	has cambiado	ha cambiado	hemos cambiado	han cambiado	He cambiado bastante desde que llegué.	I've changed a fair bit since I arrived.		corpus:63x6
+63	cambiar	future	cambiaré	cambiarás	cambiarás	cambiará	cambiaremos	cambiarán			NEEDS EXAMPLE	
+63	cambiar	conditional	cambiaría	cambiarías	cambiarías	cambiaría	cambiaríamos	cambiarían			NEEDS EXAMPLE	
+63	cambiar	subjunctive	cambie	cambies	cambies	cambie	cambiemos	cambien			NEEDS EXAMPLE	
+63	cambiar	gerund	cambiando								NEEDS EXAMPLE	
+63	cambiar	participle	cambiado								NEEDS EXAMPLE	
+64	presentar	present	presento	presentás	presentas	presenta	presentamos	presentan	Te presento a mi amigo Juan.	Let me introduce you to my friend Juan.		corpus:64
+64	presentar	imperative		presentá	presenta	presente		presenten	Presentá todo junto, es más rápido.	Hand it all in together, it's quicker.		corpus:64x4
+64	presentar	voy a + inf	voy a presentar	vas a presentar	vas a presentar	va a presentar	vamos a presentar	van a presentar			NEEDS EXAMPLE	
+64	presentar	preterite	presenté	presentaste	presentaste	presentó	presentamos	presentaron	Presenté los papeles en migraciones.	I handed the papers in at immigration.		corpus:64x2
+64	presentar	imperfect	presentaba	presentabas	presentabas	presentaba	presentábamos	presentaban			NEEDS EXAMPLE	
+64	presentar	perfect	he presentado	has presentado	has presentado	ha presentado	hemos presentado	han presentado	He presentado la solicitud ya.	I've already submitted the application.		corpus:64x5
+64	presentar	future	presentaré	presentarás	presentarás	presentará	presentaremos	presentarán			NEEDS EXAMPLE	
+64	presentar	conditional	presentaría	presentarías	presentarías	presentaría	presentaríamos	presentarían			NEEDS EXAMPLE	
+64	presentar	subjunctive	presente	presentes	presentes	presente	presentemos	presenten			NEEDS EXAMPLE	
+64	presentar	gerund	presentando								NEEDS EXAMPLE	
+64	presentar	participle	presentado								NEEDS EXAMPLE	
+65	crear	present	creo	creás	creas	crea	creamos	crean	Creo un grupo para organizarnos.	I'll set up a group so we can organise.		corpus:65x1
+65	crear	imperative		creá	crea	cree		creen			NEEDS EXAMPLE	
+65	crear	voy a + inf	voy a crear	vas a crear	vas a crear	va a crear	vamos a crear	van a crear			NEEDS EXAMPLE	
+65	crear	preterite	creé	creaste	creaste	creó	creamos	crearon	Creé una cuenta nueva.	I created a new account.		corpus:65x3
+65	crear	imperfect	creaba	creabas	creabas	creaba	creábamos	creaban			NEEDS EXAMPLE	
+65	crear	perfect	he creado	has creado	has creado	ha creado	hemos creado	han creado	He creado una rutina que funciona.	I've built a routine that works.		corpus:65x5
+65	crear	future	crearé	crearás	crearás	creará	crearemos	crearán			NEEDS EXAMPLE	
+65	crear	conditional	crearía	crearías	crearías	crearía	crearíamos	crearían			NEEDS EXAMPLE	
+65	crear	subjunctive	cree	crees	crees	cree	creemos	creen			NEEDS EXAMPLE	
+65	crear	gerund	creando								NEEDS EXAMPLE	
+65	crear	participle	creado								NEEDS EXAMPLE	
+66	abrir	present	abro	abrís	abres	abre	abrimos	abren	¿A qué hora abren?	What time do you open?		corpus:66
+66	abrir	imperative		abrí	abre	abra		abran	Abrí despacio, está trabada.	Open it slowly, it's stuck.		corpus:66x5
+66	abrir	voy a + inf	voy a abrir	vas a abrir	vas a abrir	va a abrir	vamos a abrir	van a abrir			NEEDS EXAMPLE	
+66	abrir	preterite	abrí	abriste	abriste	abrió	abrimos	abrieron	Abrí la cuenta en el banco de acá.	I opened the account at the local bank.		corpus:66x3
+66	abrir	imperfect	abría	abrías	abrías	abría	abríamos	abrían			NEEDS EXAMPLE	
+66	abrir	perfect	he abierto	has abierto	has abierto	ha abierto	hemos abierto	han abierto	He abierto todo y no encuentro nada.	I've opened everything and I can't find a thing.		corpus:66x6
+66	abrir	future	abriré	abrirás	abrirás	abrirá	abriremos	abrirán			NEEDS EXAMPLE	
+66	abrir	conditional	abriría	abrirías	abrirías	abriría	abriríamos	abrirían			NEEDS EXAMPLE	
+66	abrir	subjunctive	abra	abras	abras	abra	abramos	abran			NEEDS EXAMPLE	
+66	abrir	gerund	abriendo								NEEDS EXAMPLE	
+66	abrir	participle	abierto								NEEDS EXAMPLE	
+67	considerar	present	considero	considerás	consideras	considera	consideramos	consideran	Considero mudarme más cerca.	I'm considering moving closer.		corpus:67x1
+67	considerar	imperative		considerá	considera	considere		consideren			NEEDS EXAMPLE	
+67	considerar	voy a + inf	voy a considerar	vas a considerar	vas a considerar	va a considerar	vamos a considerar	van a considerar			NEEDS EXAMPLE	
+67	considerar	preterite	consideré	consideraste	consideraste	consideró	consideramos	consideraron	Consideré la oferta y la rechacé.	I considered the offer and turned it down.		corpus:67x3
+67	considerar	imperfect	consideraba	considerabas	considerabas	consideraba	considerábamos	consideraban			NEEDS EXAMPLE	
+67	considerar	perfect	he considerado	has considerado	has considerado	ha considerado	hemos considerado	han considerado	Lo he considerado desde todos los ángulos.	I've considered it from every angle.		corpus:67x5
+67	considerar	future	consideraré	considerarás	considerarás	considerará	consideraremos	considerarán			NEEDS EXAMPLE	
+67	considerar	conditional	consideraría	considerarías	considerarías	consideraría	consideraríamos	considerarían			NEEDS EXAMPLE	
+67	considerar	subjunctive	considere	consideres	consideres	considere	consideremos	consideren			NEEDS EXAMPLE	
+67	considerar	gerund	considerando								NEEDS EXAMPLE	
+67	considerar	participle	considerado								NEEDS EXAMPLE	
+68	oír	present	oigo	oís	oyes	oye	oimos	oyen	No te oigo bien, hay mucho ruido.	I can't hear you well, there's a lot of noise.		corpus:68
+68	oír	imperative		oí	oye	oiga		oigan	Oí lo que te digo, nomás.	Just listen to what I'm telling you.		corpus:68x4
+68	oír	voy a + inf	voy a oír	vas a oír	vas a oír	va a oír	vamos a oír	van a oír			NEEDS EXAMPLE	
+68	oír	preterite	oí	oíste	oíste	oyó	oímos	oyeron	Oí un golpe en la cocina.	I heard a bang in the kitchen.		corpus:68x2
+68	oír	imperfect	oía	oías	oías	oía	oíamos	oían			NEEDS EXAMPLE	
+68	oír	perfect	he oído	has oído	has oído	ha oído	hemos oído	han oído	He oído hablar de ese lugar.	I've heard of that place.		corpus:68x5
+68	oír	future	oiré	oirás	oirás	oirá	oiremos	oirán			NEEDS EXAMPLE	
+68	oír	conditional	oiría	oirías	oirías	oiría	oiríamos	oirían			NEEDS EXAMPLE	
+68	oír	subjunctive	oiga	oigas	oigas	oiga	oigamos	oigan			NEEDS EXAMPLE	
+68	oír	gerund	oyendo								NEEDS EXAMPLE	
+68	oír	participle	oído								NEEDS EXAMPLE	
+69	acabar	present	acabo	acabás	acabas	acaba	acabamos	acaban	Acabo de llegar.	I've just arrived.		corpus:69
+69	acabar	imperative		acabá	acaba	acabe		acaben	Acabá con eso de una vez.	Put an end to that once and for all.		corpus:69x4
+69	acabar	voy a + inf	voy a acabar	vas a acabar	vas a acabar	va a acabar	vamos a acabar	van a acabar			NEEDS EXAMPLE	
+69	acabar	preterite	acabé	acabaste	acabaste	acabó	acabamos	acabaron	Acabé agotado después del trámite.	I ended up exhausted after the paperwork.		corpus:69x2
+69	acabar	imperfect	acababa	acababas	acababas	acababa	acabábamos	acababan			NEEDS EXAMPLE	
+69	acabar	perfect	he acabado	has acabado	has acabado	ha acabado	hemos acabado	han acabado	He acabado por entenderlo.	I've come to understand it.		corpus:69x5
+69	acabar	future	acabaré	acabarás	acabarás	acabará	acabaremos	acabarán			NEEDS EXAMPLE	
+69	acabar	conditional	acabaría	acabarías	acabarías	acabaría	acabaríamos	acabarían			NEEDS EXAMPLE	
+69	acabar	subjunctive	acabe	acabes	acabes	acabe	acabemos	acaben			NEEDS EXAMPLE	
+69	acabar	gerund	acabando								NEEDS EXAMPLE	
+69	acabar	participle	acabado								NEEDS EXAMPLE	
+70	convertir	present	convierto	convertís	conviertes	convierte	convertimos	convierten	Se convierte en costumbre rápido.	It becomes a habit quickly.		corpus:70x1
+70	convertir	imperative		convertí	convierte	convierta		conviertan			NEEDS EXAMPLE	
+70	convertir	voy a + inf	voy a convertir	vas a convertir	vas a convertir	va a convertir	vamos a convertir	van a convertir			NEEDS EXAMPLE	
+70	convertir	preterite	convertí	convertiste	convertiste	convirtió	convertimos	convirtieron	Me convertí en un fanático del tereré.	I turned into a tereré fanatic.		corpus:70x2
+70	convertir	imperfect	convertía	convertías	convertías	convertía	convertíamos	convertían			NEEDS EXAMPLE	
+70	convertir	perfect	he convertido	has convertido	has convertido	ha convertido	hemos convertido	han convertido	Me he convertido en uno más del barrio.	I've become just another local.		corpus:70x4
+70	convertir	future	convertiré	convertirás	convertirás	convertirá	convertiremos	convertirán			NEEDS EXAMPLE	
+70	convertir	conditional	convertiría	convertirías	convertirías	convertiría	convertiríamos	convertirían			NEEDS EXAMPLE	
+70	convertir	subjunctive	convierta	conviertas	conviertas	convierta	convirtamos	conviertan			NEEDS EXAMPLE	
+70	convertir	gerund	convirtiendo								NEEDS EXAMPLE	
+70	convertir	participle	convertido								NEEDS EXAMPLE	
+71	ganar	present	gano	ganás	ganas	gana	ganamos	ganan	Gano lo suficiente para vivir bien.	I earn enough to live well.		corpus:71
+71	ganar	imperative		ganá	gana	gane		ganen	Ganá experiencia primero.	Get some experience first.		corpus:71x4
+71	ganar	voy a + inf	voy a ganar	vas a ganar	vas a ganar	va a ganar	vamos a ganar	van a ganar			NEEDS EXAMPLE	
+71	ganar	preterite	gané	ganaste	ganaste	ganó	ganamos	ganaron	Gané lo justo el primer año.	I earned just enough the first year.		corpus:71x2
+71	ganar	imperfect	ganaba	ganabas	ganabas	ganaba	ganábamos	ganaban			NEEDS EXAMPLE	
+71	ganar	perfect	he ganado	has ganado	has ganado	ha ganado	hemos ganado	han ganado	He ganado un poco de confianza hablando.	I've gained a bit of confidence speaking.		corpus:71x5
+71	ganar	future	ganaré	ganarás	ganarás	ganará	ganaremos	ganarán			NEEDS EXAMPLE	
+71	ganar	conditional	ganaría	ganarías	ganarías	ganaría	ganaríamos	ganarían			NEEDS EXAMPLE	
+71	ganar	subjunctive	gane	ganes	ganes	gane	ganemos	ganen			NEEDS EXAMPLE	
+71	ganar	gerund	ganando								NEEDS EXAMPLE	
+71	ganar	participle	ganado								NEEDS EXAMPLE	
+72	formar	present	formo	formás	formas	forma	formamos	forman	Formamos un equipo bastante bueno.	We make a pretty good team.		corpus:72
+72	formar	imperative		formá	forma	forme		formen			NEEDS EXAMPLE	
+72	formar	voy a + inf	voy a formar	vas a formar	vas a formar	va a formar	vamos a formar	van a formar			NEEDS EXAMPLE	
+72	formar	preterite	formé	formaste	formaste	formó	formamos	formaron	Formé el equipo en dos semanas.	I put the team together in two weeks.		corpus:72x3
+72	formar	imperfect	formaba	formabas	formabas	formaba	formábamos	formaban			NEEDS EXAMPLE	
+72	formar	perfect	he formado	has formado	has formado	ha formado	hemos formado	han formado	He formado buenos amigos acá.	I've made good friends here.		corpus:72x5
+72	formar	future	formaré	formarás	formarás	formará	formaremos	formarán			NEEDS EXAMPLE	
+72	formar	conditional	formaría	formarías	formarías	formaría	formaríamos	formarían			NEEDS EXAMPLE	
+72	formar	subjunctive	forme	formes	formes	forme	formemos	formen			NEEDS EXAMPLE	
+72	formar	gerund	formando								NEEDS EXAMPLE	
+72	formar	participle	formado								NEEDS EXAMPLE	
+73	traer	present	traigo	traés	traes	trae	traemos	traen	Traigo algo para compartir.	I'm bringing something to share.		corpus:73x1
+73	traer	imperative		traé	trae	traiga		traigan	Traeme un vaso de agua, porfa.	Bring me a glass of water, please.		corpus:73
+73	traer	voy a + inf	voy a traer	vas a traer	vas a traer	va a traer	vamos a traer	van a traer			NEEDS EXAMPLE	
+73	traer	preterite	traje	trajiste	trajiste	trajo	trajimos	trajeron	Traje el recibo por las dudas.	I brought the receipt just in case.		corpus:73x3
+73	traer	imperfect	traía	traías	traías	traía	traíamos	traían			NEEDS EXAMPLE	
+73	traer	perfect	he traído	has traído	has traído	ha traído	hemos traído	han traído	He traído todo lo que pediste.	I've brought everything you asked for.		corpus:73x5
+73	traer	future	traeré	traerás	traerás	traerá	traeremos	traerán			NEEDS EXAMPLE	
+73	traer	conditional	traería	traerías	traerías	traería	traeríamos	traerían			NEEDS EXAMPLE	
+73	traer	subjunctive	traiga	traigas	traigas	traiga	traigamos	traigan			NEEDS EXAMPLE	
+73	traer	gerund	trayendo								NEEDS EXAMPLE	
+73	traer	participle	traído								NEEDS EXAMPLE	
+74	partir	present	parto	partís	partes	parte	partimos	parten	El vuelo parte a medianoche.	The flight leaves at midnight.		corpus:74
+74	partir	imperative		partí	parte	parta		partan	Partilo por la mitad.	Split it down the middle.		corpus:74x4
+74	partir	voy a + inf	voy a partir	vas a partir	vas a partir	va a partir	vamos a partir	van a partir			NEEDS EXAMPLE	
+74	partir	preterite	partí	partiste	partiste	partió	partimos	partieron	Partí a las cinco de la mañana.	I set off at five in the morning.		corpus:74x2
+74	partir	imperfect	partía	partías	partías	partía	partíamos	partían			NEEDS EXAMPLE	
+74	partir	perfect	he partido	has partido	has partido	ha partido	hemos partido	han partido	He partido de cero varias veces.	I've started from nothing several times.		corpus:74x5
+74	partir	future	partiré	partirás	partirás	partirá	partiremos	partirán			NEEDS EXAMPLE	
+74	partir	conditional	partiría	partirías	partirías	partiría	partiríamos	partirían			NEEDS EXAMPLE	
+74	partir	subjunctive	parta	partas	partas	parta	partamos	partan			NEEDS EXAMPLE	
+74	partir	gerund	partiendo								NEEDS EXAMPLE	
+74	partir	participle	partido								NEEDS EXAMPLE	
+75	morir	present	muero	morís	mueres	muere	morimos	mueren	Me muero de hambre.	I'm starving.		corpus:75
+75	morir	imperative		morí	muere	muera		mueran			NEEDS EXAMPLE	
+75	morir	voy a + inf	voy a morir	vas a morir	vas a morir	va a morir	vamos a morir	van a morir			NEEDS EXAMPLE	
+75	morir	preterite	morí	moriste	moriste	murió	morimos	murieron	Me morí de vergüenza.	I died of embarrassment.		corpus:75x2
+75	morir	imperfect	moría	morías	morías	moría	moríamos	morían			NEEDS EXAMPLE	
+75	morir	perfect	he muerto	has muerto	has muerto	ha muerto	hemos muerto	han muerto	Me he muerto de risa con eso.	I laughed myself silly at that.		corpus:75x4
+75	morir	future	moriré	morirás	morirás	morirá	moriremos	morirán			NEEDS EXAMPLE	
+75	morir	conditional	moriría	morirías	morirías	moriría	moriríamos	morirían			NEEDS EXAMPLE	
+75	morir	subjunctive	muera	mueras	mueras	muera	muramos	mueran			NEEDS EXAMPLE	
+75	morir	gerund	muriendo								NEEDS EXAMPLE	
+75	morir	participle	muerto								NEEDS EXAMPLE	
+76	aceptar	present	acepto	aceptás	aceptas	acepta	aceptamos	aceptan	¿Aceptan tarjeta acá?	Do you take card here?		corpus:76
+76	aceptar	imperative		aceptá	acepta	acepte		acepten	Aceptá que no siempre se puede.	Accept that you can't always manage it.		corpus:76x5
+76	aceptar	voy a + inf	voy a aceptar	vas a aceptar	vas a aceptar	va a aceptar	vamos a aceptar	van a aceptar			NEEDS EXAMPLE	
+76	aceptar	preterite	acepté	aceptaste	aceptaste	aceptó	aceptamos	aceptaron	Acepté sin pensarlo mucho.	I accepted without thinking about it much.		corpus:76x3
+76	aceptar	imperfect	aceptaba	aceptabas	aceptabas	aceptaba	aceptábamos	aceptaban			NEEDS EXAMPLE	
+76	aceptar	perfect	he aceptado	has aceptado	has aceptado	ha aceptado	hemos aceptado	han aceptado	He aceptado que me va a llevar tiempo.	I've accepted it's going to take me time.		corpus:76x6
+76	aceptar	future	aceptaré	aceptarás	aceptarás	aceptará	aceptaremos	aceptarán			NEEDS EXAMPLE	
+76	aceptar	conditional	aceptaría	aceptarías	aceptarías	aceptaría	aceptaríamos	aceptarían			NEEDS EXAMPLE	
+76	aceptar	subjunctive	acepte	aceptes	aceptes	acepte	aceptemos	acepten			NEEDS EXAMPLE	
+76	aceptar	gerund	aceptando								NEEDS EXAMPLE	
+76	aceptar	participle	aceptado								NEEDS EXAMPLE	
+77	realizar	present	realizo	realizás	realizas	realiza	realizamos	realizan	Realizo el pago por transferencia.	I make the payment by transfer.		corpus:77x1
+77	realizar	imperative		realizá	realiza	realice		realicen			NEEDS EXAMPLE	
+77	realizar	voy a + inf	voy a realizar	vas a realizar	vas a realizar	va a realizar	vamos a realizar	van a realizar			NEEDS EXAMPLE	
+77	realizar	preterite	realicé	realizaste	realizaste	realizó	realizamos	realizaron	Realicé el trámite en una mañana.	I got the paperwork done in one morning.		corpus:77x3
+77	realizar	imperfect	realizaba	realizabas	realizabas	realizaba	realizábamos	realizaban			NEEDS EXAMPLE	
+77	realizar	perfect	he realizado	has realizado	has realizado	ha realizado	hemos realizado	han realizado	He realizado todos los pagos.	I've made all the payments.		corpus:77x5
+77	realizar	future	realizaré	realizarás	realizarás	realizará	realizaremos	realizarán			NEEDS EXAMPLE	
+77	realizar	conditional	realizaría	realizarías	realizarías	realizaría	realizaríamos	realizarían			NEEDS EXAMPLE	
+77	realizar	subjunctive	realice	realices	realices	realice	realicemos	realicen			NEEDS EXAMPLE	
+77	realizar	gerund	realizando								NEEDS EXAMPLE	
+77	realizar	participle	realizado								NEEDS EXAMPLE	
+78	suponer	present	supongo	suponés	supones	supone	suponemos	suponen	Supongo que sí.	I suppose so.		corpus:78
+78	suponer	imperative		suponé	supone	suponga		supongan	Suponé que no llega, ¿qué hacemos?	Suppose he doesn't come, what do we do?		corpus:78x4
+78	suponer	voy a + inf	voy a suponer	vas a suponer	vas a suponer	va a suponer	vamos a suponer	van a suponer			NEEDS EXAMPLE	
+78	suponer	preterite	supuse	supusiste	supusiste	supuso	supusimos	supusieron	Supuse que estaba abierto.	I assumed it was open.		corpus:78x2
+78	suponer	imperfect	suponía	suponías	suponías	suponía	suponíamos	suponían			NEEDS EXAMPLE	
+78	suponer	perfect	he supuesto	has supuesto	has supuesto	ha supuesto	hemos supuesto	han supuesto	He supuesto demasiado, lo admito.	I've assumed too much, I admit it.		corpus:78x5
+78	suponer	future	supondré	supondrás	supondrás	supondrá	supondremos	supondrán			NEEDS EXAMPLE	
+78	suponer	conditional	supondría	supondrías	supondrías	supondría	supondríamos	supondrían			NEEDS EXAMPLE	
+78	suponer	subjunctive	suponga	supongas	supongas	suponga	supongamos	supongan			NEEDS EXAMPLE	
+78	suponer	gerund	suponiendo								NEEDS EXAMPLE	
+78	suponer	participle	supuesto								NEEDS EXAMPLE	
+79	comprender	present	comprendo	comprendés	comprendes	comprende	comprendemos	comprenden	Comprendo lo que querés decir.	I understand what you mean.		corpus:79
+79	comprender	imperative		comprendé	comprende	comprenda		comprendan	Comprendé que recién empiezo.	Understand that I'm only starting out.		corpus:79x4
+79	comprender	voy a + inf	voy a comprender	vas a comprender	vas a comprender	va a comprender	vamos a comprender	van a comprender			NEEDS EXAMPLE	
+79	comprender	preterite	comprendí	comprendiste	comprendiste	comprendió	comprendimos	comprendieron	Comprendí recién al tercer intento.	I only understood on the third try.		corpus:79x2
+79	comprender	imperfect	comprendía	comprendías	comprendías	comprendía	comprendíamos	comprendían			NEEDS EXAMPLE	
+79	comprender	perfect	he comprendido	has comprendido	has comprendido	ha comprendido	hemos comprendido	han comprendido	He comprendido lo esencial, creo.	I've understood the essentials, I think.		corpus:79x5
+79	comprender	future	comprenderé	comprenderás	comprenderás	comprenderá	comprenderemos	comprenderán			NEEDS EXAMPLE	
+79	comprender	conditional	comprendería	comprenderías	comprenderías	comprendería	comprenderíamos	comprenderían			NEEDS EXAMPLE	
+79	comprender	subjunctive	comprenda	comprendas	comprendas	comprenda	comprendamos	comprendan			NEEDS EXAMPLE	
+79	comprender	gerund	comprendiendo								NEEDS EXAMPLE	
+79	comprender	participle	comprendido								NEEDS EXAMPLE	
+80	lograr	present	logro	lográs	logras	logra	logramos	logran	Logro entender casi todo ya.	I manage to understand almost everything now.		corpus:80x1
+80	lograr	imperative		lográ	logra	logre		logren	Lográ hablar diez minutos sin inglés.	Manage ten minutes without English.		corpus:80x4
+80	lograr	voy a + inf	voy a lograr	vas a lograr	vas a lograr	va a lograr	vamos a lograr	van a lograr			NEEDS EXAMPLE	
+80	lograr	preterite	logré	lograste	lograste	logró	logramos	lograron	Logré entender casi todo.	I managed to understand almost everything.		corpus:80
+80	lograr	imperfect	lograba	lograbas	lograbas	lograba	lográbamos	lograban			NEEDS EXAMPLE	
+80	lograr	perfect	he logrado	has logrado	has logrado	ha logrado	hemos logrado	han logrado	He logrado más de lo que esperaba.	I've achieved more than I expected.		corpus:80x5
+80	lograr	future	lograré	lograrás	lograrás	logrará	lograremos	lograrán			NEEDS EXAMPLE	
+80	lograr	conditional	lograría	lograrías	lograrías	lograría	lograríamos	lograrían			NEEDS EXAMPLE	
+80	lograr	subjunctive	logre	logres	logres	logre	logremos	logren			NEEDS EXAMPLE	
+80	lograr	gerund	logrando								NEEDS EXAMPLE	
+80	lograr	participle	logrado								NEEDS EXAMPLE	
+81	explicar	present	explico	explicás	explicas	explica	explicamos	explican	¿Me lo explicás otra vez?	Can you explain it to me again?		corpus:81
+81	explicar	imperative		explicá	explica	explique		expliquen	Explicame de nuevo, más despacio.	Explain it to me again, more slowly.		corpus:81x4
+81	explicar	voy a + inf	voy a explicar	vas a explicar	vas a explicar	va a explicar	vamos a explicar	van a explicar			NEEDS EXAMPLE	
+81	explicar	preterite	expliqué	explicaste	explicaste	explicó	explicamos	explicaron	Expliqué todo pero igual no entendió.	I explained everything but he still didn't get it.		corpus:81x2
+81	explicar	imperfect	explicaba	explicabas	explicabas	explicaba	explicábamos	explicaban			NEEDS EXAMPLE	
+81	explicar	perfect	he explicado	has explicado	has explicado	ha explicado	hemos explicado	han explicado	Ya te he explicado tres veces.	I've already explained it to you three times.		corpus:81x5
+81	explicar	future	explicaré	explicarás	explicarás	explicará	explicaremos	explicarán			NEEDS EXAMPLE	
+81	explicar	conditional	explicaría	explicarías	explicarías	explicaría	explicaríamos	explicarían			NEEDS EXAMPLE	
+81	explicar	subjunctive	explique	expliques	expliques	explique	expliquemos	expliquen			NEEDS EXAMPLE	
+81	explicar	gerund	explicando								NEEDS EXAMPLE	
+81	explicar	participle	explicado								NEEDS EXAMPLE	
+82	preguntar	present	pregunto	preguntás	preguntas	pregunta	preguntamos	preguntan	Pregunto siempre antes de pagar.	I always ask before paying.		corpus:82x1
+82	preguntar	imperative		preguntá	pregunta	pregunte		pregunten	Preguntale a él, él sabe.	Ask him, he knows.		corpus:82
+82	preguntar	voy a + inf	voy a preguntar	vas a preguntar	vas a preguntar	va a preguntar	vamos a preguntar	van a preguntar			NEEDS EXAMPLE	
+82	preguntar	preterite	pregunté	preguntaste	preguntaste	preguntó	preguntamos	preguntaron	Pregunté en la esquina y me indicaron.	I asked on the corner and they gave me directions.		corpus:82x3
+82	preguntar	imperfect	preguntaba	preguntabas	preguntabas	preguntaba	preguntábamos	preguntaban			NEEDS EXAMPLE	
+82	preguntar	perfect	he preguntado	has preguntado	has preguntado	ha preguntado	hemos preguntado	han preguntado	He preguntado y nadie sabe.	I've asked and nobody knows.		corpus:82x5
+82	preguntar	future	preguntaré	preguntarás	preguntarás	preguntará	preguntaremos	preguntarán			NEEDS EXAMPLE	
+82	preguntar	conditional	preguntaría	preguntarías	preguntarías	preguntaría	preguntaríamos	preguntarían			NEEDS EXAMPLE	
+82	preguntar	subjunctive	pregunte	preguntes	preguntes	pregunte	preguntemos	pregunten			NEEDS EXAMPLE	
+82	preguntar	gerund	preguntando								NEEDS EXAMPLE	
+82	preguntar	participle	preguntado								NEEDS EXAMPLE	
+83	tocar	present	toco	tocás	tocas	toca	tocamos	tocan	Toca la guitarra muy bien.	He plays the guitar very well.		corpus:83
+83	tocar	imperative		tocá	toca	toque		toquen	Tocá el timbre, está abierto el portón.	Ring the bell, the gate's open.		corpus:83x5
+83	tocar	voy a + inf	voy a tocar	vas a tocar	vas a tocar	va a tocar	vamos a tocar	van a tocar			NEEDS EXAMPLE	
+83	tocar	preterite	toqué	tocaste	tocaste	tocó	tocamos	tocaron	Toqué el timbre tres veces.	I rang the bell three times.		corpus:83x3
+83	tocar	imperfect	tocaba	tocabas	tocabas	tocaba	tocábamos	tocaban			NEEDS EXAMPLE	
+83	tocar	perfect	he tocado	has tocado	has tocado	ha tocado	hemos tocado	han tocado	He tocado fondo con el idioma esta semana.	I've hit rock bottom with the language this week.		corpus:83x6
+83	tocar	future	tocaré	tocarás	tocarás	tocará	tocaremos	tocarán			NEEDS EXAMPLE	
+83	tocar	conditional	tocaría	tocarías	tocarías	tocaría	tocaríamos	tocarían			NEEDS EXAMPLE	
+83	tocar	subjunctive	toque	toques	toques	toque	toquemos	toquen			NEEDS EXAMPLE	
+83	tocar	gerund	tocando								NEEDS EXAMPLE	
+83	tocar	participle	tocado								NEEDS EXAMPLE	
+84	reconocer	present	reconozco	reconocés	reconoces	reconoce	reconocemos	reconocen	Reconozco que me equivoqué.	I admit I got it wrong.		corpus:84x1
+84	reconocer	imperative		reconocé	reconoce	reconozca		reconozcan	Reconocé que tenía razón.	Admit that I was right.		corpus:84x4
+84	reconocer	voy a + inf	voy a reconocer	vas a reconocer	vas a reconocer	va a reconocer	vamos a reconocer	van a reconocer			NEEDS EXAMPLE	
+84	reconocer	preterite	reconocí	reconociste	reconociste	reconoció	reconocimos	reconocieron	No te reconocí con barba.	I didn't recognise you with a beard.		corpus:84
+84	reconocer	imperfect	reconocía	reconocías	reconocías	reconocía	reconocíamos	reconocían			NEEDS EXAMPLE	
+84	reconocer	perfect	he reconocido	has reconocido	has reconocido	ha reconocido	hemos reconocido	han reconocido	He reconocido el acento enseguida.	I recognised the accent straight away.		corpus:84x5
+84	reconocer	future	reconoceré	reconocerás	reconocerás	reconocerá	reconoceremos	reconocerán			NEEDS EXAMPLE	
+84	reconocer	conditional	reconocería	reconocerías	reconocerías	reconocería	reconoceríamos	reconocerían			NEEDS EXAMPLE	
+84	reconocer	subjunctive	reconozca	reconozcas	reconozcas	reconozca	reconozcamos	reconozcan			NEEDS EXAMPLE	
+84	reconocer	gerund	reconociendo								NEEDS EXAMPLE	
+84	reconocer	participle	reconocido								NEEDS EXAMPLE	
+85	estudiar	present	estudio	estudiás	estudias	estudia	estudiamos	estudian	Estudio español todos los días.	I study Spanish every day.		corpus:85
+85	estudiar	imperative		estudiá	estudia	estudie		estudien	Estudiá un poco todos los días.	Study a little every day.		corpus:85x4
+85	estudiar	voy a + inf	voy a estudiar	vas a estudiar	vas a estudiar	va a estudiar	vamos a estudiar	van a estudiar			NEEDS EXAMPLE	
+85	estudiar	preterite	estudié	estudiaste	estudiaste	estudió	estudiamos	estudiaron	Estudié una hora antes de dormir.	I studied for an hour before sleeping.		corpus:85x2
+85	estudiar	imperfect	estudiaba	estudiabas	estudiabas	estudiaba	estudiábamos	estudiaban			NEEDS EXAMPLE	
+85	estudiar	perfect	he estudiado	has estudiado	has estudiado	ha estudiado	hemos estudiado	han estudiado	He estudiado todas las noches este mes.	I've studied every night this month.		corpus:85x5
+85	estudiar	future	estudiaré	estudiarás	estudiarás	estudiará	estudiaremos	estudiarán			NEEDS EXAMPLE	
+85	estudiar	conditional	estudiaría	estudiarías	estudiarías	estudiaría	estudiaríamos	estudiarían			NEEDS EXAMPLE	
+85	estudiar	subjunctive	estudie	estudies	estudies	estudie	estudiemos	estudien			NEEDS EXAMPLE	
+85	estudiar	gerund	estudiando								NEEDS EXAMPLE	
+85	estudiar	participle	estudiado								NEEDS EXAMPLE	
+86	alcanzar	present	alcanzo	alcanzás	alcanzas	alcanza	alcanzamos	alcanzan	No me alcanza la plata.	I don't have enough money.		corpus:86
+86	alcanzar	imperative		alcanzá	alcanza	alcance		alcancen	Alcanzame la sal, por favor.	Pass me the salt, please.		corpus:86x3
+86	alcanzar	voy a + inf	voy a alcanzar	vas a alcanzar	vas a alcanzar	va a alcanzar	vamos a alcanzar	van a alcanzar			NEEDS EXAMPLE	
+86	alcanzar	preterite	alcancé	alcanzaste	alcanzaste	alcanzó	alcanzamos	alcanzaron	Alcancé mi meta del mes.	I hit my goal for the month.		corpus:753
+86	alcanzar	imperfect	alcanzaba	alcanzabas	alcanzabas	alcanzaba	alcanzábamos	alcanzaban			NEEDS EXAMPLE	
+86	alcanzar	perfect	he alcanzado	has alcanzado	has alcanzado	ha alcanzado	hemos alcanzado	han alcanzado	He alcanzado a terminar justo.	I've just managed to finish.		corpus:86x4
+86	alcanzar	future	alcanzaré	alcanzarás	alcanzarás	alcanzará	alcanzaremos	alcanzarán			NEEDS EXAMPLE	
+86	alcanzar	conditional	alcanzaría	alcanzarías	alcanzarías	alcanzaría	alcanzaríamos	alcanzarían			NEEDS EXAMPLE	
+86	alcanzar	subjunctive	alcance	alcances	alcances	alcance	alcancemos	alcancen			NEEDS EXAMPLE	
+86	alcanzar	gerund	alcanzando								NEEDS EXAMPLE	
+86	alcanzar	participle	alcanzado								NEEDS EXAMPLE	
+87	nacer	present	nazco	nacés	naces	nace	nacemos	nacen	Nace mucha gente en setiembre acá.	A lot of people are born in September here.		corpus:87x1
+87	nacer	imperative		nacé	nace	nazca		nazcan			NEEDS EXAMPLE	
+87	nacer	voy a + inf	voy a nacer	vas a nacer	vas a nacer	va a nacer	vamos a nacer	van a nacer			NEEDS EXAMPLE	
+87	nacer	preterite	nací	naciste	naciste	nació	nacimos	nacieron	Nací en Inglaterra pero vivo acá.	I was born in England but I live here.		corpus:87x2
+87	nacer	imperfect	nacía	nacías	nacías	nacía	nacíamos	nacían			NEEDS EXAMPLE	
+87	nacer	perfect	he nacido	has nacido	has nacido	ha nacido	hemos nacido	han nacido	He nacido de nuevo con este clima.	I've been born again with this climate.		corpus:87x4
+87	nacer	future	naceré	nacerás	nacerás	nacerá	naceremos	nacerán			NEEDS EXAMPLE	
+87	nacer	conditional	nacería	nacerías	nacerías	nacería	naceríamos	nacerían			NEEDS EXAMPLE	
+87	nacer	subjunctive	nazca	nazcas	nazcas	nazca	nazcamos	nazcan			NEEDS EXAMPLE	
+87	nacer	gerund	naciendo								NEEDS EXAMPLE	
+87	nacer	participle	nacido								NEEDS EXAMPLE	
+88	dirigir	present	dirijo	dirigís	diriges	dirige	dirigimos	dirigen	Él dirige la empresa.	He runs the company.		corpus:88
+88	dirigir	imperative		dirigí	dirige	dirija		dirijan			NEEDS EXAMPLE	
+88	dirigir	voy a + inf	voy a dirigir	vas a dirigir	vas a dirigir	va a dirigir	vamos a dirigir	van a dirigir			NEEDS EXAMPLE	
+88	dirigir	preterite	dirigí	dirigiste	dirigiste	dirigió	dirigimos	dirigieron	Dirigí la obra durante dos años.	I ran the project for two years.		corpus:88x3
+88	dirigir	imperfect	dirigía	dirigías	dirigías	dirigía	dirigíamos	dirigían			NEEDS EXAMPLE	
+88	dirigir	perfect	he dirigido	has dirigido	has dirigido	ha dirigido	hemos dirigido	han dirigido	He dirigido proyectos más grandes.	I've run bigger projects.		corpus:88x5
+88	dirigir	future	dirigiré	dirigirás	dirigirás	dirigirá	dirigiremos	dirigirán			NEEDS EXAMPLE	
+88	dirigir	conditional	dirigiría	dirigirías	dirigirías	dirigiría	dirigiríamos	dirigirían			NEEDS EXAMPLE	
+88	dirigir	subjunctive	dirija	dirijas	dirijas	dirija	dirijamos	dirijan			NEEDS EXAMPLE	
+88	dirigir	gerund	dirigiendo								NEEDS EXAMPLE	
+88	dirigir	participle	dirigido								NEEDS EXAMPLE	
+89	correr	present	corro	corrés	corres	corre	corremos	corren	Corro en el parque por la mañana.	I run in the park in the morning.		corpus:89
+89	correr	imperative		corré	corre	corra		corran	Corré que ya sale.	Run, it's leaving.		corpus:89x4
+89	correr	voy a + inf	voy a correr	vas a correr	vas a correr	va a correr	vamos a correr	van a correr			NEEDS EXAMPLE	
+89	correr	preterite	corrí	corriste	corriste	corrió	corrimos	corrieron	Corrí para alcanzar el colectivo.	I ran to catch the bus.		corpus:89x2
+89	correr	imperfect	corría	corrías	corrías	corría	corríamos	corrían			NEEDS EXAMPLE	
+89	correr	perfect	he corrido	has corrido	has corrido	ha corrido	hemos corrido	han corrido	He corrido todas las mañanas esta semana.	I've run every morning this week.		corpus:89x5
+89	correr	future	correré	correrás	correrás	correrá	correremos	correrán			NEEDS EXAMPLE	
+89	correr	conditional	correría	correrías	correrías	correría	correríamos	correrían			NEEDS EXAMPLE	
+89	correr	subjunctive	corra	corras	corras	corra	corramos	corran			NEEDS EXAMPLE	
+89	correr	gerund	corriendo								NEEDS EXAMPLE	
+89	correr	participle	corrido								NEEDS EXAMPLE	
+90	utilizar	present	utilizo	utilizás	utilizas	utiliza	utilizamos	utilizan	Utilizo el celular para todo.	I use my phone for everything.		corpus:90
+90	utilizar	imperative		utilizá	utiliza	utilice		utilicen	Utilizá el formulario nuevo.	Use the new form.		corpus:90x4
+90	utilizar	voy a + inf	voy a utilizar	vas a utilizar	vas a utilizar	va a utilizar	vamos a utilizar	van a utilizar			NEEDS EXAMPLE	
+90	utilizar	preterite	utilicé	utilizaste	utilizaste	utilizó	utilizamos	utilizaron	Utilicé el traductor sólo una vez.	I used the translator only once.		corpus:90x2
+90	utilizar	imperfect	utilizaba	utilizabas	utilizabas	utilizaba	utilizábamos	utilizaban			NEEDS EXAMPLE	
+90	utilizar	perfect	he utilizado	has utilizado	has utilizado	ha utilizado	hemos utilizado	han utilizado	He utilizado todos los trucos posibles.	I've used every trick going.		corpus:90x5
+90	utilizar	future	utilizaré	utilizarás	utilizarás	utilizará	utilizaremos	utilizarán			NEEDS EXAMPLE	
+90	utilizar	conditional	utilizaría	utilizarías	utilizarías	utilizaría	utilizaríamos	utilizarían			NEEDS EXAMPLE	
+90	utilizar	subjunctive	utilice	utilices	utilices	utilice	utilicemos	utilicen			NEEDS EXAMPLE	
+90	utilizar	gerund	utilizando								NEEDS EXAMPLE	
+90	utilizar	participle	utilizado								NEEDS EXAMPLE	
+91	pagar	present	pago	pagás	pagas	paga	pagamos	pagan	Pago en efectivo si hay descuento.	I pay cash if there's a discount.		corpus:91x1
+91	pagar	imperative		pagá	paga	pague		paguen	Pagá en la caja de la entrada.	Pay at the till by the entrance.		corpus:91x5
+91	pagar	voy a + inf	voy a pagar	vas a pagar	vas a pagar	va a pagar	vamos a pagar	van a pagar			NEEDS EXAMPLE	
+91	pagar	preterite	pagué	pagaste	pagaste	pagó	pagamos	pagaron	Pagué de más y no me di cuenta.	I overpaid and didn't notice.		corpus:91x3
+91	pagar	imperfect	pagaba	pagabas	pagabas	pagaba	pagábamos	pagaban			NEEDS EXAMPLE	
+91	pagar	perfect	he pagado	has pagado	has pagado	ha pagado	hemos pagado	han pagado	He pagado todo por adelantado.	I've paid everything up front.		corpus:91x6
+91	pagar	future	pagaré	pagarás	pagarás	pagará	pagaremos	pagarán			NEEDS EXAMPLE	
+91	pagar	conditional	pagaría	pagarías	pagarías	pagaría	pagaríamos	pagarían			NEEDS EXAMPLE	
+91	pagar	subjunctive	pague	pagues	pagues	pague	paguemos	paguen			NEEDS EXAMPLE	
+91	pagar	gerund	pagando								NEEDS EXAMPLE	
+91	pagar	participle	pagado								NEEDS EXAMPLE	
+92	ayudar	present	ayudo	ayudás	ayudas	ayuda	ayudamos	ayudan	Ayudo los sábados en la feria.	I help out at the market on Saturdays.		corpus:92x1
+92	ayudar	imperative		ayudá	ayuda	ayude		ayuden	Ayudame a bajar esto.	Help me get this down.		corpus:92x5
+92	ayudar	voy a + inf	voy a ayudar	vas a ayudar	vas a ayudar	va a ayudar	vamos a ayudar	van a ayudar			NEEDS EXAMPLE	
+92	ayudar	preterite	ayudé	ayudaste	ayudaste	ayudó	ayudamos	ayudaron	Ayudé a mudarse a un vecino.	I helped a neighbour move.		corpus:92x3
+92	ayudar	imperfect	ayudaba	ayudabas	ayudabas	ayudaba	ayudábamos	ayudaban			NEEDS EXAMPLE	
+92	ayudar	perfect	he ayudado	has ayudado	has ayudado	ha ayudado	hemos ayudado	han ayudado	Me han ayudado mucho acá.	People have helped me a lot here.		corpus:92x6
+92	ayudar	future	ayudaré	ayudarás	ayudarás	ayudará	ayudaremos	ayudarán			NEEDS EXAMPLE	
+92	ayudar	conditional	ayudaría	ayudarías	ayudarías	ayudaría	ayudaríamos	ayudarían			NEEDS EXAMPLE	
+92	ayudar	subjunctive	ayude	ayudes	ayudes	ayude	ayudemos	ayuden			NEEDS EXAMPLE	
+92	ayudar	gerund	ayudando								NEEDS EXAMPLE	
+92	ayudar	participle	ayudado								NEEDS EXAMPLE	
+93	gustar	present	gusto	gustás	gustas	gusta	gustamos	gustan	Me gusta mucho la comida de acá.	I really like the food here.		corpus:93
+93	gustar	imperative		gustá	gusta	guste		gusten			NEEDS EXAMPLE	
+93	gustar	voy a + inf	voy a gustar	vas a gustar	vas a gustar	va a gustar	vamos a gustar	van a gustar			NEEDS EXAMPLE	
+93	gustar	preterite	gusté	gustaste	gustaste	gustó	gustamos	gustaron			NEEDS EXAMPLE	
+93	gustar	imperfect	gustaba	gustabas	gustabas	gustaba	gustábamos	gustaban			NEEDS EXAMPLE	
+93	gustar	perfect	he gustado	has gustado	has gustado	ha gustado	hemos gustado	han gustado	Me ha gustado todo hasta ahora.	I've liked everything so far.		corpus:93x5
+93	gustar	future	gustaré	gustarás	gustarás	gustará	gustaremos	gustarán			NEEDS EXAMPLE	
+93	gustar	conditional	gustaría	gustarías	gustarías	gustaría	gustaríamos	gustarían			NEEDS EXAMPLE	
+93	gustar	subjunctive	guste	gustes	gustes	guste	gustemos	gusten			NEEDS EXAMPLE	
+93	gustar	gerund	gustando								NEEDS EXAMPLE	
+93	gustar	participle	gustado								NEEDS EXAMPLE	
+94	jugar	present	juego	jugás	juegas	juega	jugamos	juegan	Jugamos al fútbol los sábados.	We play football on Saturdays.		corpus:94
+94	jugar	imperative		jugá	juega	juegue		jueguen	Jugá vos, yo miro.	You play, I'll watch.		corpus:94x5
+94	jugar	voy a + inf	voy a jugar	vas a jugar	vas a jugar	va a jugar	vamos a jugar	van a jugar			NEEDS EXAMPLE	
+94	jugar	preterite	jugué	jugaste	jugaste	jugó	jugamos	jugaron	Jugué dos partidos seguidos.	I played two matches in a row.		corpus:94x3
+94	jugar	imperfect	jugaba	jugabas	jugabas	jugaba	jugábamos	jugaban			NEEDS EXAMPLE	
+94	jugar	perfect	he jugado	has jugado	has jugado	ha jugado	hemos jugado	han jugado	He jugado poco desde que llegué.	I haven't played much since I arrived.		corpus:94x6
+94	jugar	future	jugaré	jugarás	jugarás	jugará	jugaremos	jugarán			NEEDS EXAMPLE	
+94	jugar	conditional	jugaría	jugarías	jugarías	jugaría	jugaríamos	jugarían			NEEDS EXAMPLE	
+94	jugar	subjunctive	juegue	juegues	juegues	juegue	juguemos	jueguen			NEEDS EXAMPLE	
+94	jugar	gerund	jugando								NEEDS EXAMPLE	
+94	jugar	participle	jugado								NEEDS EXAMPLE	
+95	escuchar	present	escucho	escuchás	escuchas	escucha	escuchamos	escuchan	Escucho radio paraguaya para acostumbrarme.	I listen to Paraguayan radio to get used to it.		corpus:95x1
+95	escuchar	imperative		escuchá	escucha	escuche		escuchen	Escuchá bien lo que te digo.	Listen carefully to what I'm telling you.		corpus:95
+95	escuchar	voy a + inf	voy a escuchar	vas a escuchar	vas a escuchar	va a escuchar	vamos a escuchar	van a escuchar			NEEDS EXAMPLE	
+95	escuchar	preterite	escuché	escuchaste	escuchaste	escuchó	escuchamos	escucharon	Escuché el audio tres veces.	I listened to the recording three times.		corpus:95x3
+95	escuchar	imperfect	escuchaba	escuchabas	escuchabas	escuchaba	escuchábamos	escuchaban			NEEDS EXAMPLE	
+95	escuchar	perfect	he escuchado	has escuchado	has escuchado	ha escuchado	hemos escuchado	han escuchado	He escuchado ese tema mil veces.	I've heard that song a thousand times.		corpus:95x5
+95	escuchar	future	escucharé	escucharás	escucharás	escuchará	escucharemos	escucharán			NEEDS EXAMPLE	
+95	escuchar	conditional	escucharía	escucharías	escucharías	escucharía	escucharíamos	escucharían			NEEDS EXAMPLE	
+95	escuchar	subjunctive	escuche	escuches	escuches	escuche	escuchemos	escuchen			NEEDS EXAMPLE	
+95	escuchar	gerund	escuchando								NEEDS EXAMPLE	
+95	escuchar	participle	escuchado								NEEDS EXAMPLE	
+96	cumplir	present	cumplo	cumplís	cumples	cumple	cumplimos	cumplen	Mañana cumplo treinta años.	Tomorrow I turn thirty.		corpus:96
+96	cumplir	imperative		cumplí	cumple	cumpla		cumplan	Cumplí con el plazo y listo.	Meet the deadline and that's it.		corpus:96x4
+96	cumplir	voy a + inf	voy a cumplir	vas a cumplir	vas a cumplir	va a cumplir	vamos a cumplir	van a cumplir			NEEDS EXAMPLE	
+96	cumplir	preterite	cumplí	cumpliste	cumpliste	cumplió	cumplimos	cumplieron	Cumplí con todo lo que pidieron.	I did everything they asked.		corpus:96x2
+96	cumplir	imperfect	cumplía	cumplías	cumplías	cumplía	cumplíamos	cumplían			NEEDS EXAMPLE	
+96	cumplir	perfect	he cumplido	has cumplido	has cumplido	ha cumplido	hemos cumplido	han cumplido	He cumplido mi parte del trato.	I've kept my side of the bargain.		corpus:96x5
+96	cumplir	future	cumpliré	cumplirás	cumplirás	cumplirá	cumpliremos	cumplirán			NEEDS EXAMPLE	
+96	cumplir	conditional	cumpliría	cumplirías	cumplirías	cumpliría	cumpliríamos	cumplirían			NEEDS EXAMPLE	
+96	cumplir	subjunctive	cumpla	cumplas	cumplas	cumpla	cumplamos	cumplan			NEEDS EXAMPLE	
+96	cumplir	gerund	cumplendo								NEEDS EXAMPLE	
+96	cumplir	participle	cumplido								NEEDS EXAMPLE	
+97	ofrecer	present	ofrezco	ofrecés	ofreces	ofrece	ofrecemos	ofrecen	Ofrezco clases de inglés a cambio.	I offer English lessons in exchange.		corpus:97x1
+97	ofrecer	imperative		ofrecé	ofrece	ofrezca		ofrezcan	Ofrecé menos, siempre bajan.	Offer less, they always come down.		corpus:97x5
+97	ofrecer	voy a + inf	voy a ofrecer	vas a ofrecer	vas a ofrecer	va a ofrecer	vamos a ofrecer	van a ofrecer			NEEDS EXAMPLE	
+97	ofrecer	preterite	ofrecí	ofreciste	ofreciste	ofreció	ofrecimos	ofrecieron	Ofrecí la mitad y aceptaron.	I offered half and they accepted.		corpus:97x3
+97	ofrecer	imperfect	ofrecía	ofrecías	ofrecías	ofrecía	ofrecíamos	ofrecían			NEEDS EXAMPLE	
+97	ofrecer	perfect	he ofrecido	has ofrecido	has ofrecido	ha ofrecido	hemos ofrecido	han ofrecido	Me han ofrecido trabajo dos veces.	I've been offered work twice.		corpus:97x6
+97	ofrecer	future	ofreceré	ofrecerás	ofrecerás	ofrecerá	ofreceremos	ofrecerán			NEEDS EXAMPLE	
+97	ofrecer	conditional	ofrecería	ofrecerías	ofrecerías	ofrecería	ofreceríamos	ofrecerían			NEEDS EXAMPLE	
+97	ofrecer	subjunctive	ofrezca	ofrezcas	ofrezcas	ofrezca	ofrezcamos	ofrezcan			NEEDS EXAMPLE	
+97	ofrecer	gerund	ofreciendo								NEEDS EXAMPLE	
+97	ofrecer	participle	ofrecido								NEEDS EXAMPLE	
+98	descubrir	present	descubro	descubrís	descubres	descubre	descubrimos	descubren	Descubro algo nuevo cada semana.	I discover something new every week.		corpus:98x1
+98	descubrir	imperative		descubrí	descubre	descubra		descubran	Descubrí un café buenísimo.	I found a really great café.		corpus:98
+98	descubrir	voy a + inf	voy a descubrir	vas a descubrir	vas a descubrir	va a descubrir	vamos a descubrir	van a descubrir			NEEDS EXAMPLE	
+98	descubrir	preterite	descubrí	descubriste	descubriste	descubrió	descubrimos	descubrieron	Descubrí una panadería bárbara.	I found a terrific bakery.		corpus:98x3
+98	descubrir	imperfect	descubría	descubrías	descubrías	descubría	descubríamos	descubrían			NEEDS EXAMPLE	
+98	descubrir	perfect	he descubierto	has descubierto	has descubierto	ha descubierto	hemos descubierto	han descubierto	He descubierto que el guaraní está en todo.	I've discovered Guaraní is in everything.		corpus:98x5
+98	descubrir	future	descubriré	descubrirás	descubrirás	descubrirá	descubriremos	descubrirán			NEEDS EXAMPLE	
+98	descubrir	conditional	descubriría	descubrirías	descubrirías	descubriría	descubriríamos	descubrirían			NEEDS EXAMPLE	
+98	descubrir	subjunctive	descubra	descubras	descubras	descubra	descubramos	descubran			NEEDS EXAMPLE	
+98	descubrir	gerund	descubriendo								NEEDS EXAMPLE	
+98	descubrir	participle	descubierto								NEEDS EXAMPLE	
+99	levantar	present	levanto	levantás	levantas	levanta	levantamos	levantan	Me levanto temprano todos los días.	I get up early every day.		corpus:99
+99	levantar	imperative		levantá	levanta	levante		levanten	Levantá eso del piso.	Pick that up off the floor.		corpus:391
+99	levantar	voy a + inf	voy a levantar	vas a levantar	vas a levantar	va a levantar	vamos a levantar	van a levantar			NEEDS EXAMPLE	
+99	levantar	preterite	levanté	levantaste	levantaste	levantó	levantamos	levantaron	Me levanté a las cinco.	I got up at five.		corpus:99x2
+99	levantar	imperfect	levantaba	levantabas	levantabas	levantaba	levantábamos	levantaban			NEEDS EXAMPLE	
+99	levantar	perfect	he levantado	has levantado	has levantado	ha levantado	hemos levantado	han levantado	Me he levantado tarde todos los días.	I've got up late every day.		corpus:99x4
+99	levantar	future	levantaré	levantarás	levantarás	levantará	levantaremos	levantarán			NEEDS EXAMPLE	
+99	levantar	conditional	levantaría	levantarías	levantarías	levantaría	levantaríamos	levantarían			NEEDS EXAMPLE	
+99	levantar	subjunctive	levante	levantes	levantes	levante	levantemos	levanten			NEEDS EXAMPLE	
+99	levantar	gerund	levantando								NEEDS EXAMPLE	
+99	levantar	participle	levantado								NEEDS EXAMPLE	
+100	intentar	present	intento	intentás	intentas	intenta	intentamos	intentan	Intento no usar inglés en la calle.	I try not to use English in the street.		corpus:100x1
+100	intentar	imperative		intentá	intenta	intente		intenten	Intentá de nuevo, sale mejor la segunda vez.	Try again, it comes out better the second time.		corpus:100x5
+100	intentar	voy a + inf	voy a intentar	vas a intentar	vas a intentar	va a intentar	vamos a intentar	van a intentar			NEEDS EXAMPLE	
+100	intentar	preterite	intenté	intentaste	intentaste	intentó	intentamos	intentaron	Intenté explicarlo con señas.	I tried to explain it with gestures.		corpus:100x3
+100	intentar	imperfect	intentaba	intentabas	intentabas	intentaba	intentábamos	intentaban			NEEDS EXAMPLE	
+100	intentar	perfect	he intentado	has intentado	has intentado	ha intentado	hemos intentado	han intentado	He intentado de todo con la pronunciación.	I've tried everything with the pronunciation.		corpus:100x6
+100	intentar	future	intentaré	intentarás	intentarás	intentará	intentaremos	intentarán			NEEDS EXAMPLE	
+100	intentar	conditional	intentaría	intentarías	intentarías	intentaría	intentaríamos	intentarían			NEEDS EXAMPLE	
+100	intentar	subjunctive	intente	intentes	intentes	intente	intentemos	intenten			NEEDS EXAMPLE	
+100	intentar	gerund	intentando								NEEDS EXAMPLE	
+100	intentar	participle	intentado								NEEDS EXAMPLE	
