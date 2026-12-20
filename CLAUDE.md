@@ -21,7 +21,17 @@ holds, for the verbs in scope:
 - every **tense** we carry, for every person
 - a **contextual example sentence** for *every single tense case*, not just
   the present
+- the **pronunciation of that Spanish sentence**, from `lib/pron.py`'s
+  `sentence()` — never hand-written, never a second copy of the rules
 - the **English translation of each example sentence**
+
+**One row is one verb sense, not one infinitive.** Decided 2026-12-20 by
+reading `validation/sample-A-per-sense.tsv` against
+`validation/sample-B-per-verb.tsv`. `conocer` is two rows, `quedar` three:
+each sense keeps its own English and its own sentences, so the preterite of
+`conocer` can mean *met* in the row where that is true. The conjugated forms
+repeat across a verb's senses; that duplication is the price and it is worth
+paying. 74 of 1,919 verbs are affected, 2,000 sense rows in all.
 
 That spreadsheet is the thing that drives the app. It is reviewed as a
 spreadsheet, row by row, and approved as a spreadsheet. Partial coverage is

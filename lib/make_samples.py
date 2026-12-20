@@ -4,6 +4,10 @@ Sample A: one row per verb SENSE.    Sample B: one row per INFINITIVE.
 Same eight verbs, same five tenses, every example sentence hand-written.
 """
 import csv
+import sys
+
+sys.path.insert(0, 'lib')
+import pron
 
 TENSES = [('pres', 'present'), ('pret', 'preterite'), ('imperf', 'imperfect'),
           ('fut', 'future'), ('subj', 'subjunctive')]
@@ -183,17 +187,20 @@ def main():
     with open('validation/sample-A-per-sense.tsv', 'w', newline='', encoding='utf-8') as fh:
         w = csv.writer(fh, delimiter='\t', lineterminator='\n')
         w.writerow(['rank', 'verb', 'sense_id', 'sense_en', 'tense', 'tense_label']
-                   + PEOPLE + ['example_es', 'example_en'])
+                   + PEOPLE + ['example_es', 'example_pron', 'example_en'])
         for verb in ORDER:
             for sid, sen, ex in SENSES[verb]:
                 for t, label in TENSES:
+                    es, en = ex[t]
                     w.writerow([RANK[verb], verb, sid, sen, t, label]
-                               + cells(g, verb, t) + list(ex[t]))
+                               + cells(g, verb, t)
+                               + [es, pron.sentence(es), en])
 
     with open('validation/sample-B-per-verb.tsv', 'w', newline='', encoding='utf-8') as fh:
         w = csv.writer(fh, delimiter='\t', lineterminator='\n')
         w.writerow(['rank', 'verb', 'verb_en', 'tense', 'tense_label']
-                   + PEOPLE + ['example_es', 'example_en', 'sense_the_example_shows',
+                   + PEOPLE + ['example_es', 'example_pron', 'example_en',
+                               'sense_the_example_shows',
                                'senses_with_no_example'])
         for verb in ORDER:
             merged_en, pick = MERGED[verb]
@@ -202,8 +209,10 @@ def main():
                 sid = pick[t][0]
                 ex = dict((s, e) for s, _, e in SENSES[verb])[sid]
                 missing = sorted(set(all_senses) - {sid})
+                es, en = ex[t]
                 w.writerow([RANK[verb], verb, merged_en, t, label]
-                           + cells(g, verb, t) + list(ex[t])
+                           + cells(g, verb, t)
+                           + [es, pron.sentence(es), en]
                            + [all_senses[sid],
                               '; '.join(all_senses[m] for m in missing)])
 
