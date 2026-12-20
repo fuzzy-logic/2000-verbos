@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verb grid wireframe</title>
+<meta name="claude:search" content="A low-fidelity clickable wireframe for a Spanish verb trainer. Shows a search-first flow: type part of an English or Spanish word, pick a verb, then see its full conjugation grid of tense by person with an example sentence per tense. Two competing mobile layouts can be toggled: stacked tense blocks and a scrolling true table. Tap counter shows how many taps each route costs.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+  html,body{margin:0}
+  img{max-width:100%}
+  [hidden]{display:none!important}
+
+  /* Wireframe: greyscale boxes, one accent for the thing under test.
+     Deliberately low-fidelity so structure is judged, not styling. */
+  :root{
+    --bg:#f6f6f4; --panel:#fff; --ink:#1a1a18; --mute:#6b6b66;
+    --line:#d8d8d2; --accent:#3b5bdb; --gap:#edede8; --warn:#b4541f;
+    --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+    --sans:system-ui,-apple-system,"Segoe UI",sans-serif;
+    color-scheme:light;
+  }
+  @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]){
+    --bg:#16161a; --panel:#1e1e23; --ink:#ecece8; --mute:#9a9a94;
+    --line:#33333a; --accent:#7c93f0; --gap:#26262c; --warn:#e08a5a;
+    color-scheme:dark; } }
+  :root[data-theme="dark"]{
+    --bg:#16161a; --panel:#1e1e23; --ink:#ecece8; --mute:#9a9a94;
+    --line:#33333a; --accent:#7c93f0; --gap:#26262c; --warn:#e08a5a;
+    color-scheme:dark; }
+
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);margin:0}
+  .wrap{padding-left:max(16px,env(safe-area-inset-left,0px));
+        padding-right:max(16px,env(safe-area-inset-right,0px));
+        padding-block:18px;max-width:430px;margin:0 auto}
+  h1{font-size:17px;margin:0 0 2px;letter-spacing:-.01em}
+  .sub{font-size:12.5px;color:var(--mute);margin:0 0 14px;line-height:1.45}
+  .phone{background:var(--panel);border:1px solid var(--line);border-radius:14px;
+         overflow:hidden;margin-bottom:16px}
+  .bar{display:flex;align-items:center;gap:8px;padding:10px 12px;
+       border-bottom:1px solid var(--line);font-size:13px;font-weight:600;min-height:20px}
+  .bar .back{color:var(--mute);font-size:15px;cursor:pointer;background:none;border:0;padding:0 2px}
+  .bar .gloss{color:var(--mute);font-weight:400}
+  .body{padding:12px}
+  .screenlabel{font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;
+               color:var(--mute);padding:8px 12px 0;font-weight:600}
+
+  /* search */
+  .searchbox{display:flex;align-items:center;gap:8px;border:1px solid var(--line);
+             border-radius:9px;padding:9px 11px;background:var(--bg)}
+  .searchbox input{border:0;background:none;color:var(--ink);font:inherit;
+                   font-size:15px;width:100%;outline:none;min-width:0}
+  .hint{font-size:11.5px;color:var(--mute);margin-top:8px}
+  .res{display:flex;align-items:baseline;gap:9px;padding:11px 4px;
+       border-bottom:1px solid var(--gap);cursor:pointer;width:100%;
+       background:none;border-left:0;border-right:0;border-top:0;text-align:left;
+       font:inherit;color:inherit}
+  .res:hover{background:var(--gap)}
+  .res .es{font-size:16px;font-weight:650}
+  .res .en{font-size:13px;color:var(--mute);flex:1;min-width:0}
+  .res .rank{font-size:11px;color:var(--mute);font-variant-numeric:tabular-nums}
+  mark{background:transparent;color:var(--accent);font-weight:700}
+
+  /* filters */
+  .filters{display:flex;gap:6px;flex-wrap:wrap;padding:10px 12px;
+           border-bottom:1px solid var(--line);align-items:center}
+  .chip{font-size:11.5px;border:1px solid var(--line);border-radius:999px;
+        padding:4px 10px;background:none;color:var(--mute);cursor:pointer;font-family:inherit}
+  .chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+
+  /* layout A: stacked tense blocks */
+  .tense{border-bottom:1px solid var(--gap);padding:10px 12px}
+  .tname{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;
+         color:var(--mute);font-weight:700;margin-bottom:7px;display:flex;
+         justify-content:space-between;align-items:baseline;gap:8px}
+  .tname i{font-style:normal;font-weight:400;letter-spacing:0;text-transform:none;font-size:11px}
+  .persons{display:flex;gap:5px;overflow-x:auto;padding-bottom:3px;
+           scroll-snap-type:x proximity}
+  .cell{flex:0 0 auto;scroll-snap-align:start;border:1px solid var(--line);
+        border-radius:7px;padding:5px 8px;min-width:0;background:var(--bg)}
+  .cell .p{font-size:9.5px;color:var(--mute);text-transform:uppercase;letter-spacing:.05em}
+  .cell .f{font-size:14px;font-weight:600;font-family:var(--mono);white-space:nowrap}
+  .ex{font-size:13px;margin-top:8px;line-height:1.45}
+  .ex .en{color:var(--mute);font-size:12px}
+  .ex.missing{color:var(--warn);font-size:12px;font-style:italic}
+
+  /* layout B: true table */
+  .scroller{overflow-x:auto}
+  table{border-collapse:collapse;font-size:13px;min-width:100%}
+  th,td{padding:6px 8px;border-bottom:1px solid var(--gap);text-align:left;white-space:nowrap}
+  thead th{font-size:9.5px;text-transform:uppercase;letter-spacing:.05em;
+           color:var(--mute);position:sticky;top:0;background:var(--panel)}
+  tbody th{position:sticky;left:0;background:var(--panel);font-size:10px;
+           text-transform:uppercase;letter-spacing:.05em;color:var(--mute);
+           border-right:1px solid var(--line);z-index:1}
+  td{font-family:var(--mono);font-weight:600}
+  td.sel{color:var(--accent)}
+  .exbar{padding:10px 12px;border-top:1px solid var(--line);font-size:13px;line-height:1.45}
+
+  .taps{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--mute);
+        padding:9px 12px;border-top:1px solid var(--line);background:var(--gap)}
+  .taps b{color:var(--accent);font-size:15px;font-variant-numeric:tabular-nums}
+  .note{font-size:12.5px;color:var(--mute);line-height:1.5;margin:0 0 14px}
+  .note b{color:var(--ink)}
+  .toggle{display:flex;gap:6px;margin-bottom:10px}
+  .toggle button{flex:1;font-size:12.5px;padding:8px;border-radius:8px;
+    border:1px solid var(--line);background:var(--panel);color:var(--mute);
+    cursor:pointer;font-family:inherit}
+  .toggle button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <h1>Verb grid wireframe</h1>
+  <p class="sub">Search &rarr; pick &rarr; whole grid. Two layouts of the same data, at phone width.
+     Tap the search box and type <b>ten</b>, <b>have</b> or <b>go</b>.</p>
+
+  <div class="toggle">
+    <button id="bA" aria-pressed="true">A · stacked tenses</button>
+    <button id="bB" aria-pressed="false">B · true table</button>
+  </div>
+
+  <!-- SCREEN 1+2: search -->
+  <div class="phone" id="screenSearch">
+    <div class="screenlabel">Screen 1 &mdash; arrive</div>
+    <div class="body">
+      <div class="searchbox">
+        <span aria-hidden="true" style="color:var(--mute)">&#9906;</span>
+        <input id="q" placeholder="tener, to have, ten&hellip;" autocomplete="off"
+               aria-label="Search a verb in English or Spanish">
+      </div>
+      <p class="hint">Matches part of either language. No tab to choose first.</p>
+      <div id="results"></div>
+    </div>
+  </div>
+
+  <!-- SCREEN 3: the grid -->
+  <div class="phone" id="screenVerb" hidden>
+    <div class="bar">
+      <button class="back" id="back" aria-label="Back">&larr;</button>
+      <span id="vTitle">tener</span>
+      <span class="gloss" id="vGloss">to have</span>
+    </div>
+    <div class="filters">
+      <button class="chip" data-lv="A1" aria-pressed="true">A1</button>
+      <button class="chip" data-lv="A2" aria-pressed="true">A2</button>
+      <button class="chip" data-lv="B1" aria-pressed="false">B1</button>
+      <span style="width:1px;height:16px;background:var(--line)"></span>
+      <button class="chip" id="voseo" aria-pressed="true">vos</button>
+      <button class="chip" id="tuteo" aria-pressed="false">t&uacute;</button>
+    </div>
+    <div id="gridA"></div>
+    <div id="gridB" hidden>
+      <div class="scroller"><table id="tbl"></table></div>
+      <div class="exbar" id="cellEx">Tap any form to see it in a sentence.</div>
+    </div>
+    <div class="taps"><span>Taps from arrival</span><b id="tapN">0</b>
+      <span id="tapWhat"></span></div>
+  </div>
+
+  <p class="note"><b>A</b> keeps every tense visible with its example underneath; the person
+    strip scrolls sideways only when a form is long. <b>B</b> is the real table &mdash;
+    sticky tense column, five person columns &mdash; and the example moves to a bar at the
+    bottom, so it costs one extra tap per cell.</p>
+  <p class="note">Orange italics mark cells where <b>no example exists yet</b>. That is the
+    real state of the data: 86% of cells are empty.</p>
+</div>
+
+<script>
+const PERSONS = ['yo','vos','\u00e9l/ella/ud','nosotros','uds/ellos'];
+const TENSES = [
+  ['pres','present','A1'], ['imper','imperative','A1'], ['going','voy a + inf','A1'],
+  ['pret','preterite','A2'], ['imp','imperfect','A2'], ['perf','perfect','A2'],
+  ['fut','future','B1'], ['cond','conditional','B1'], ['subj','subjunctive','B1']
+];
+const V = {
+  tener:{gloss:'to have',rank:4,forms:{
+    pres:['tengo','ten\u00e9s|tienes','tiene','tenemos','tienen'],
+    imper:['\u2014','ten\u00e9|ten','tenga','tengamos','tengan'],
+    going:['voy a tener','vas a tener','va a tener','vamos a tener','van a tener'],
+    pret:['tuve','tuviste','tuvo','tuvimos','tuvieron'],
+    imp:['ten\u00eda','ten\u00edas','ten\u00eda','ten\u00edamos','ten\u00edan'],
+    perf:['he tenido','has tenido','ha tenido','hemos tenido','han tenido'],
+    fut:['tendr\u00e9','tendr\u00e1s','tendr\u00e1','tendremos','tendr\u00e1n'],
+    cond:['tendr\u00eda','tendr\u00edas','tendr\u00eda','tendr\u00edamos','tendr\u00edan'],
+    subj:['tenga','tengas','tenga','tengamos','tengan']},
+   ex:{pres:['Tengo que irme, ya es tarde.',"I have to go, it's late."],
+       pret:['Ayer tuve un problema con la moto.','Yesterday I had trouble with the moto.'],
+       imp:['Antes ten\u00eda otro tel\u00e9fono.','I used to have another phone.'],
+       perf:['Nunca he tenido dengue, por suerte.',"I've never had dengue, luckily."],
+       imper:['Ten\u00e9 cuidado con el perro.','Be careful with the dog.']}},
+  ir:{gloss:'to go',rank:8,forms:{
+    pres:['voy','vas','va','vamos','van'],
+    imper:['\u2014','and\u00e1|ve','vaya','vamos','vayan'],
+    going:['voy a ir','vas a ir','va a ir','vamos a ir','van a ir'],
+    pret:['fui','fuiste','fue','fuimos','fueron'],
+    imp:['iba','ibas','iba','\u00edbamos','iban'],
+    perf:['he ido','has ido','ha ido','hemos ido','han ido'],
+    fut:['ir\u00e9','ir\u00e1s','ir\u00e1','iremos','ir\u00e1n'],
+    cond:['ir\u00eda','ir\u00edas','ir\u00eda','ir\u00edamos','ir\u00edan'],
+    subj:['vaya','vayas','vaya','vayamos','vayan']},
+   ex:{pres:['Ma\u00f1ana voy al centro.',"Tomorrow I'm going into town."],
+       pret:['Fui al mercado temprano.','I went to the market early.'],
+       imp:['Iba todos los d\u00edas a la misma panader\u00eda.','I used to go to the same bakery every day.'],
+       imper:['And\u00e1 tranquilo, yo cierro.',"Off you go, I'll lock up."]}},
+  poder:{gloss:'to be able / can',rank:6,forms:{
+    pres:['puedo','pod\u00e9s|puedes','puede','podemos','pueden'],
+    imper:['\u2014','pod\u00e9|puede','pueda','podamos','puedan'],
+    going:['voy a poder','vas a poder','va a poder','vamos a poder','van a poder'],
+    pret:['pude','pudiste','pudo','pudimos','pudieron'],
+    imp:['pod\u00eda','pod\u00edas','pod\u00eda','pod\u00edamos','pod\u00edan'],
+    perf:['he podido','has podido','ha podido','hemos podido','han podido'],
+    fut:['podr\u00e9','podr\u00e1s','podr\u00e1','podremos','podr\u00e1n'],
+    cond:['podr\u00eda','podr\u00edas','podr\u00eda','podr\u00edamos','podr\u00edan'],
+    subj:['pueda','puedas','pueda','podamos','puedan']},
+   ex:{pres:['\u00bfPod\u00e9s ayudarme un momento?','Can you help me a moment?'],
+       pret:['No pude venir, perdoname.',"I couldn't come, sorry."],
+       imp:['No pod\u00eda dormir con ese calor.',"I couldn't sleep in that heat."]}},
+  hablar:{gloss:'to speak',rank:20,forms:{
+    pres:['hablo','habl\u00e1s|hablas','habla','hablamos','hablan'],
+    imper:['\u2014','habl\u00e1|habla','hable','hablemos','hablen'],
+    going:['voy a hablar','vas a hablar','va a hablar','vamos a hablar','van a hablar'],
+    pret:['habl\u00e9','hablaste','habl\u00f3','hablamos','hablaron'],
+    imp:['hablaba','hablabas','hablaba','habl\u00e1bamos','hablaban'],
+    perf:['he hablado','has hablado','ha hablado','hemos hablado','han hablado'],
+    fut:['hablar\u00e9','hablar\u00e1s','hablar\u00e1','hablaremos','hablar\u00e1n'],
+    cond:['hablar\u00eda','hablar\u00edas','hablar\u00eda','hablar\u00edamos','hablar\u00edan'],
+    subj:['hable','hables','hable','hablemos','hablen']},
+   ex:{pres:['Hablo muy poco espa\u00f1ol todav\u00eda.','I still speak very little Spanish.']}}
+};
+
+let taps = 0, vos = true, levels = new Set(['A1','A2']), cur = 'tener', layout = 'A';
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function bump(what){ taps++; $('tapN').textContent = taps; $('tapWhat').textContent = what || ''; }
+
+function second(pair){ const p = String(pair).split('|'); return vos ? p[0] : (p[1] || p[0]); }
+
+function renderResults(){
+  const q = $('q').value.trim().toLowerCase();
+  const box = $('results');
+  if(!q){ box.innerHTML = ''; return; }
+  const hits = Object.entries(V).filter(([k,v]) =>
+    k.includes(q) || v.gloss.toLowerCase().includes(q));
+  box.innerHTML = hits.length ? hits.map(([k,v]) => {
+    const hl = s => esc(s).replace(new RegExp('(' + q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&') + ')','i'),
+                                   '<mark>$1</mark>');
+    return `<button class="res" data-v="${k}"><span class="es">${hl(k)}</span>` +
+           `<span class="en">${hl(v.gloss)}</span><span class="rank">#${v.rank}</span></button>`;
+  }).join('') : '<p class="hint">No match. (Wireframe carries four verbs.)</p>';
+  box.querySelectorAll('.res').forEach(b =>
+    b.onclick = () => { cur = b.dataset.v; bump('\u2192 grid'); show(); });
+}
+
+function rows(){ return TENSES.filter(t => levels.has(t[2])); }
+
+function renderA(){
+  const v = V[cur];
+  $('gridA').innerHTML = rows().map(([key,name]) => {
+    const f = v.forms[key] || [];
+    const ex = v.ex[key];
+    return `<div class="tense"><div class="tname"><span>${esc(name)}</span></div>` +
+      `<div class="persons">` + f.map((form,i) =>
+        `<div class="cell"><div class="p">${esc(PERSONS[i])}</div>` +
+        `<div class="f">${esc(second(form))}</div></div>`).join('') + `</div>` +
+      (ex ? `<div class="ex">${esc(ex[0])}<br><span class="en">${esc(ex[1])}</span></div>`
+          : `<div class="ex missing">no example yet</div>`) + `</div>`;
+  }).join('');
+}
+
+function renderB(){
+  const v = V[cur];
+  const head = '<thead><tr><th></th>' + PERSONS.map(p => `<th>${esc(p)}</th>`).join('') + '</tr></thead>';
+  const body = '<tbody>' + rows().map(([key,name]) => {
+    const f = v.forms[key] || [];
+    return `<tr><th>${esc(name)}</th>` + f.map((form,i) =>
+      `<td data-t="${key}" data-i="${i}">${esc(second(form))}</td>`).join('') + '</tr>';
+  }).join('') + '</tbody>';
+  $('tbl').innerHTML = head + body;
+  $('tbl').querySelectorAll('td').forEach(td => td.onclick = () => {
+    $('tbl').querySelectorAll('td').forEach(x => x.classList.remove('sel'));
+    td.classList.add('sel');
+    const ex = V[cur].ex[td.dataset.t];
+    $('cellEx').innerHTML = ex
+      ? `${esc(ex[0])}<br><span style="color:var(--mute);font-size:12px">${esc(ex[1])}</span>`
+      : `<span style="color:var(--warn);font-style:italic;font-size:12px">no example yet</span>`;
+    bump('\u2192 example');
+  });
+  $('cellEx').textContent = 'Tap any form to see it in a sentence.';
+}
+
+function show(){
+  $('screenSearch').hidden = true;
+  $('screenVerb').hidden = false;
+  $('vTitle').textContent = cur;
+  $('vGloss').textContent = V[cur].gloss;
+  $('gridA').hidden = layout !== 'A';
+  $('gridB').hidden = layout !== 'B';
+  layout === 'A' ? renderA() : renderB();
+}
+
+$('q').oninput = renderResults;
+$('back').onclick = () => { $('screenVerb').hidden = true; $('screenSearch').hidden = false;
+                            taps = 0; $('tapN').textContent = '0'; $('tapWhat').textContent = ''; };
+$('bA').onclick = () => { layout='A'; $('bA').setAttribute('aria-pressed','true');
+  $('bB').setAttribute('aria-pressed','false'); if(!$('screenVerb').hidden) show(); };
+$('bB').onclick = () => { layout='B'; $('bB').setAttribute('aria-pressed','true');
+  $('bA').setAttribute('aria-pressed','false'); if(!$('screenVerb').hidden) show(); };
+document.querySelectorAll('.chip[data-lv]').forEach(c => c.onclick = () => {
+  const lv = c.dataset.lv, on = c.getAttribute('aria-pressed') === 'true';
+  c.setAttribute('aria-pressed', String(!on));
+  on ? levels.delete(lv) : levels.add(lv);
+  bump('\u2192 more tenses'); layout === 'A' ? renderA() : renderB();
+});
+$('voseo').onclick = () => { vos = true; $('voseo').setAttribute('aria-pressed','true');
+  $('tuteo').setAttribute('aria-pressed','false'); layout === 'A' ? renderA() : renderB(); };
+$('tuteo').onclick = () => { vos = false; $('tuteo').setAttribute('aria-pressed','true');
+  $('voseo').setAttribute('aria-pressed','false'); layout === 'A' ? renderA() : renderB(); };
+$('q').value = 'ten'; renderResults();
+</script>
+</body>
+
+</html>
