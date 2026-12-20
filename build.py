@@ -34,6 +34,13 @@ import check_classification                                  # noqa: E402
 if check_classification.main():
     sys.exit('classification.tsv is not sound - see the failures above')
 
+# ---- the verb seed (what the whole app is built from) ----
+# data/verbs-by-sense.tsv is hand-owned source. This proves it still holds
+# everything data/verbs_*.tsv holds, so an edit that drops a column cannot
+# reach a build. Same reason as above: it runs here, not on request.
+import check_verb_index                                      # noqa: E402
+check_verb_index.main()
+
 # ---- topics (the Deck's by-topic view) ----
 topics = load_topics(ROOT)
 if topics:

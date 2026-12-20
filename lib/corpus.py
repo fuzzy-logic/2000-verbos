@@ -19,30 +19,39 @@ def load(root=ROOT):
     marks and audio indexes are keyed on it.
     """
     rows, seen = [], {}
-    for path in sorted(glob.glob(os.path.join(root, 'data', 'verbs_*.tsv'))):
-        name = os.path.basename(path)
-        with open(path, encoding='utf-8') as fh:
-            for i, r in enumerate(csv.DictReader(fh, delimiter='\t'), start=2):
-                try:
-                    rank = int(r['rank'])
-                except (KeyError, ValueError, TypeError):
-                    sys.exit(f'{name}:{i}: bad or missing rank')
-                for col in ('verb_es', 'verb_en', 'sentence_es', 'sentence_en'):
-                    if not (r.get(col) or '').strip():
-                        sys.exit(f'{name}:{i}: empty {col}')
-                if rank in seen:
-                    sys.exit(f'{name}:{i}: duplicate rank {rank} '
-                             f'(already in {seen[rank]})')
-                seen[rank] = name
-                rows.append({
-                    'r': rank, 'v': r['verb_es'].strip(), 've': r['verb_en'].strip(),
-                    's': r['sentence_es'].strip(), 't': r['sentence_en'].strip(),
-                    'n': (r.get('note') or '').strip(),
-                    'tp': (r.get('topic') or '').strip(),
-                    'f': (r.get('form') or '').strip(),
-                    'vt': (r.get('verb_token') or '').strip(),
-                    'sq': 0, 'k': str(rank),
-                })
+    name = 'verbs-by-sense.tsv'
+    seed = os.path.join(root, 'data', name)
+
+    # The seed is the source. Rows come back in the order the eleven
+    # verbs_*.tsv files were globbed in, because `base` below is first-seen
+    # and that order decides which sense an extra sentence hangs off. Five
+    # verbs differ between glob order and rank order, so this is not
+    # cosmetic. source_file carries the order through the seed.
+    with open(seed, encoding='utf-8') as fh:
+        src = list(csv.DictReader(fh, delimiter='\t'))
+    src.sort(key=lambda r: (r.get('source_file', ''), int(r['rank'])))
+
+    for i, r in enumerate(src, start=2):
+        try:
+            rank = int(r['rank'])
+        except (KeyError, ValueError, TypeError):
+            sys.exit(f'{name}:{i}: bad or missing rank')
+        for col in ('entry', 'sense_en', 'sentence_es', 'sentence_en'):
+            if not (r.get(col) or '').strip():
+                sys.exit(f'{name}:{i}: empty {col}')
+        if rank in seen:
+            sys.exit(f'{name}:{i}: duplicate rank {rank} '
+                     f'(already on line {seen[rank]})')
+        seen[rank] = i
+        rows.append({
+            'r': rank, 'v': r['entry'].strip(), 've': r['sense_en'].strip(),
+            's': r['sentence_es'].strip(), 't': r['sentence_en'].strip(),
+            'n': (r.get('note') or '').strip(),
+            'tp': (r.get('topic') or '').strip(),
+            'f': (r.get('form') or '').strip(),
+            'vt': (r.get('verb_token') or '').strip(),
+            'sq': 0, 'k': str(rank),
+        })
 
     # Extra forms inherit their verb's rank, topic and gloss, and sort directly
     # after it, so a verb and its other tenses are read together.

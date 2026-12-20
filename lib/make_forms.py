@@ -37,11 +37,18 @@ VOY = {'1s': 'voy', '2s': 'vas', '3s': 'va', '1p': 'vamos', '3p': 'van'}
 
 
 def verbs():
+    """-> {entry: best rank}, read from the seed.
+
+    A verb's rank is the lowest of its senses', so quedar ranks 18 rather
+    than 384. setdefault over a rank-sorted read gives that.
+    """
     out = {}
-    for path in sorted(glob.glob(os.path.join(ROOT, 'data', 'verbs_*.tsv'))):
-        with open(path, encoding='utf-8') as fh:
-            for r in csv.DictReader(fh, delimiter='\t'):
-                out.setdefault(r['verb_es'].strip(), int(r['rank']))
+    seed = os.path.join(ROOT, 'data', 'verbs-by-sense.tsv')
+    with open(seed, encoding='utf-8') as fh:
+        rows = sorted(csv.DictReader(fh, delimiter='\t'),
+                      key=lambda r: int(r['rank']))
+    for r in rows:
+        out.setdefault(r['entry'].strip(), int(r['rank']))
     return out
 
 

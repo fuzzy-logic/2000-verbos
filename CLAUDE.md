@@ -38,6 +38,32 @@ spreadsheet, row by row, and approved as a spreadsheet. Partial coverage is
 not an approved model: a tense with no example sentence is an unfinished
 cell, not an acceptable gap.
 
+### The seed: data/verbs-by-sense.tsv
+
+**The app is built from this spreadsheet.** It is hand-owned source, 2,000
+sense rows, and `lib/corpus.py` and `lib/make_forms.py` read it. The eleven
+`data/verbs_*.tsv` files are no longer the source; they are kept only so the
+round-trip gate has something to check against.
+
+- `lib/import_verb_index.py` built it once from those files and **refuses to
+  run again** without `--force`, which would discard every hand edit.
+- `lib/check_verb_index.py` is the gate, run by `build.py`. It rebuilds each
+  `verbs_*.tsv` from the seed field by field and fails on any mismatch, so an
+  edit that drops a column cannot reach a build. It also rejects a duplicate
+  `sense_key`.
+- `sense_id` is **frozen** — assigned once, hand-owned after that, never
+  recomputed. Merging a sense deletes its row and leaves a gap in the
+  numbering by design. A gap is fine; a repeat is not.
+- `source_file` preserves the original glob order of those eleven files,
+  which decides which sense an extra sentence hangs off. Five verbs differ
+  between glob order and rank order, so it is load-bearing, not cosmetic.
+
+An entry string is not always a bare infinitive, and only one part of it
+conjugates: `picar (cocina)` conjugates as `picar` (the parenthesis is an
+editorial note, not Spanish), `pertenecer a` as `pertenecer`, `ponerse` as
+`poner` with a pronoun in front. The seed splits these into `conjugates_as`,
+`complement`, `qualifier` and `reflexive`.
+
 ## The design cycle — for the application, when we get there
 
 **The existing app is the design basis.** The user is happy with how it looks
@@ -67,6 +93,12 @@ stage 4, not research. It waits for the gate like everything else.
 Always ask as **multiple choice, one question at a time**. Never stack several
 questions into one message, and never ask open-ended ones where a set of
 options would do. Wait for the answer before asking the next.
+
+**Always end a round of questions by asking for approval.** An answer to a
+question is not permission to act on it. When the questions are answered,
+put the resulting decision back to the user in one final approval question
+and wait for a yes before doing the work. The user may have picked wrong,
+and the cheap moment to find that out is before anything is built on it.
 
 ## Building an audio pack
 

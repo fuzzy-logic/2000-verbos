@@ -9163,6 +9163,53 @@ armar	205	going	3p	ustedes, ellos	van a armar	ban- ah- ar-MAR
 armar	205	perf	3p	ustedes, ellos	han armado	an- ar-MAH-doh
 armar	205	ger	-	—	armando	ar-MAN-doh
 armar	205	part	-	—	armado	ar-MAH-doh
+juntar	206	pres	1s	yo	junto	HUN-toh
+juntar	206	pres	2s-vos	vos	juntás	hun-TAS
+juntar	206	pres	2s-tu	tú	juntas	HUN-tas
+juntar	206	pres	3s	él, ella, usted	junta	HUN-tah
+juntar	206	pres	1p	nosotros	juntamos	hun-TAH-mos
+juntar	206	pres	3p	ustedes, ellos	juntan	HUN-tan
+juntar	206	pret	1s	yo	junté	hun-TEH
+juntar	206	pret	2s	vos / tú	juntaste	hun-TAS-teh
+juntar	206	pret	3s	él, ella, usted	juntó	hun-TOH
+juntar	206	pret	1p	nosotros	juntamos	hun-TAH-mos
+juntar	206	pret	3p	ustedes, ellos	juntaron	hun-TAH-ron
+juntar	206	imperf	1s	yo	juntaba	hun-TAH-bah
+juntar	206	imperf	2s	vos / tú	juntabas	hun-TAH-bas
+juntar	206	imperf	3s	él, ella, usted	juntaba	hun-TAH-bah
+juntar	206	imperf	1p	nosotros	juntábamos	hun-TAH-bah-mos
+juntar	206	imperf	3p	ustedes, ellos	juntaban	hun-TAH-ban
+juntar	206	fut	1s	yo	juntaré	hun-tah-REH
+juntar	206	fut	2s	vos / tú	juntarás	hun-tah-RAS
+juntar	206	fut	3s	él, ella, usted	juntará	hun-tah-RAH
+juntar	206	fut	1p	nosotros	juntaremos	hun-tah-REH-mos
+juntar	206	fut	3p	ustedes, ellos	juntarán	hun-tah-RAN
+juntar	206	cond	1s	yo	juntaría	hun-tah-REE-ah
+juntar	206	cond	2s	vos / tú	juntarías	hun-tah-REE-as
+juntar	206	cond	3s	él, ella, usted	juntaría	hun-tah-REE-ah
+juntar	206	cond	1p	nosotros	juntaríamos	hun-tah-REE-ah-mos
+juntar	206	cond	3p	ustedes, ellos	juntarían	hun-tah-REE-an
+juntar	206	subj	1s	yo	junte	HUN-teh
+juntar	206	subj	2s	vos / tú	juntes	HUN-tes
+juntar	206	subj	3s	él, ella, usted	junte	HUN-teh
+juntar	206	subj	1p	nosotros	juntemos	hun-TEH-mos
+juntar	206	subj	3p	ustedes, ellos	junten	HUN-ten
+juntar	206	imper	2s-vos	vos	juntá	hun-TAH
+juntar	206	imper	2s-tu	tú	junta	HUN-tah
+juntar	206	imper	3s	él, ella, usted	junte	HUN-teh
+juntar	206	imper	3p	ustedes, ellos	junten	HUN-ten
+juntar	206	going	1s	yo	voy a juntar	boy- a -hun-TAR
+juntar	206	perf	1s	yo	he juntado	e -hun-TAH-doh
+juntar	206	going	2s	vos / tú	vas a juntar	bas- a -hun-TAR
+juntar	206	perf	2s	vos / tú	has juntado	as -hun-TAH-doh
+juntar	206	going	3s	él, ella, usted	va a juntar	bah- a -hun-TAR
+juntar	206	perf	3s	él, ella, usted	ha juntado	a -hun-TAH-doh
+juntar	206	going	1p	nosotros	vamos a juntar	bah-mos- a -hun-TAR
+juntar	206	perf	1p	nosotros	hemos juntado	eh-mos -hun-TAH-doh
+juntar	206	going	3p	ustedes, ellos	van a juntar	ban- a -hun-TAR
+juntar	206	perf	3p	ustedes, ellos	han juntado	an -hun-TAH-doh
+juntar	206	ger	-	—	juntando	hun-TAN-doh
+juntar	206	part	-	—	juntado	hun-TAH-doh
 reunir	207	pres	1s	yo	reúno	reh-OO-noh
 reunir	207	pres	2s-vos	vos	reunís	rew-NIS
 reunir	207	pres	2s-tu	tú	reúnes	reh-OO-nes
@@ -14991,6 +15038,53 @@ depender	344	going	3p	ustedes, ellos	van a depender	ban- a -deh-pen-DER
 depender	344	perf	3p	ustedes, ellos	han dependido	an -deh-pen-DEE-doh
 depender	344	ger	-	—	dependiendo	deh-pen-dee-EN-doh
 depender	344	part	-	—	dependido	deh-pen-DEE-doh
+importar	346	pres	1s	yo	importo	im-POR-toh
+importar	346	pres	2s-vos	vos	importás	im-por-TAS
+importar	346	pres	2s-tu	tú	importas	im-POR-tas
+importar	346	pres	3s	él, ella, usted	importa	im-POR-tah
+importar	346	pres	1p	nosotros	importamos	im-por-TAH-mos
+importar	346	pres	3p	ustedes, ellos	importan	im-POR-tan
+importar	346	pret	1s	yo	importé	im-por-TEH
+importar	346	pret	2s	vos / tú	importaste	im-por-TAS-teh
+importar	346	pret	3s	él, ella, usted	importó	im-por-TOH
+importar	346	pret	1p	nosotros	importamos	im-por-TAH-mos
+importar	346	pret	3p	ustedes, ellos	importaron	im-por-TAH-ron
+importar	346	imperf	1s	yo	importaba	im-por-TAH-bah
+importar	346	imperf	2s	vos / tú	importabas	im-por-TAH-bas
+importar	346	imperf	3s	él, ella, usted	importaba	im-por-TAH-bah
+importar	346	imperf	1p	nosotros	importábamos	im-por-TAH-bah-mos
+importar	346	imperf	3p	ustedes, ellos	importaban	im-por-TAH-ban
+importar	346	fut	1s	yo	importaré	im-por-tah-REH
+importar	346	fut	2s	vos / tú	importarás	im-por-tah-RAS
+importar	346	fut	3s	él, ella, usted	importará	im-por-tah-RAH
+importar	346	fut	1p	nosotros	importaremos	im-por-tah-REH-mos
+importar	346	fut	3p	ustedes, ellos	importarán	im-por-tah-RAN
+importar	346	cond	1s	yo	importaría	im-por-tah-REE-ah
+importar	346	cond	2s	vos / tú	importarías	im-por-tah-REE-as
+importar	346	cond	3s	él, ella, usted	importaría	im-por-tah-REE-ah
+importar	346	cond	1p	nosotros	importaríamos	im-por-tah-REE-ah-mos
+importar	346	cond	3p	ustedes, ellos	importarían	im-por-tah-REE-an
+importar	346	subj	1s	yo	importe	im-POR-teh
+importar	346	subj	2s	vos / tú	importes	im-POR-tes
+importar	346	subj	3s	él, ella, usted	importe	im-POR-teh
+importar	346	subj	1p	nosotros	importemos	im-por-TEH-mos
+importar	346	subj	3p	ustedes, ellos	importen	im-POR-ten
+importar	346	imper	2s-vos	vos	importá	im-por-TAH
+importar	346	imper	2s-tu	tú	importa	im-POR-tah
+importar	346	imper	3s	él, ella, usted	importe	im-POR-teh
+importar	346	imper	3p	ustedes, ellos	importen	im-POR-ten
+importar	346	going	1s	yo	voy a importar	boy- ah- im-por-TAR
+importar	346	perf	1s	yo	he importado	eh- im-por-TAH-doh
+importar	346	going	2s	vos / tú	vas a importar	bas- ah- im-por-TAR
+importar	346	perf	2s	vos / tú	has importado	as- im-por-TAH-doh
+importar	346	going	3s	él, ella, usted	va a importar	bah- ah- im-por-TAR
+importar	346	perf	3s	él, ella, usted	ha importado	ah- im-por-TAH-doh
+importar	346	going	1p	nosotros	vamos a importar	bah-mos- ah- im-por-TAR
+importar	346	perf	1p	nosotros	hemos importado	eh-mos- im-por-TAH-doh
+importar	346	going	3p	ustedes, ellos	van a importar	ban- ah- im-por-TAR
+importar	346	perf	3p	ustedes, ellos	han importado	an- im-por-TAH-doh
+importar	346	ger	-	—	importando	im-por-TAN-doh
+importar	346	part	-	—	importado	im-por-TAH-doh
 interesar	347	pres	1s	yo	intereso	in-teh-REH-soh
 interesar	347	pres	2s-vos	vos	interesás	in-teh-reh-SAS
 interesar	347	pres	2s-tu	tú	interesas	in-teh-REH-sas
@@ -24109,6 +24203,53 @@ atar	559	going	3p	ustedes, ellos	van a atar	ban- ah- ah-TAR
 atar	559	perf	3p	ustedes, ellos	han atado	an- ah-TAH-doh
 atar	559	ger	-	—	atando	ah-TAN-doh
 atar	559	part	-	—	atado	ah-TAH-doh
+desatar	560	pres	1s	yo	desato	deh-SAH-toh
+desatar	560	pres	2s-vos	vos	desatás	deh-sah-TAS
+desatar	560	pres	2s-tu	tú	desatas	deh-SAH-tas
+desatar	560	pres	3s	él, ella, usted	desata	deh-SAH-tah
+desatar	560	pres	1p	nosotros	desatamos	deh-sah-TAH-mos
+desatar	560	pres	3p	ustedes, ellos	desatan	deh-SAH-tan
+desatar	560	pret	1s	yo	desaté	deh-sah-TEH
+desatar	560	pret	2s	vos / tú	desataste	deh-sah-TAS-teh
+desatar	560	pret	3s	él, ella, usted	desató	deh-sah-TOH
+desatar	560	pret	1p	nosotros	desatamos	deh-sah-TAH-mos
+desatar	560	pret	3p	ustedes, ellos	desataron	deh-sah-TAH-ron
+desatar	560	imperf	1s	yo	desataba	deh-sah-TAH-bah
+desatar	560	imperf	2s	vos / tú	desatabas	deh-sah-TAH-bas
+desatar	560	imperf	3s	él, ella, usted	desataba	deh-sah-TAH-bah
+desatar	560	imperf	1p	nosotros	desatábamos	deh-sah-TAH-bah-mos
+desatar	560	imperf	3p	ustedes, ellos	desataban	deh-sah-TAH-ban
+desatar	560	fut	1s	yo	desataré	deh-sah-tah-REH
+desatar	560	fut	2s	vos / tú	desatarás	deh-sah-tah-RAS
+desatar	560	fut	3s	él, ella, usted	desatará	deh-sah-tah-RAH
+desatar	560	fut	1p	nosotros	desataremos	deh-sah-tah-REH-mos
+desatar	560	fut	3p	ustedes, ellos	desatarán	deh-sah-tah-RAN
+desatar	560	cond	1s	yo	desataría	deh-sah-tah-REE-ah
+desatar	560	cond	2s	vos / tú	desatarías	deh-sah-tah-REE-as
+desatar	560	cond	3s	él, ella, usted	desataría	deh-sah-tah-REE-ah
+desatar	560	cond	1p	nosotros	desataríamos	deh-sah-tah-REE-ah-mos
+desatar	560	cond	3p	ustedes, ellos	desatarían	deh-sah-tah-REE-an
+desatar	560	subj	1s	yo	desate	deh-SAH-teh
+desatar	560	subj	2s	vos / tú	desates	deh-SAH-tes
+desatar	560	subj	3s	él, ella, usted	desate	deh-SAH-teh
+desatar	560	subj	1p	nosotros	desatemos	deh-sah-TEH-mos
+desatar	560	subj	3p	ustedes, ellos	desaten	deh-SAH-ten
+desatar	560	imper	2s-vos	vos	desatá	deh-sah-TAH
+desatar	560	imper	2s-tu	tú	desata	deh-SAH-tah
+desatar	560	imper	3s	él, ella, usted	desate	deh-SAH-teh
+desatar	560	imper	3p	ustedes, ellos	desaten	deh-SAH-ten
+desatar	560	going	1s	yo	voy a desatar	boy- a -deh-sah-TAR
+desatar	560	perf	1s	yo	he desatado	e -deh-sah-TAH-doh
+desatar	560	going	2s	vos / tú	vas a desatar	bas- a -deh-sah-TAR
+desatar	560	perf	2s	vos / tú	has desatado	as -deh-sah-TAH-doh
+desatar	560	going	3s	él, ella, usted	va a desatar	bah- a -deh-sah-TAR
+desatar	560	perf	3s	él, ella, usted	ha desatado	a -deh-sah-TAH-doh
+desatar	560	going	1p	nosotros	vamos a desatar	bah-mos- a -deh-sah-TAR
+desatar	560	perf	1p	nosotros	hemos desatado	eh-mos -deh-sah-TAH-doh
+desatar	560	going	3p	ustedes, ellos	van a desatar	ban- a -deh-sah-TAR
+desatar	560	perf	3p	ustedes, ellos	han desatado	an -deh-sah-TAH-doh
+desatar	560	ger	-	—	desatando	deh-sah-TAN-doh
+desatar	560	part	-	—	desatado	deh-sah-TAH-doh
 apretar	561	pres	1s	yo	aprieto	ah-pree-EH-toh
 apretar	561	pres	2s-vos	vos	apretás	ah-preh-TAS
 apretar	561	pres	2s-tu	tú	aprietas	ah-pree-EH-tas
@@ -32992,6 +33133,53 @@ enterrar	770	going	3p	ustedes, ellos	van a enterrar	ban- ah- en-teh-RRAR
 enterrar	770	perf	3p	ustedes, ellos	han enterrado	an- en-teh-RRAH-doh
 enterrar	770	ger	-	—	enterrando	en-teh-RRAN-doh
 enterrar	770	part	-	—	enterrado	en-teh-RRAH-doh
+rezar	771	pres	1s	yo	rezo	REH-soh
+rezar	771	pres	2s-vos	vos	rezás	reh-SAS
+rezar	771	pres	2s-tu	tú	rezas	REH-sas
+rezar	771	pres	3s	él, ella, usted	reza	REH-sah
+rezar	771	pres	1p	nosotros	rezamos	reh-SAH-mos
+rezar	771	pres	3p	ustedes, ellos	rezan	REH-san
+rezar	771	pret	1s	yo	recé	reh-SEH
+rezar	771	pret	2s	vos / tú	rezaste	reh-SAS-teh
+rezar	771	pret	3s	él, ella, usted	rezó	reh-SOH
+rezar	771	pret	1p	nosotros	rezamos	reh-SAH-mos
+rezar	771	pret	3p	ustedes, ellos	rezaron	reh-SAH-ron
+rezar	771	imperf	1s	yo	rezaba	reh-SAH-bah
+rezar	771	imperf	2s	vos / tú	rezabas	reh-SAH-bas
+rezar	771	imperf	3s	él, ella, usted	rezaba	reh-SAH-bah
+rezar	771	imperf	1p	nosotros	rezábamos	reh-SAH-bah-mos
+rezar	771	imperf	3p	ustedes, ellos	rezaban	reh-SAH-ban
+rezar	771	fut	1s	yo	rezaré	reh-sah-REH
+rezar	771	fut	2s	vos / tú	rezarás	reh-sah-RAS
+rezar	771	fut	3s	él, ella, usted	rezará	reh-sah-RAH
+rezar	771	fut	1p	nosotros	rezaremos	reh-sah-REH-mos
+rezar	771	fut	3p	ustedes, ellos	rezarán	reh-sah-RAN
+rezar	771	cond	1s	yo	rezaría	reh-sah-REE-ah
+rezar	771	cond	2s	vos / tú	rezarías	reh-sah-REE-as
+rezar	771	cond	3s	él, ella, usted	rezaría	reh-sah-REE-ah
+rezar	771	cond	1p	nosotros	rezaríamos	reh-sah-REE-ah-mos
+rezar	771	cond	3p	ustedes, ellos	rezarían	reh-sah-REE-an
+rezar	771	subj	1s	yo	rece	REH-seh
+rezar	771	subj	2s	vos / tú	reces	REH-ses
+rezar	771	subj	3s	él, ella, usted	rece	REH-seh
+rezar	771	subj	1p	nosotros	recemos	reh-SEH-mos
+rezar	771	subj	3p	ustedes, ellos	recen	REH-sen
+rezar	771	imper	2s-vos	vos	rezá	reh-SAH
+rezar	771	imper	2s-tu	tú	reza	REH-sah
+rezar	771	imper	3s	él, ella, usted	rece	REH-seh
+rezar	771	imper	3p	ustedes, ellos	recen	REH-sen
+rezar	771	going	1s	yo	voy a rezar	boy- a -reh-SAR
+rezar	771	perf	1s	yo	he rezado	e -reh-SAH-doh
+rezar	771	going	2s	vos / tú	vas a rezar	bas- a -reh-SAR
+rezar	771	perf	2s	vos / tú	has rezado	as -reh-SAH-doh
+rezar	771	going	3s	él, ella, usted	va a rezar	bah- a -reh-SAR
+rezar	771	perf	3s	él, ella, usted	ha rezado	a -reh-SAH-doh
+rezar	771	going	1p	nosotros	vamos a rezar	bah-mos- a -reh-SAR
+rezar	771	perf	1p	nosotros	hemos rezado	eh-mos -reh-SAH-doh
+rezar	771	going	3p	ustedes, ellos	van a rezar	ban- a -reh-SAR
+rezar	771	perf	3p	ustedes, ellos	han rezado	an -reh-SAH-doh
+rezar	771	ger	-	—	rezando	reh-SAN-doh
+rezar	771	part	-	—	rezado	reh-SAH-doh
 bendecir	772	pres	1s	yo	bendigo	ben-DEE-goh
 bendecir	772	pres	2s-vos	vos	bendecís	ben-deh-SIS
 bendecir	772	pres	2s-tu	tú	bendices	ben-DEE-ses
@@ -35342,6 +35530,53 @@ separarse	821	going	3p	ustedes, ellos	van a separarse	ban- a -seh-pah-RAR-seh
 separarse	821	perf	3p	ustedes, ellos	han separado	an -seh-pah-RAH-doh
 separarse	821	ger	-	—	separando	seh-pah-RAN-doh
 separarse	821	part	-	—	separado	seh-pah-RAH-doh
+reconciliarse	822	pres	1s	yo	reconcilio	reh-kon-SEE-lee-oh
+reconciliarse	822	pres	2s-vos	vos	reconciliás	reh-kon-see-lee-AS
+reconciliarse	822	pres	2s-tu	tú	reconcilias	reh-kon-SEE-lee-as
+reconciliarse	822	pres	3s	él, ella, usted	reconcilia	reh-kon-SEE-lee-ah
+reconciliarse	822	pres	1p	nosotros	reconciliamos	reh-kon-see-lee-AH-mos
+reconciliarse	822	pres	3p	ustedes, ellos	reconcilian	reh-kon-SEE-lee-an
+reconciliarse	822	pret	1s	yo	reconcilié	reh-kon-see-lee-EH
+reconciliarse	822	pret	2s	vos / tú	reconciliaste	reh-kon-see-lee-AS-teh
+reconciliarse	822	pret	3s	él, ella, usted	reconcilió	reh-kon-see-lee-OH
+reconciliarse	822	pret	1p	nosotros	reconciliamos	reh-kon-see-lee-AH-mos
+reconciliarse	822	pret	3p	ustedes, ellos	reconciliaron	reh-kon-see-lee-AH-ron
+reconciliarse	822	imperf	1s	yo	reconciliaba	reh-kon-see-lee-AH-bah
+reconciliarse	822	imperf	2s	vos / tú	reconciliabas	reh-kon-see-lee-AH-bas
+reconciliarse	822	imperf	3s	él, ella, usted	reconciliaba	reh-kon-see-lee-AH-bah
+reconciliarse	822	imperf	1p	nosotros	reconciliábamos	reh-kon-see-lee-AH-bah-mos
+reconciliarse	822	imperf	3p	ustedes, ellos	reconciliaban	reh-kon-see-lee-AH-ban
+reconciliarse	822	fut	1s	yo	reconciliaré	reh-kon-see-lee-ah-REH
+reconciliarse	822	fut	2s	vos / tú	reconciliarás	reh-kon-see-lee-ah-RAS
+reconciliarse	822	fut	3s	él, ella, usted	reconciliará	reh-kon-see-lee-ah-RAH
+reconciliarse	822	fut	1p	nosotros	reconciliaremos	reh-kon-see-lee-ah-REH-mos
+reconciliarse	822	fut	3p	ustedes, ellos	reconciliarán	reh-kon-see-lee-ah-RAN
+reconciliarse	822	cond	1s	yo	reconciliaría	reh-kon-see-lee-ah-REE-ah
+reconciliarse	822	cond	2s	vos / tú	reconciliarías	reh-kon-see-lee-ah-REE-as
+reconciliarse	822	cond	3s	él, ella, usted	reconciliaría	reh-kon-see-lee-ah-REE-ah
+reconciliarse	822	cond	1p	nosotros	reconciliaríamos	reh-kon-see-lee-ah-REE-ah-mos
+reconciliarse	822	cond	3p	ustedes, ellos	reconciliarían	reh-kon-see-lee-ah-REE-an
+reconciliarse	822	subj	1s	yo	reconcilie	reh-kon-SEE-lee-eh
+reconciliarse	822	subj	2s	vos / tú	reconcilies	reh-kon-SEE-lee-es
+reconciliarse	822	subj	3s	él, ella, usted	reconcilie	reh-kon-SEE-lee-eh
+reconciliarse	822	subj	1p	nosotros	reconciliemos	reh-kon-see-lee-EH-mos
+reconciliarse	822	subj	3p	ustedes, ellos	reconcilien	reh-kon-SEE-lee-en
+reconciliarse	822	imper	2s-vos	vos	reconciliá	reh-kon-see-lee-AH
+reconciliarse	822	imper	2s-tu	tú	reconcilia	reh-kon-SEE-lee-ah
+reconciliarse	822	imper	3s	él, ella, usted	reconcilie	reh-kon-SEE-lee-eh
+reconciliarse	822	imper	3p	ustedes, ellos	reconcilien	reh-kon-SEE-lee-en
+reconciliarse	822	going	1s	yo	voy a reconciliarse	boy- a -reh-kon-see-lee-AR-seh
+reconciliarse	822	perf	1s	yo	he reconciliado	e -reh-kon-see-lee-AH-doh
+reconciliarse	822	going	2s	vos / tú	vas a reconciliarse	bas- a -reh-kon-see-lee-AR-seh
+reconciliarse	822	perf	2s	vos / tú	has reconciliado	as -reh-kon-see-lee-AH-doh
+reconciliarse	822	going	3s	él, ella, usted	va a reconciliarse	bah- a -reh-kon-see-lee-AR-seh
+reconciliarse	822	perf	3s	él, ella, usted	ha reconciliado	a -reh-kon-see-lee-AH-doh
+reconciliarse	822	going	1p	nosotros	vamos a reconciliarse	bah-mos- a -reh-kon-see-lee-AR-seh
+reconciliarse	822	perf	1p	nosotros	hemos reconciliado	eh-mos -reh-kon-see-lee-AH-doh
+reconciliarse	822	going	3p	ustedes, ellos	van a reconciliarse	ban- a -reh-kon-see-lee-AR-seh
+reconciliarse	822	perf	3p	ustedes, ellos	han reconciliado	an -reh-kon-see-lee-AH-doh
+reconciliarse	822	ger	-	—	reconciliando	reh-kon-see-lee-AN-doh
+reconciliarse	822	part	-	—	reconciliado	reh-kon-see-lee-AH-doh
 despedirse	823	pres	1s	yo	despido	des-PEE-doh
 despedirse	823	pres	2s-vos	vos	despedís	des-peh-DIS
 despedirse	823	pres	2s-tu	tú	despides	des-PEE-des
@@ -45776,53 +46011,6 @@ exportar	1049	going	3p	ustedes, ellos	van a exportar	ban- ah- eks-por-TAR
 exportar	1049	perf	3p	ustedes, ellos	han exportado	an- eks-por-TAH-doh
 exportar	1049	ger	-	—	exportando	eks-por-TAN-doh
 exportar	1049	part	-	—	exportado	eks-por-TAH-doh
-importar	1050	pres	1s	yo	importo	im-POR-toh
-importar	1050	pres	2s-vos	vos	importás	im-por-TAS
-importar	1050	pres	2s-tu	tú	importas	im-POR-tas
-importar	1050	pres	3s	él, ella, usted	importa	im-POR-tah
-importar	1050	pres	1p	nosotros	importamos	im-por-TAH-mos
-importar	1050	pres	3p	ustedes, ellos	importan	im-POR-tan
-importar	1050	pret	1s	yo	importé	im-por-TEH
-importar	1050	pret	2s	vos / tú	importaste	im-por-TAS-teh
-importar	1050	pret	3s	él, ella, usted	importó	im-por-TOH
-importar	1050	pret	1p	nosotros	importamos	im-por-TAH-mos
-importar	1050	pret	3p	ustedes, ellos	importaron	im-por-TAH-ron
-importar	1050	imperf	1s	yo	importaba	im-por-TAH-bah
-importar	1050	imperf	2s	vos / tú	importabas	im-por-TAH-bas
-importar	1050	imperf	3s	él, ella, usted	importaba	im-por-TAH-bah
-importar	1050	imperf	1p	nosotros	importábamos	im-por-TAH-bah-mos
-importar	1050	imperf	3p	ustedes, ellos	importaban	im-por-TAH-ban
-importar	1050	fut	1s	yo	importaré	im-por-tah-REH
-importar	1050	fut	2s	vos / tú	importarás	im-por-tah-RAS
-importar	1050	fut	3s	él, ella, usted	importará	im-por-tah-RAH
-importar	1050	fut	1p	nosotros	importaremos	im-por-tah-REH-mos
-importar	1050	fut	3p	ustedes, ellos	importarán	im-por-tah-RAN
-importar	1050	cond	1s	yo	importaría	im-por-tah-REE-ah
-importar	1050	cond	2s	vos / tú	importarías	im-por-tah-REE-as
-importar	1050	cond	3s	él, ella, usted	importaría	im-por-tah-REE-ah
-importar	1050	cond	1p	nosotros	importaríamos	im-por-tah-REE-ah-mos
-importar	1050	cond	3p	ustedes, ellos	importarían	im-por-tah-REE-an
-importar	1050	subj	1s	yo	importe	im-POR-teh
-importar	1050	subj	2s	vos / tú	importes	im-POR-tes
-importar	1050	subj	3s	él, ella, usted	importe	im-POR-teh
-importar	1050	subj	1p	nosotros	importemos	im-por-TEH-mos
-importar	1050	subj	3p	ustedes, ellos	importen	im-POR-ten
-importar	1050	imper	2s-vos	vos	importá	im-por-TAH
-importar	1050	imper	2s-tu	tú	importa	im-POR-tah
-importar	1050	imper	3s	él, ella, usted	importe	im-POR-teh
-importar	1050	imper	3p	ustedes, ellos	importen	im-POR-ten
-importar	1050	going	1s	yo	voy a importar	boy- ah- im-por-TAR
-importar	1050	perf	1s	yo	he importado	eh- im-por-TAH-doh
-importar	1050	going	2s	vos / tú	vas a importar	bas- ah- im-por-TAR
-importar	1050	perf	2s	vos / tú	has importado	as- im-por-TAH-doh
-importar	1050	going	3s	él, ella, usted	va a importar	bah- ah- im-por-TAR
-importar	1050	perf	3s	él, ella, usted	ha importado	ah- im-por-TAH-doh
-importar	1050	going	1p	nosotros	vamos a importar	bah-mos- ah- im-por-TAR
-importar	1050	perf	1p	nosotros	hemos importado	eh-mos- im-por-TAH-doh
-importar	1050	going	3p	ustedes, ellos	van a importar	ban- ah- im-por-TAR
-importar	1050	perf	3p	ustedes, ellos	han importado	an- im-por-TAH-doh
-importar	1050	ger	-	—	importando	im-por-TAN-doh
-importar	1050	part	-	—	importado	im-por-TAH-doh
 contrabandear	1051	pres	1s	yo	contrabandeo	kon-trah-ban-DEH-oh
 contrabandear	1051	pres	2s-vos	vos	contrabandeás	kon-trah-ban-deh-AS
 contrabandear	1051	pres	2s-tu	tú	contrabandeas	kon-trah-ban-DEH-as
@@ -47045,53 +47233,6 @@ desencadenar	1077	going	3p	ustedes, ellos	van a desencadenar	ban- a -deh-sen-kah
 desencadenar	1077	perf	3p	ustedes, ellos	han desencadenado	an -deh-sen-kah-deh-NAH-doh
 desencadenar	1077	ger	-	—	desencadenando	deh-sen-kah-deh-NAN-doh
 desencadenar	1077	part	-	—	desencadenado	deh-sen-kah-deh-NAH-doh
-desatar	1078	pres	1s	yo	desato	deh-SAH-toh
-desatar	1078	pres	2s-vos	vos	desatás	deh-sah-TAS
-desatar	1078	pres	2s-tu	tú	desatas	deh-SAH-tas
-desatar	1078	pres	3s	él, ella, usted	desata	deh-SAH-tah
-desatar	1078	pres	1p	nosotros	desatamos	deh-sah-TAH-mos
-desatar	1078	pres	3p	ustedes, ellos	desatan	deh-SAH-tan
-desatar	1078	pret	1s	yo	desaté	deh-sah-TEH
-desatar	1078	pret	2s	vos / tú	desataste	deh-sah-TAS-teh
-desatar	1078	pret	3s	él, ella, usted	desató	deh-sah-TOH
-desatar	1078	pret	1p	nosotros	desatamos	deh-sah-TAH-mos
-desatar	1078	pret	3p	ustedes, ellos	desataron	deh-sah-TAH-ron
-desatar	1078	imperf	1s	yo	desataba	deh-sah-TAH-bah
-desatar	1078	imperf	2s	vos / tú	desatabas	deh-sah-TAH-bas
-desatar	1078	imperf	3s	él, ella, usted	desataba	deh-sah-TAH-bah
-desatar	1078	imperf	1p	nosotros	desatábamos	deh-sah-TAH-bah-mos
-desatar	1078	imperf	3p	ustedes, ellos	desataban	deh-sah-TAH-ban
-desatar	1078	fut	1s	yo	desataré	deh-sah-tah-REH
-desatar	1078	fut	2s	vos / tú	desatarás	deh-sah-tah-RAS
-desatar	1078	fut	3s	él, ella, usted	desatará	deh-sah-tah-RAH
-desatar	1078	fut	1p	nosotros	desataremos	deh-sah-tah-REH-mos
-desatar	1078	fut	3p	ustedes, ellos	desatarán	deh-sah-tah-RAN
-desatar	1078	cond	1s	yo	desataría	deh-sah-tah-REE-ah
-desatar	1078	cond	2s	vos / tú	desatarías	deh-sah-tah-REE-as
-desatar	1078	cond	3s	él, ella, usted	desataría	deh-sah-tah-REE-ah
-desatar	1078	cond	1p	nosotros	desataríamos	deh-sah-tah-REE-ah-mos
-desatar	1078	cond	3p	ustedes, ellos	desatarían	deh-sah-tah-REE-an
-desatar	1078	subj	1s	yo	desate	deh-SAH-teh
-desatar	1078	subj	2s	vos / tú	desates	deh-SAH-tes
-desatar	1078	subj	3s	él, ella, usted	desate	deh-SAH-teh
-desatar	1078	subj	1p	nosotros	desatemos	deh-sah-TEH-mos
-desatar	1078	subj	3p	ustedes, ellos	desaten	deh-SAH-ten
-desatar	1078	imper	2s-vos	vos	desatá	deh-sah-TAH
-desatar	1078	imper	2s-tu	tú	desata	deh-SAH-tah
-desatar	1078	imper	3s	él, ella, usted	desate	deh-SAH-teh
-desatar	1078	imper	3p	ustedes, ellos	desaten	deh-SAH-ten
-desatar	1078	going	1s	yo	voy a desatar	boy- a -deh-sah-TAR
-desatar	1078	perf	1s	yo	he desatado	e -deh-sah-TAH-doh
-desatar	1078	going	2s	vos / tú	vas a desatar	bas- a -deh-sah-TAR
-desatar	1078	perf	2s	vos / tú	has desatado	as -deh-sah-TAH-doh
-desatar	1078	going	3s	él, ella, usted	va a desatar	bah- a -deh-sah-TAR
-desatar	1078	perf	3s	él, ella, usted	ha desatado	a -deh-sah-TAH-doh
-desatar	1078	going	1p	nosotros	vamos a desatar	bah-mos- a -deh-sah-TAR
-desatar	1078	perf	1p	nosotros	hemos desatado	eh-mos -deh-sah-TAH-doh
-desatar	1078	going	3p	ustedes, ellos	van a desatar	ban- a -deh-sah-TAR
-desatar	1078	perf	3p	ustedes, ellos	han desatado	an -deh-sah-TAH-doh
-desatar	1078	ger	-	—	desatando	deh-sah-TAN-doh
-desatar	1078	part	-	—	desatado	deh-sah-TAH-doh
 estallar	1079	pres	1s	yo	estallo	es-TAH-lyoh
 estallar	1079	pres	2s-vos	vos	estallás	es-tah-LYAS
 estallar	1079	pres	2s-tu	tú	estallas	es-TAH-lyas
@@ -49301,53 +49442,6 @@ acumular	1125	going	3p	ustedes, ellos	van a acumular	ban- ah- ah-koo-moo-LAR
 acumular	1125	perf	3p	ustedes, ellos	han acumulado	an- ah-koo-moo-LAH-doh
 acumular	1125	ger	-	—	acumulando	ah-koo-moo-LAN-doh
 acumular	1125	part	-	—	acumulado	ah-koo-moo-LAH-doh
-juntar	1126	pres	1s	yo	junto	HUN-toh
-juntar	1126	pres	2s-vos	vos	juntás	hun-TAS
-juntar	1126	pres	2s-tu	tú	juntas	HUN-tas
-juntar	1126	pres	3s	él, ella, usted	junta	HUN-tah
-juntar	1126	pres	1p	nosotros	juntamos	hun-TAH-mos
-juntar	1126	pres	3p	ustedes, ellos	juntan	HUN-tan
-juntar	1126	pret	1s	yo	junté	hun-TEH
-juntar	1126	pret	2s	vos / tú	juntaste	hun-TAS-teh
-juntar	1126	pret	3s	él, ella, usted	juntó	hun-TOH
-juntar	1126	pret	1p	nosotros	juntamos	hun-TAH-mos
-juntar	1126	pret	3p	ustedes, ellos	juntaron	hun-TAH-ron
-juntar	1126	imperf	1s	yo	juntaba	hun-TAH-bah
-juntar	1126	imperf	2s	vos / tú	juntabas	hun-TAH-bas
-juntar	1126	imperf	3s	él, ella, usted	juntaba	hun-TAH-bah
-juntar	1126	imperf	1p	nosotros	juntábamos	hun-TAH-bah-mos
-juntar	1126	imperf	3p	ustedes, ellos	juntaban	hun-TAH-ban
-juntar	1126	fut	1s	yo	juntaré	hun-tah-REH
-juntar	1126	fut	2s	vos / tú	juntarás	hun-tah-RAS
-juntar	1126	fut	3s	él, ella, usted	juntará	hun-tah-RAH
-juntar	1126	fut	1p	nosotros	juntaremos	hun-tah-REH-mos
-juntar	1126	fut	3p	ustedes, ellos	juntarán	hun-tah-RAN
-juntar	1126	cond	1s	yo	juntaría	hun-tah-REE-ah
-juntar	1126	cond	2s	vos / tú	juntarías	hun-tah-REE-as
-juntar	1126	cond	3s	él, ella, usted	juntaría	hun-tah-REE-ah
-juntar	1126	cond	1p	nosotros	juntaríamos	hun-tah-REE-ah-mos
-juntar	1126	cond	3p	ustedes, ellos	juntarían	hun-tah-REE-an
-juntar	1126	subj	1s	yo	junte	HUN-teh
-juntar	1126	subj	2s	vos / tú	juntes	HUN-tes
-juntar	1126	subj	3s	él, ella, usted	junte	HUN-teh
-juntar	1126	subj	1p	nosotros	juntemos	hun-TEH-mos
-juntar	1126	subj	3p	ustedes, ellos	junten	HUN-ten
-juntar	1126	imper	2s-vos	vos	juntá	hun-TAH
-juntar	1126	imper	2s-tu	tú	junta	HUN-tah
-juntar	1126	imper	3s	él, ella, usted	junte	HUN-teh
-juntar	1126	imper	3p	ustedes, ellos	junten	HUN-ten
-juntar	1126	going	1s	yo	voy a juntar	boy- a -hun-TAR
-juntar	1126	perf	1s	yo	he juntado	e -hun-TAH-doh
-juntar	1126	going	2s	vos / tú	vas a juntar	bas- a -hun-TAR
-juntar	1126	perf	2s	vos / tú	has juntado	as -hun-TAH-doh
-juntar	1126	going	3s	él, ella, usted	va a juntar	bah- a -hun-TAR
-juntar	1126	perf	3s	él, ella, usted	ha juntado	a -hun-TAH-doh
-juntar	1126	going	1p	nosotros	vamos a juntar	bah-mos- a -hun-TAR
-juntar	1126	perf	1p	nosotros	hemos juntado	eh-mos -hun-TAH-doh
-juntar	1126	going	3p	ustedes, ellos	van a juntar	ban- a -hun-TAR
-juntar	1126	perf	3p	ustedes, ellos	han juntado	an -hun-TAH-doh
-juntar	1126	ger	-	—	juntando	hun-TAN-doh
-juntar	1126	part	-	—	juntado	hun-TAH-doh
 coleccionar	1127	pres	1s	yo	colecciono	koh-lec-see-OH-noh
 coleccionar	1127	pres	2s-vos	vos	coleccionás	koh-lec-see-oh-NAS
 coleccionar	1127	pres	2s-tu	tú	coleccionas	koh-lec-see-OH-nas
@@ -72472,53 +72566,6 @@ encomendarse	1620	going	3p	ustedes, ellos	van a encomendarse	ban- ah- en-koh-men
 encomendarse	1620	perf	3p	ustedes, ellos	han encomendado	an- en-koh-men-DAH-doh
 encomendarse	1620	ger	-	—	encomendando	en-koh-men-DAN-doh
 encomendarse	1620	part	-	—	encomendado	en-koh-men-DAH-doh
-rezar	1621	pres	1s	yo	rezo	REH-soh
-rezar	1621	pres	2s-vos	vos	rezás	reh-SAS
-rezar	1621	pres	2s-tu	tú	rezas	REH-sas
-rezar	1621	pres	3s	él, ella, usted	reza	REH-sah
-rezar	1621	pres	1p	nosotros	rezamos	reh-SAH-mos
-rezar	1621	pres	3p	ustedes, ellos	rezan	REH-san
-rezar	1621	pret	1s	yo	recé	reh-SEH
-rezar	1621	pret	2s	vos / tú	rezaste	reh-SAS-teh
-rezar	1621	pret	3s	él, ella, usted	rezó	reh-SOH
-rezar	1621	pret	1p	nosotros	rezamos	reh-SAH-mos
-rezar	1621	pret	3p	ustedes, ellos	rezaron	reh-SAH-ron
-rezar	1621	imperf	1s	yo	rezaba	reh-SAH-bah
-rezar	1621	imperf	2s	vos / tú	rezabas	reh-SAH-bas
-rezar	1621	imperf	3s	él, ella, usted	rezaba	reh-SAH-bah
-rezar	1621	imperf	1p	nosotros	rezábamos	reh-SAH-bah-mos
-rezar	1621	imperf	3p	ustedes, ellos	rezaban	reh-SAH-ban
-rezar	1621	fut	1s	yo	rezaré	reh-sah-REH
-rezar	1621	fut	2s	vos / tú	rezarás	reh-sah-RAS
-rezar	1621	fut	3s	él, ella, usted	rezará	reh-sah-RAH
-rezar	1621	fut	1p	nosotros	rezaremos	reh-sah-REH-mos
-rezar	1621	fut	3p	ustedes, ellos	rezarán	reh-sah-RAN
-rezar	1621	cond	1s	yo	rezaría	reh-sah-REE-ah
-rezar	1621	cond	2s	vos / tú	rezarías	reh-sah-REE-as
-rezar	1621	cond	3s	él, ella, usted	rezaría	reh-sah-REE-ah
-rezar	1621	cond	1p	nosotros	rezaríamos	reh-sah-REE-ah-mos
-rezar	1621	cond	3p	ustedes, ellos	rezarían	reh-sah-REE-an
-rezar	1621	subj	1s	yo	rece	REH-seh
-rezar	1621	subj	2s	vos / tú	reces	REH-ses
-rezar	1621	subj	3s	él, ella, usted	rece	REH-seh
-rezar	1621	subj	1p	nosotros	recemos	reh-SEH-mos
-rezar	1621	subj	3p	ustedes, ellos	recen	REH-sen
-rezar	1621	imper	2s-vos	vos	rezá	reh-SAH
-rezar	1621	imper	2s-tu	tú	reza	REH-sah
-rezar	1621	imper	3s	él, ella, usted	rece	REH-seh
-rezar	1621	imper	3p	ustedes, ellos	recen	REH-sen
-rezar	1621	going	1s	yo	voy a rezar	boy- a -reh-SAR
-rezar	1621	perf	1s	yo	he rezado	e -reh-SAH-doh
-rezar	1621	going	2s	vos / tú	vas a rezar	bas- a -reh-SAR
-rezar	1621	perf	2s	vos / tú	has rezado	as -reh-SAH-doh
-rezar	1621	going	3s	él, ella, usted	va a rezar	bah- a -reh-SAR
-rezar	1621	perf	3s	él, ella, usted	ha rezado	a -reh-SAH-doh
-rezar	1621	going	1p	nosotros	vamos a rezar	bah-mos- a -reh-SAR
-rezar	1621	perf	1p	nosotros	hemos rezado	eh-mos -reh-SAH-doh
-rezar	1621	going	3p	ustedes, ellos	van a rezar	ban- a -reh-SAR
-rezar	1621	perf	3p	ustedes, ellos	han rezado	an -reh-SAH-doh
-rezar	1621	ger	-	—	rezando	reh-SAN-doh
-rezar	1621	part	-	—	rezado	reh-SAH-doh
 jurarse	1622	pres	1s	yo	juro	HOO-roh
 jurarse	1622	pres	2s-vos	vos	jurás	hoo-RAS
 jurarse	1622	pres	2s-tu	tú	juras	HOO-ras
@@ -85491,53 +85538,6 @@ aclarar el malentendido	1897	going	3p	ustedes, ellos	van a aclarar el malentendi
 aclarar el malentendido	1897	perf	3p	ustedes, ellos	han aclarado el malentendido	an- ah-klah-rah-doh- el -mah-len-ten-DEE-doh
 aclarar el malentendido	1897	ger	-	—	aclarando el malentendido	ah-klah-ran-doh- el -mah-len-ten-DEE-doh
 aclarar el malentendido	1897	part	-	—	aclarado el malentendido	ah-klah-rah-doh- el -mah-len-ten-DEE-doh
-reconciliarse	1898	pres	1s	yo	reconcilio	reh-kon-SEE-lee-oh
-reconciliarse	1898	pres	2s-vos	vos	reconciliás	reh-kon-see-lee-AS
-reconciliarse	1898	pres	2s-tu	tú	reconcilias	reh-kon-SEE-lee-as
-reconciliarse	1898	pres	3s	él, ella, usted	reconcilia	reh-kon-SEE-lee-ah
-reconciliarse	1898	pres	1p	nosotros	reconciliamos	reh-kon-see-lee-AH-mos
-reconciliarse	1898	pres	3p	ustedes, ellos	reconcilian	reh-kon-SEE-lee-an
-reconciliarse	1898	pret	1s	yo	reconcilié	reh-kon-see-lee-EH
-reconciliarse	1898	pret	2s	vos / tú	reconciliaste	reh-kon-see-lee-AS-teh
-reconciliarse	1898	pret	3s	él, ella, usted	reconcilió	reh-kon-see-lee-OH
-reconciliarse	1898	pret	1p	nosotros	reconciliamos	reh-kon-see-lee-AH-mos
-reconciliarse	1898	pret	3p	ustedes, ellos	reconciliaron	reh-kon-see-lee-AH-ron
-reconciliarse	1898	imperf	1s	yo	reconciliaba	reh-kon-see-lee-AH-bah
-reconciliarse	1898	imperf	2s	vos / tú	reconciliabas	reh-kon-see-lee-AH-bas
-reconciliarse	1898	imperf	3s	él, ella, usted	reconciliaba	reh-kon-see-lee-AH-bah
-reconciliarse	1898	imperf	1p	nosotros	reconciliábamos	reh-kon-see-lee-AH-bah-mos
-reconciliarse	1898	imperf	3p	ustedes, ellos	reconciliaban	reh-kon-see-lee-AH-ban
-reconciliarse	1898	fut	1s	yo	reconciliaré	reh-kon-see-lee-ah-REH
-reconciliarse	1898	fut	2s	vos / tú	reconciliarás	reh-kon-see-lee-ah-RAS
-reconciliarse	1898	fut	3s	él, ella, usted	reconciliará	reh-kon-see-lee-ah-RAH
-reconciliarse	1898	fut	1p	nosotros	reconciliaremos	reh-kon-see-lee-ah-REH-mos
-reconciliarse	1898	fut	3p	ustedes, ellos	reconciliarán	reh-kon-see-lee-ah-RAN
-reconciliarse	1898	cond	1s	yo	reconciliaría	reh-kon-see-lee-ah-REE-ah
-reconciliarse	1898	cond	2s	vos / tú	reconciliarías	reh-kon-see-lee-ah-REE-as
-reconciliarse	1898	cond	3s	él, ella, usted	reconciliaría	reh-kon-see-lee-ah-REE-ah
-reconciliarse	1898	cond	1p	nosotros	reconciliaríamos	reh-kon-see-lee-ah-REE-ah-mos
-reconciliarse	1898	cond	3p	ustedes, ellos	reconciliarían	reh-kon-see-lee-ah-REE-an
-reconciliarse	1898	subj	1s	yo	reconcilie	reh-kon-SEE-lee-eh
-reconciliarse	1898	subj	2s	vos / tú	reconcilies	reh-kon-SEE-lee-es
-reconciliarse	1898	subj	3s	él, ella, usted	reconcilie	reh-kon-SEE-lee-eh
-reconciliarse	1898	subj	1p	nosotros	reconciliemos	reh-kon-see-lee-EH-mos
-reconciliarse	1898	subj	3p	ustedes, ellos	reconcilien	reh-kon-SEE-lee-en
-reconciliarse	1898	imper	2s-vos	vos	reconciliá	reh-kon-see-lee-AH
-reconciliarse	1898	imper	2s-tu	tú	reconcilia	reh-kon-SEE-lee-ah
-reconciliarse	1898	imper	3s	él, ella, usted	reconcilie	reh-kon-SEE-lee-eh
-reconciliarse	1898	imper	3p	ustedes, ellos	reconcilien	reh-kon-SEE-lee-en
-reconciliarse	1898	going	1s	yo	voy a reconciliarse	boy- a -reh-kon-see-lee-AR-seh
-reconciliarse	1898	perf	1s	yo	he reconciliado	e -reh-kon-see-lee-AH-doh
-reconciliarse	1898	going	2s	vos / tú	vas a reconciliarse	bas- a -reh-kon-see-lee-AR-seh
-reconciliarse	1898	perf	2s	vos / tú	has reconciliado	as -reh-kon-see-lee-AH-doh
-reconciliarse	1898	going	3s	él, ella, usted	va a reconciliarse	bah- a -reh-kon-see-lee-AR-seh
-reconciliarse	1898	perf	3s	él, ella, usted	ha reconciliado	a -reh-kon-see-lee-AH-doh
-reconciliarse	1898	going	1p	nosotros	vamos a reconciliarse	bah-mos- a -reh-kon-see-lee-AR-seh
-reconciliarse	1898	perf	1p	nosotros	hemos reconciliado	eh-mos -reh-kon-see-lee-AH-doh
-reconciliarse	1898	going	3p	ustedes, ellos	van a reconciliarse	ban- a -reh-kon-see-lee-AR-seh
-reconciliarse	1898	perf	3p	ustedes, ellos	han reconciliado	an -reh-kon-see-lee-AH-doh
-reconciliarse	1898	ger	-	—	reconciliando	reh-kon-see-lee-AN-doh
-reconciliarse	1898	part	-	—	reconciliado	reh-kon-see-lee-AH-doh
 congeniar	1899	pres	1s	yo	congenio	kon-HEH-nee-oh
 congeniar	1899	pres	2s-vos	vos	congeniás	kon-heh-nee-AS
 congeniar	1899	pres	2s-tu	tú	congenias	kon-HEH-nee-as
