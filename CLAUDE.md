@@ -10,6 +10,24 @@ or a screen; those answer a different question and come much later.
 Only once the model is agreed does application work start, and that work then
 follows the design cycle below.
 
+### What the approved core data model has to contain
+
+**No code is written until the user has approved a single spreadsheet** that
+holds, for the verbs in scope:
+
+- every **verb** (the infinitive, which is what every conjugation resolves
+  back to)
+- its **English translation**
+- every **tense** we carry, for every person
+- a **contextual example sentence** for *every single tense case*, not just
+  the present
+- the **English translation of each example sentence**
+
+That spreadsheet is the thing that drives the app. It is reviewed as a
+spreadsheet, row by row, and approved as a spreadsheet. Partial coverage is
+not an approved model: a tense with no example sentence is an unfinished
+cell, not an acceptable gap.
+
 ## The design cycle — for the application, when we get there
 
 **The existing app is the design basis.** The user is happy with how it looks
