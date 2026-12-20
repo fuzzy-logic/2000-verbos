@@ -1,10 +1,24 @@
 # Notes for Claude
 
-## The design cycle — do not skip a stage
+## Order of work: data model first, application later
 
-Any UX or feature work follows these four stages **in order**, and each one is
-**gated by the user's explicit approval** before the next begins. Do not run
-ahead, do not combine stages, and do not start the next one "to save time".
+**Get the data model right before anything is designed or built.** The model
+is validated **in the spreadsheet** — the user reads the TSV and says whether
+the data is right. Do not validate a data question with a wireframe, a mockup
+or a screen; those answer a different question and come much later.
+
+Only once the model is agreed does application work start, and that work then
+follows the design cycle below.
+
+## The design cycle — for the application, when we get there
+
+**The existing app is the design basis.** The user is happy with how it looks
+and feels, so new screens evolve it rather than reinventing it. Do not propose
+a visual redesign.
+
+Four stages **in order**, each **gated by the user's explicit approval** before
+the next begins. Do not run ahead, combine stages, or start the next one "to
+save time".
 
 1. **Validate the goal.** Agree what the user is trying to achieve, in a
    formal written document. Nothing else happens until that document is
